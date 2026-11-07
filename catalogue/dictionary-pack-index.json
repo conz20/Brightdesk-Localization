@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "catalogueRevision": "8cfea406b505e4d7df52d5a19bce525df98c54ab",
+  "releaseVersion": "0.1.0",
+  "releaseRepository": "connormolloy12/Brightdesk-Localization",
+  "channel": "brightdesk-official-update",
+  "entries": [
+    {
+      "id": "bg",
+      "locale": "bg",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "br",
+      "locale": "br",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "ca",
+      "locale": "ca",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1)"
+    },
+    {
+      "id": "ca-valencia",
+      "locale": "ca-ES-valencia",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1)"
+    },
+    {
+      "id": "cs",
+      "locale": "cs",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "cy",
+      "locale": "cy",
+      "status": "not-built",
+      "license": "LGPL-3.0"
+    },
+    {
+      "id": "da",
+      "locale": "da",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "de",
+      "locale": "de",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR GPL-3.0)"
+    },
+    {
+      "id": "de-at",
+      "locale": "de-AT",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR GPL-3.0)"
+    },
+    {
+      "id": "de-ch",
+      "locale": "de-CH",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR GPL-3.0)"
+    },
+    {
+      "id": "el",
+      "locale": "el",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "el-polyton",
+      "locale": "el-polyton",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "en",
+      "locale": "en",
+      "status": "not-built",
+      "license": "(MIT AND BSD)"
+    },
+    {
+      "id": "en-au",
+      "locale": "en-AU",
+      "status": "not-built",
+      "license": "(MIT AND BSD)"
+    },
+    {
+      "id": "en-ca",
+      "locale": "en-CA",
+      "status": "not-built",
+      "license": "(MIT AND BSD)"
+    },
+    {
+      "id": "en-gb",
+      "locale": "en-GB",
+      "status": "not-built",
+      "license": "(MIT AND BSD)"
+    },
+    {
+      "id": "en-za",
+      "locale": "en-ZA",
+      "status": "not-built",
+      "license": "LGPL-2.1"
+    },
+    {
+      "id": "eo",
+      "locale": "eo",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "es",
+      "locale": "es",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-ar",
+      "locale": "es-AR",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-bo",
+      "locale": "es-BO",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-cl",
+      "locale": "es-CL",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-co",
+      "locale": "es-CO",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-cr",
+      "locale": "es-CR",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-cu",
+      "locale": "es-CU",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-do",
+      "locale": "es-DO",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-ec",
+      "locale": "es-EC",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-gt",
+      "locale": "es-GT",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-hn",
+      "locale": "es-HN",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-mx",
+      "locale": "es-MX",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-ni",
+      "locale": "es-NI",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-pa",
+      "locale": "es-PA",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-pe",
+      "locale": "es-PE",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-ph",
+      "locale": "es-PH",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-pr",
+      "locale": "es-PR",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-py",
+      "locale": "es-PY",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-sv",
+      "locale": "es-SV",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-us",
+      "locale": "es-US",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-uy",
+      "locale": "es-UY",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "es-ve",
+      "locale": "es-VE",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-1.1)"
+    },
+    {
+      "id": "et",
+      "locale": "et",
+      "status": "not-built",
+      "license": "LGPL-2.1"
+    },
+    {
+      "id": "eu",
+      "locale": "eu",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "fa",
+      "locale": "fa",
+      "status": "not-built",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "fo",
+      "locale": "fo",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "fr",
+      "locale": "fr",
+      "status": "not-built",
+      "license": "MPL-2.0"
+    },
+    {
+      "id": "fur",
+      "locale": "fur",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "fy",
+      "locale": "fy",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "ga",
+      "locale": "ga",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "gd",
+      "locale": "gd",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "gl",
+      "locale": "gl",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "he",
+      "locale": "he",
+      "status": "not-built",
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": "hr",
+      "locale": "hr",
+      "status": "not-built",
+      "license": "(LGPL-2.1 OR SISSL)"
+    },
+    {
+      "id": "hu",
+      "locale": "hu",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "hy",
+      "locale": "hy",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "hyw",
+      "locale": "hyw",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "ia",
+      "locale": "ia",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "ie",
+      "locale": "ie",
+      "status": "not-built",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "is",
+      "locale": "is",
+      "status": "not-built",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "it",
+      "locale": "it",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "ka",
+      "locale": "ka",
+      "status": "not-built",
+      "license": "MIT"
+    },
+    {
+      "id": "ko",
+      "locale": "ko",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "la",
+      "locale": "la",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "lb",
+      "locale": "lb",
+      "status": "not-built",
+      "license": "EUPL-1.1"
+    },
+    {
+      "id": "lt",
+      "locale": "lt",
+      "status": "not-built",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "id": "ltg",
+      "locale": "ltg",
+      "status": "not-built",
+      "license": "LGPL-2.1"
+    },
+    {
+      "id": "lv",
+      "locale": "lv",
+      "status": "not-built",
+      "license": "LGPL-2.1"
+    },
+    {
+      "id": "mk",
+      "locale": "mk",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "mn",
+      "locale": "mn",
+      "status": "not-built",
+      "license": "LPPL-1.3c"
+    },
+    {
+      "id": "nb",
+      "locale": "nb",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "nds",
+      "locale": "nds",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "ne",
+      "locale": "ne",
+      "status": "not-built",
+      "license": "LGPL-2.1"
+    },
+    {
+      "id": "nl",
+      "locale": "nl",
+      "status": "not-built",
+      "license": "(BSD-3-Clause OR CC-BY-3.0)"
+    },
+    {
+      "id": "nn",
+      "locale": "nn",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "oc",
+      "locale": "oc",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "pl",
+      "locale": "pl",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-3.0 OR MPL-2.0)"
+    },
+    {
+      "id": "pt",
+      "locale": "pt",
+      "status": "not-built",
+      "license": "(LGPL-3.0 OR MPL-2.0)"
+    },
+    {
+      "id": "pt-pt",
+      "locale": "pt-PT",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "ro",
+      "locale": "ro",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "ru",
+      "locale": "ru",
+      "status": "not-built",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "id": "rw",
+      "locale": "rw",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "sk",
+      "locale": "sk",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1)"
+    },
+    {
+      "id": "sl",
+      "locale": "sl",
+      "status": "not-built",
+      "license": "(GPL-3.0 OR LGPL-2.1)"
+    },
+    {
+      "id": "sr",
+      "locale": "sr",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1 OR CC-BY-SA-3.0)"
+    },
+    {
+      "id": "sr-latn",
+      "locale": "sr-Latn",
+      "status": "not-built",
+      "license": "(GPL-2.0 OR LGPL-2.1 OR MPL-1.1 OR CC-BY-SA-3.0)"
+    },
+    {
+      "id": "sv",
+      "locale": "sv",
+      "status": "not-built",
+      "license": "LGPL-3.0"
+    },
+    {
+      "id": "sv-fi",
+      "locale": "sv-FI",
+      "status": "not-built",
+      "license": "LGPL-3.0"
+    },
+    {
+      "id": "tk",
+      "locale": "tk",
+      "status": "not-built",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "tlh",
+      "locale": "tlh",
+      "status": "not-built",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "tlh-latn",
+      "locale": "tlh-Latn",
+      "status": "not-built",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "tr",
+      "locale": "tr",
+      "status": "not-built",
+      "license": "MIT"
+    },
+    {
+      "id": "uk",
+      "locale": "uk",
+      "status": "not-built",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "vi",
+      "locale": "vi",
+      "status": "not-built",
+      "license": "GPL-2.0"
+    }
+  ]
+}
