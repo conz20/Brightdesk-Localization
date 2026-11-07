@@ -45,14 +45,14 @@ test('official pack manifests must match the catalogue and contain four hashed a
     upstreamRepository: 'wooorm/dictionaries',
     upstreamRevision: catalogue.catalogueRevision,
     engine: { name: 'nspell', compatibility: 'verified' },
-    license: { expression: entry.license, sourceUrl: 'https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/en-AU' },
+    license: { expression: entry.license, sourceUrl: `https://raw.githubusercontent.com/wooorm/dictionaries/${catalogue.catalogueRevision}/dictionaries/${entry.sourceFolder}/license` },
     files: {
       aff: { path: 'dictionary.aff', size: 128, sha256: 'a'.repeat(64) },
       dic: { path: 'dictionary.dic', size: 2048, sha256: 'b'.repeat(64) },
       license: { path: 'LICENSE.txt', size: 512, sha256: 'c'.repeat(64) },
       attribution: { path: 'UPSTREAM_README.md', size: 256, sha256: 'd'.repeat(64) }
     },
-    distribution: { channel: 'brightdesk-official-update', assetName: 'Brightdesk-Dictionary-en-AU-1.0.0.bddict' }
+    distribution: { channel: 'brightdesk-official-update', repository: 'connormolloy12/Brightdesk-Localization', assetName: 'Brightdesk-Dictionary-en-AU-1.0.0.bddict' }
   };
   const result = validateDictionaryPackManifest(manifest, catalogue);
   assert.equal(result.locale, 'en-AU');
@@ -70,7 +70,7 @@ test('official pack manifests reject third-party runtime distribution and missin
     upstreamRepository: 'wooorm/dictionaries',
     upstreamRevision: catalogue.catalogueRevision,
     engine: { name: 'nspell', compatibility: 'verified' },
-    license: { expression: entry.license, sourceUrl: 'https://github.com/wooorm/dictionaries/tree/8cfea406b505e4d7df52d5a19bce525df98c54ab/dictionaries/en-AU' },
+    license: { expression: entry.license, sourceUrl: `https://raw.githubusercontent.com/wooorm/dictionaries/${catalogue.catalogueRevision}/dictionaries/${entry.sourceFolder}/license` },
     files: {
       aff: { path: 'dictionary.aff', size: 128, sha256: 'a'.repeat(64) },
       dic: { path: 'dictionary.dic', size: 2048, sha256: 'b'.repeat(64) },
