@@ -15,6 +15,19 @@ A language appearing in a catalogue is not proof that a usable dictionary is pac
 - The current Suite dictionary metadata marks the source entries **nspell-subset-review-required**. Engine compatibility is not established merely because a source folder exists.
 - The four current general UI translation JSON files in the Suite are interface-language packs, not spelling dictionaries. They must not be counted as dictionary coverage.
 
+## Additional source discovery candidates
+
+The pinned wooorm snapshot is not the only possible source of language coverage. A 7 November 2026 repository-tree inspection found additional candidate collections:
+
+- **LibreOffice/dictionaries** — 68 top-level folders with Hunspell .aff/.dic files.
+- **JetBrains/hunspell-dictionaries** — 53 top-level folders with Hunspell .aff/.dic files.
+- **elastic/hunspell** — its configuration enumerates a wider range of variants and records source/license metadata, but some records explicitly say the licence is unavailable or "None".
+- **plainlib/dictionaries** — a 120+ language/variant aggregate is useful for discovery, but its README says the authoritative licence remains the original upstream licence and it does not provide a complete machine-readable per-file licence list.
+
+These counts are repository folder counts, not unique-language counts and not verified downloadable-pack counts. Collections overlap and may contain different versions, naming conventions, duplicate variants, unsupported rules or restrictive/unresolved licences. Do not merge them directly into the approved catalogue. For each new candidate, first map the exact source commit, locale tag, dictionary files, authors, redistribution licence and full notice; then run the same compatibility and integrity gates as existing entries.
+
+Discovery references: [LibreOffice dictionaries](https://github.com/LibreOffice/dictionaries), [JetBrains Hunspell dictionaries](https://github.com/JetBrains/hunspell-dictionaries), [Elastic Hunspell configuration](https://github.com/elastic/hunspell/blob/master/conf.yaml), and [plainlib dictionary collection](https://github.com/plainlib/dictionaries/blob/main/README.md).
+
 ## Distribution architecture
 
 1. **Pinned source acquisition happens during Brightdesk's build/release preparation**, never from a customer's running product. Each pack build uses the exact upstream commit recorded in the catalogue and stores the original licence and attribution evidence.
