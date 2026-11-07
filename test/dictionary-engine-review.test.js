@@ -78,3 +78,22 @@ test('static scan totals are derived correctly and no candidate is presented as 
   assert.equal(noOtherUnsupported, 14);
   assert.equal(hasOtherUnsupported, 13);
 });
+
+const licenseReview = require('../catalogue/dictionary-license-review.json');
+
+test('additional language candidates remain blocked until licence evidence is cleared', () => {
+  assert.equal(licenseReview.sourceRevision, discovery.sourceRevision);
+  assert.equal(licenseReview.records.length, discovery.candidateEntries.length);
+  assert.equal(licenseReview.summary.primaryLanguageCandidates, 27);
+  assert.equal(licenseReview.summary.distributionCleared, 0);
+  assert.equal(licenseReview.records.every(entry => entry.distributionCleared === false), true);
+
+  for (const entry of licenseReview.records) {
+    assert.equal(entry.finding.length > 0, true);
+    assert.equal(entry.blockers.length > 0, true);
+    assert.equal(discovery.candidateEntries.some(candidate => candidate.id === entry.id), true);
+  }
+
+  assert.equal(licenseReview.regionalVariantReviews.length, 1);
+  assert.equal(licenseReview.regionalVariantReviews[0].distributionCleared, false);
+});
