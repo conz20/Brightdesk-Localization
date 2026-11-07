@@ -24,6 +24,17 @@ The pinned wooorm snapshot is not the only possible source of language coverage.
 - **elastic/hunspell** — its configuration enumerates a wider range of variants and records source/license metadata, but some records explicitly say the licence is unavailable or "None".
 - **plainlib/dictionaries** — a 120+ language/variant aggregate is useful for discovery, but its README says the authoritative licence remains the original upstream licence and it does not provide a complete machine-readable per-file licence list.
 
+The current 92-entry catalogue contains **59 distinct primary language subtags**; the remaining entries include regional or script variants. A conservative primary-subtag comparison against the LibreOffice folder names surfaced 28 additional candidate language codes not represented by the current baseline:
+
+**af, an, ar, as, be, bn, bo, bs, ckb, gu, gug, hi, id, kmr, kn, lij, lo, mr, no, or, pa, sa, si, sq, sw, ta, te, th.**
+
+This is a discovery shortlist only. Some may map to an existing variant under a different code; each requires explicit locale mapping, source-file inspection, redistribution licence review, script/encoding review and spelling-engine compatibility testing before being added as an approved catalogue entry.
+
+Pinned source revisions checked on 7 November 2026:
+- LibreOffice/dictionaries: `c0865a85eb67dc377f2cf8e8fe2c4fa9e53f0dcb` (latest commit 6 November 2026).
+- JetBrains/hunspell-dictionaries: `d333eb4b532941468e9edaa7658cefaf4606714f` (latest commit 23 February 2018; discovery-only due to age).
+- elastic/hunspell: `cc1e74c4ca711f0625f6b73f883197794379aa97` (latest commit 25 October 2014; discovery-only due to age and mixed/unknown licence metadata).
+
 These counts are repository folder counts, not unique-language counts and not verified downloadable-pack counts. Collections overlap and may contain different versions, naming conventions, duplicate variants, unsupported rules or restrictive/unresolved licences. Do not merge them directly into the approved catalogue. For each new candidate, first map the exact source commit, locale tag, dictionary files, authors, redistribution licence and full notice; then run the same compatibility and integrity gates as existing entries.
 
 Discovery references: [LibreOffice dictionaries](https://github.com/LibreOffice/dictionaries), [JetBrains Hunspell dictionaries](https://github.com/JetBrains/hunspell-dictionaries), [Elastic Hunspell configuration](https://github.com/elastic/hunspell/blob/master/conf.yaml), and [plainlib dictionary collection](https://github.com/plainlib/dictionaries/blob/main/README.md).
