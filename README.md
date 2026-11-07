@@ -2,7 +2,7 @@
 
 Shared language resources and regional formatting for Brightdesk.
 
-<badge>Bootstrap repository — implementation not yet present</badge>
+> **Status:** Bootstrap repository — implementation not yet present.
 
 ## Purpose
 
