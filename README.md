@@ -46,6 +46,18 @@ The follow-up review has also recorded 27 additional primary-language candidates
 
 The static engine review against the pinned `nspell 2.1.5` feature table is in `catalogue/dictionary-engine-review.json`. Fourteen of the 27 additional candidates have no documented unsupported directive beyond `SET`; 13 contain at least one further unsupported feature. This is not an engine test: **zero candidates have verified engine compatibility**, and no candidate is cleared for distribution.
 
+## Online, offline and combined dictionary use
+
+The required design supports all three modes across the ten products:
+
+- **Online:** Discover, download and update selected dictionaries through official Brightdesk resources.
+- **Offline:** Keep using installed dictionaries and spellchecking without internet access.
+- **Combined:** Use installed dictionaries immediately, check for official Brightdesk packs and updates while connected, and automatically fall back to installed dictionaries when disconnected.
+
+Spellchecking remains local in every mode. Document text is not sent to a remote spelling service. Internet access is optional for spelling checks, and third-party dictionary downloads are not permitted.
+
+This is the required architecture; the runtime integration and dictionary pack payloads are not yet verified as complete.
+
 ## Other localisation foundations
 
 Planned and ongoing shared capabilities include:
@@ -72,8 +84,8 @@ npm test
 npm run check:catalogue
 ```
 
-No third-party runtime service, customer account, subscription or cloud dictionary service is part of the design. Normal product use remains local and offline; customer internet activity is restricted to official Brightdesk Suite, product and language-resource updates.
+The dictionary system supports online, offline and combined operation. Internet access is optional for spelling checks; online catalogue, pack downloads and updates use official Brightdesk resources only. Spellchecking remains local, with automatic fallback to installed dictionaries when disconnected.
 
 ## Status and evidence
 
-No worldwide dictionary coverage claim should be made until actual dictionary pack payloads, licence records, engine compatibility tests, official release assets and offline installation checks are available. Unsupported or unverified languages must remain clearly identified.
+No worldwide dictionary coverage claim should be made until actual dictionary pack payloads, licence records, engine compatibility tests, official release assets and online, offline and combined-mode integration checks are available. Unsupported or unverified languages must remain clearly identified.
