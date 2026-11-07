@@ -9,8 +9,24 @@ const cataloguePath = path.join(__dirname, '..', 'catalogue', 'dictionaries.json
 const catalogue = JSON.parse(fs.readFileSync(cataloguePath, 'utf8'));
 const {
   validateDictionaryCatalogue,
-  validateDictionaryPackManifest
+  validateDictionaryPackIndex
 } = require('../src/dictionary-catalogue');
+
+function makePackIndex() {
+  return {
+    schemaVersion: 1,
+    catalogueRevision: catalogue.catalogueRevision,
+    releaseVersion: '0.1.0',
+    releaseRepository: 'connormolloy12/Brightdesk-Localization',
+    channel: 'brightdesk-official-update',
+    entries: catalogue.entries.map(entry => ({
+      id: entry.id,
+      locale: entry.locale,
+      status: 'not-built',
+      license: entry.license
+    }))
+  };
+}
 
 test('the worldwide source catalogue preserves every unique pinned language entry', () => {
   const result = validateDictionaryCatalogue(catalogue);
@@ -34,54 +50,49 @@ test('catalogue validation rejects an unpinned upstream revision', () => {
   assert.throws(() => validateDictionaryCatalogue(unpinned), /40-character commit SHA/i);
 });
 
-test('official pack manifests must match the catalogue and contain four hashed assets', () => {
-  const entry = catalogue.entries.find(item => item.id === 'en-au');
-  const manifest = {
-    schemaVersion: 1,
-    packId: entry.id,
-    locale: entry.locale,
-    name: entry.name,
-    catalogueRevision: catalogue.catalogueRevision,
-    upstreamRepository: 'wooorm/dictionaries',
-    upstreamRevision: catalogue.catalogueRevision,
-    engine: { name: 'nspell', compatibility: 'verified' },
-    license: { expression: entry.license, sourceUrl: `https://raw.githubusercontent.com/wooorm/dictionaries/${catalogue.catalogueRevision}/dictionaries/${entry.sourceFolder}/license` },
-    files: {
-      aff: { path: 'dictionary.aff', size: 128, sha256: 'a'.repeat(64) },
-      dic: { path: 'dictionary.dic', size: 2048, sha256: 'b'.repeat(64) },
-      license: { path: 'LICENSE.txt', size: 512, sha256: 'c'.repeat(64) },
-      attribution: { path: 'UPSTREAM_README.md', size: 256, sha256: 'd'.repeat(64) }
-    },
-    distribution: { channel: 'brightdesk-official-update', repository: 'connormolloy12/Brightdesk-Localization', assetName: 'Brightdesk-Dictionary-en-AU-1.0.0.bddict' }
-  };
-  const result = validateDictionaryPackManifest(manifest, catalogue);
-  assert.equal(result.locale, 'en-AU');
-  assert.equal(result.fileCount, 4);
+test('official pack index accounts for all languages without pretending unbuilt packs are installable', () => {
+  const index = makePackIndex();
+  const result = validateDictionaryPackIndex(index, catalogue);
+  assert.equal(result.catalogueEntries, 92);
+  assert.equal(result.indexedEntries, 92);
+  assert.equal(result.verifiedPacks, 0);
 });
 
-test('official pack manifests reject third-party runtime distribution and missing licence evidence', () => {
+test('verified language packs require a checksum, size, engine result and commit-linked tests', () => {
+  const index = makePackIndex();
   const entry = catalogue.entries.find(item => item.id === 'en-au');
-  const manifest = {
-    schemaVersion: 1,
-    packId: entry.id,
-    locale: entry.locale,
-    name: entry.name,
-    catalogueRevision: catalogue.catalogueRevision,
-    upstreamRepository: 'wooorm/dictionaries',
-    upstreamRevision: catalogue.catalogueRevision,
-    engine: { name: 'nspell', compatibility: 'verified' },
-    license: { expression: entry.license, sourceUrl: `https://raw.githubusercontent.com/wooorm/dictionaries/${catalogue.catalogueRevision}/dictionaries/${entry.sourceFolder}/license` },
-    files: {
-      aff: { path: 'dictionary.aff', size: 128, sha256: 'a'.repeat(64) },
-      dic: { path: 'dictionary.dic', size: 2048, sha256: 'b'.repeat(64) },
-      license: { path: 'LICENSE.txt', size: 512, sha256: 'c'.repeat(64) },
-      attribution: { path: 'UPSTREAM_README.md', size: 256, sha256: 'd'.repeat(64) }
-    },
-    distribution: { channel: 'third-party-runtime-download', assetName: 'dictionary.bddict' }
+  const record = index.entries.find(item => item.id === entry.id);
+  record.status = 'verified';
+  record.assetName = 'Brightdesk-Dictionary-en-AU-0.1.0.bddict';
+  record.assetSize = 1024 * 1024;
+  record.sha256 = 'a'.repeat(64);
+  record.engine = { name: 'nspell', compatibility: 'verified' };
+  record.verification = {
+    verifiedDate: '2026-11-07',
+    testSuiteCommit: 'b'.repeat(40),
+    testCount: 12
   };
-  assert.throws(() => validateDictionaryPackManifest(manifest, catalogue), /official Brightdesk update channel/i);
+  const result = validateDictionaryPackIndex(index, catalogue);
+  assert.equal(result.verifiedPacks, 1);
+  assert.equal(result.indexedEntries, 92);
+});
 
-  manifest.distribution.channel = 'brightdesk-official-update';
-  delete manifest.files.license;
-  assert.throws(() => validateDictionaryPackManifest(manifest, catalogue), /licence/i);
+test('pack index rejects third-party runtime distribution', () => {
+  const index = makePackIndex();
+  index.channel = 'third-party-runtime-download';
+  assert.throws(() => validateDictionaryPackIndex(index, catalogue), /official Brightdesk update channel/i);
+});
+
+test('unverified language packs cannot expose downloadable assets', () => {
+  const index = makePackIndex();
+  const record = index.entries.find(item => item.id === 'en-au');
+  record.assetName = 'Brightdesk-Dictionary-en-AU-0.1.0.bddict';
+  assert.throws(() => validateDictionaryPackIndex(index, catalogue), /before verification is complete/i);
+});
+
+test('verified language packs with a changed licence cannot be published', () => {
+  const index = makePackIndex();
+  const record = index.entries.find(item => item.id === 'en-au');
+  record.license = 'Proprietary';
+  assert.throws(() => validateDictionaryPackIndex(index, catalogue), /approved open-source/i);
 });
