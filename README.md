@@ -43,6 +43,9 @@ A pack is not marked `verified` until its redistribution licence and attribution
 
 The follow-up review has also recorded 27 additional primary-language candidates and one Norwegian regional-variant group. Their source paths and locale mappings are in `catalogue/dictionary-source-discovery.json`; observed licence declarations and blockers are in `catalogue/dictionary-license-review.json`. **Zero candidates are cleared for distribution.** A licence reference is not legal approval, and no candidate has been added to the approved pack index.
 
+
+The static engine review against the pinned `nspell 2.1.5` feature table is in `catalogue/dictionary-engine-review.json`. Fourteen of the 27 additional candidates have no documented unsupported directive beyond `SET`; 13 contain at least one further unsupported feature. This is not an engine test: **zero candidates have verified engine compatibility**, and no candidate is cleared for distribution.
+
 ## Other localisation foundations
 
 Planned and ongoing shared capabilities include:
