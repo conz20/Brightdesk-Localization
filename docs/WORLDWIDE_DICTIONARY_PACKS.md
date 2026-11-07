@@ -6,6 +6,18 @@ Brightdesk must grow broad, practical spelling-dictionary coverage for languages
 
 A language appearing in a catalogue is not proof that a usable dictionary is packaged, compatible with the spelling engine or available offline. Public claims must be based on a built pack, licence review, engine compatibility tests and verified release asset.
 
+## Required operating modes
+
+The shared dictionary system must support **online, offline and combined (hybrid) operation** across all ten products. These are complementary modes, not competing alternatives.
+
+- **Online:** When connected, Brightdesk can check the official Brightdesk dictionary catalogue, discover available language packs, download selected packs and check for pack updates. Dictionary files must come only from official Brightdesk distribution. Spellchecking itself still runs locally after a pack is installed.
+- **Offline:** Installed dictionaries remain available and spellchecking continues without an internet connection. Language selection and installed-pack settings remain local. A pack that has not been installed cannot be downloaded until an approved Brightdesk connection is available.
+- **Combined (hybrid):** Brightdesk uses installed local dictionaries immediately and checks the official Brightdesk source for additional packs and updates when a connection is available. If the connection is lost, it automatically continues with installed dictionaries without interrupting local spellchecking.
+
+Internet access is optional for normal spelling checks. Brightdesk must not send document text to a remote spelling service; online access is for official catalogue, dictionary-pack and update delivery. No customer account, subscription or third-party runtime dictionary host is required.
+
+These are required behaviours for the architecture. They are not a claim that the runtime integration or any dictionary pack is already complete or verified.
+
 ## Current evidence
 
 - **catalogue/dictionaries.json** is a pinned metadata snapshot of the **wooorm/dictionaries** repository at commit **8cfea406b505e4d7df52d5a19bce525df98c54ab**. The source snapshot date is 9 September 2024.
@@ -65,9 +77,11 @@ This is a **static feature comparison only**. It does not prove a dictionary loa
 2. Build one versioned .bddict asset per locale. Each pack contains its dictionary files, manifest, SHA-256 integrity values, source revision, licence expression, licence text and upstream attribution.
 3. Test every pack against the actual Brightdesk spelling engine before marking it **verified**. Test decoding, dictionary load, representative words, diacritics, script handling and important affix/compound rules. A pack that fails or lacks representative test evidence remains unavailable.
 4. Publish verified assets and the generated pack index through the official **Brightdesk-Localization** release channel. The index records the locale, version, exact asset filename, size, SHA-256, licence and compatibility evidence.
-5. Customer products may check and download a selected language pack only as an official Brightdesk resource update. Runtime URLs must point only to the official Brightdesk release channel; customers' products must never fetch dictionaries directly from upstream dictionary projects or other third parties.
-6. Verify the complete asset hash before installation. Install into a per-locale folder atomically, preserve existing user data, and retain local integrity checks so spellchecking works offline after installation.
-7. Keep language selection local. Multiple dictionaries may be installed at once. The editor roadmap includes per-document language selection and mixed-language passages where the product's editing model supports them.
+5. Customer products may check the official Brightdesk dictionary catalogue and download selected language packs or updates only through the official Brightdesk resource channel. Runtime URLs must point only to the official Brightdesk release channel; customers' products must never fetch dictionaries directly from upstream dictionary projects or other third parties.
+6. In online mode, use the official catalogue to discover available packs, retrieve approved pack metadata, download selected packs and check for updates. Downloaded packs are verified before installation.
+7. In offline mode, load installed packs from local storage and continue spellchecking without network access. Keep language selection, installed-pack records and integrity checks available locally.
+8. In combined mode, prefer installed local dictionaries for immediate checking while connected; use the official Brightdesk channel for pack discovery and updates. On connection loss, automatically continue with installed local dictionaries.
+9. Keep the spelling engine local in every mode. Do not transmit document text to an online spelling service. Keep language selection local. Multiple dictionaries may be installed at once; the editor roadmap includes per-document language selection and mixed-language passages where the product's editing model supports them.
 
 ## Pack index status
 
@@ -98,7 +112,10 @@ Use Node.js **24.22.2**:
 ## Customer requirements
 
 - No customer accounts, sign-in, passwords, subscriptions or paid tiers.
-- Normal spelling checks use installed local dictionaries and work offline.
-- Customer internet access is restricted to official Brightdesk Suite, product and language-resource updates.
-- No runtime access to third-party dictionary hosts, no cloud storage or remote spelling service.
-- Keep product scope fixed at the ten approved Brightdesk products. Brightdesk-AI and Localization are engineering infrastructure, not customer applications.
+- Support online, offline and combined (hybrid) dictionary operation across all ten products.
+- Online mode may discover, download and update language packs only through the official Brightdesk resource channel.
+- Offline mode must continue spellchecking with installed local dictionaries and must not require a network connection.
+- Combined mode must use installed dictionaries immediately, check official Brightdesk resources when connected, and fall back automatically to installed dictionaries when disconnected.
+- Spellchecking stays local in every mode; document text is never sent to a remote spelling service.
+- No runtime access to third-party dictionary hosts, no cloud storage and no paid language service.
+- Keep product scope fixed at the ten approved Brightdesk products. Brightdesk-AI and Localization are engineering infrastructure, not customer products.
