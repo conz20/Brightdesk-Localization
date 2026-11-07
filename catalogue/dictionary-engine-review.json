@@ -10,49 +10,738 @@
     "supportReference": "https://github.com/wooorm/nspell/blob/2.1.5/readme.md#affix-options",
     "supportReferenceBlobSha": "ea528309e19ee999cb0b34f3e2b133ae3bd735c3",
     "method": "Static comparison of directive names in pinned Hunspell .aff files with the checked/unchecked affix-option table in the exact nspell 2.1.5 README. This is not execution of nspell and is not a compatibility test.",
-    "documentedSupportedDirectives": ["COMPOUNDMIN","COMPOUNDRULE","FLAG","FORBIDDENWORD","FORBIDWARN","ICONV","KEEPCASE","KEY","NEEDAFFIX","NOSUGGEST","OCONV","ONLYINCOMPOUND","PFX","REP","SFX","TRY","WARN","WORDCHARS"],
-    "documentedNotSupportedDirectives": ["AF","BREAK","CHECKCOMPOUNDDUP","CHECKCOMPOUNDCASE","CHECKCOMPOUNDPATTERN","CHECKCOMPOUNDREP","CHECKCOMPOUNDTRIPLE","CHECKSHARPS","CIRCUMFIX","COMPLEXPREFIXES","COMPOUNDBEGIN","COMPOUNDFLAG","COMPOUNDFORBIDFLAG","COMPOUNDMIDDLE","COMPOUNDMORESUFFIXES","COMPOUNDPERMITFLAG","COMPOUNDROOT","COMPOUNDSYLLABLE","COMPOUNDWORDMAX","FORCEUCASE","FULLSTRIP","IGNORE","LANG","LEMMA_PRESENT","MAP","MAXCPDSUGS","MAXDIFF","MAXNGRAMSUGS","NOSPLITSUGS","ONLYMAXDIFF","PHONE","PSEUDOROOT","SET","SIMPLIFIEDTRIPLE","SUBSTANDARD","SUGSWITHDOTS","SYLLABLENUM"],
+    "documentedSupportedDirectives": [
+      "COMPOUNDMIN",
+      "COMPOUNDRULE",
+      "FLAG",
+      "FORBIDDENWORD",
+      "FORBIDWARN",
+      "ICONV",
+      "KEEPCASE",
+      "KEY",
+      "NEEDAFFIX",
+      "NOSUGGEST",
+      "OCONV",
+      "ONLYINCOMPOUND",
+      "PFX",
+      "REP",
+      "SFX",
+      "TRY",
+      "WARN",
+      "WORDCHARS"
+    ],
+    "documentedNotSupportedDirectives": [
+      "AF",
+      "BREAK",
+      "CHECKCOMPOUNDDUP",
+      "CHECKCOMPOUNDCASE",
+      "CHECKCOMPOUNDPATTERN",
+      "CHECKCOMPOUNDREP",
+      "CHECKCOMPOUNDTRIPLE",
+      "CHECKSHARPS",
+      "CIRCUMFIX",
+      "COMPLEXPREFIXES",
+      "COMPOUNDBEGIN",
+      "COMPOUNDFLAG",
+      "COMPOUNDFORBIDFLAG",
+      "COMPOUNDMIDDLE",
+      "COMPOUNDMORESUFFIXES",
+      "COMPOUNDPERMITFLAG",
+      "COMPOUNDROOT",
+      "COMPOUNDSYLLABLE",
+      "COMPOUNDWORDMAX",
+      "FORCEUCASE",
+      "FULLSTRIP",
+      "IGNORE",
+      "LANG",
+      "LEMMA_PRESENT",
+      "MAP",
+      "MAXCPDSUGS",
+      "MAXDIFF",
+      "MAXNGRAMSUGS",
+      "NOSPLITSUGS",
+      "ONLYMAXDIFF",
+      "PHONE",
+      "PSEUDOROOT",
+      "SET",
+      "SIMPLIFIEDTRIPLE",
+      "SUBSTANDARD",
+      "SUGSWITHDOTS",
+      "SYLLABLENUM"
+    ],
     "setEncodingHandling": "nspell documents SET as unsupported. Brightdesk's current service has a byte-decoding step that reads SET and converts the affix and word-list files to Unicode before handing strings to nspell. The SET line is not stripped. The complete route still requires an executable regression test against real candidate files.",
     "unlistedDirectiveHandling": "Directives not documented in the nspell table are listed separately. The nspell 2.1.5 parser's default branch stores unknown directive names and their first values as generic flags; this is not equivalent to implementing the directive's semantics."
   },
   "candidateReviews": [
-    {"id":"af-za","locale":"af-ZA","affixFile":"af_ZA/af_ZA.aff","affixBlobSha":"33348f4ed8e11a04f146edc79debd6c983d4cc2d","directives":["BREAK","COMPOUNDMIN","COMPOUNDRULE","MAP","NOSPLITSUGS","ONLYINCOMPOUND","PFX","REP","SET","SFX","TRY","WORDCHARS"],"documentedNotSupportedFound":["BREAK","MAP","NOSPLITSUGS","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"an-es","locale":"an-ES","affixFile":"an_ES/an_ES.aff","affixBlobSha":"150d64a37acf293eef1c4979cd17d8ba14cc6b13","directives":["FLAG","ICONV","NEEDAFFIX","NOSUGGEST","PFX","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","performanceNote":"The affix file is unusually large and contains a very high number of suffix rules; measure load time and memory on supported platforms."},
-    {"id":"ar","locale":"ar","affixFile":"ar/ar.aff","affixBlobSha":"42285cff6415879518b46bd05ce9d89e4a30d153","directives":["AF","AM","FLAG","ICONV","IGNORE","KEY","MAP","PFX","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["AF","IGNORE","MAP","SET"],"unlistedDirectives":["AM"],"reviewStatus":"static-review-only","compatibility":"not-tested","riskNote":"AF flag-vector aliases and AM morphology aliases require direct parser tests; do not assume word flags behave as intended."},
-    {"id":"as-in","locale":"as-IN","affixFile":"as_IN/as_IN.aff","affixBlobSha":"d7870e21959c22d88b293b51d10dd725c1264d0b","directives":["LANG","SET","TRY"],"documentedNotSupportedFound":["LANG","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"be-by","locale":"be-BY","affixFile":"be_BY/be-official.aff","affixBlobSha":"4c1aa6651e3e51cbc9835e69e62dd22e333afaaf","directives":["FLAG","SET","SFX","TRY","WORDCHARS"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","performanceNote":"Contains a very large suffix-rule table; measure load time and memory."},
-    {"id":"bn-bd","locale":"bn-BD","affixFile":"bn_BD/bn_BD.aff","affixBlobSha":"969885f6f73bd6fe655979110238d4d20753c844","directives":["CIRCUMFIX","ICONV","MAP","PFX","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["CIRCUMFIX","MAP","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","riskNote":"The separate licence review also finds that the generic GPL text is not enough to establish a dictionary-specific licence grant."},
-    {"id":"bo","locale":"bo","affixFile":"bo/bo.aff","affixBlobSha":"f583723c1669f88aa09205c26e8e7562b63f04b8","directives":["IGNORE","LANGCODE","NEEDAFFIX","NOSPLITSUGS","REP","SET","SFX"],"documentedNotSupportedFound":["IGNORE","NOSPLITSUGS","SET"],"unlistedDirectives":["LANGCODE"],"reviewStatus":"static-review-only","compatibility":"not-tested","tokenizerCaveat":"The upstream README describes syllable-level Tibetan spell checking and says Hunspell alone cannot check compound words; product tokenization and expected use need a dedicated test."},
-    {"id":"bs-ba","locale":"bs-BA","affixFile":"bs_BA/bs_BA.aff","affixBlobSha":"196ab5e9d9f84eeb19904ef8794a87d0eeb88e33","directives":["SET","SFX","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"ckb","locale":"ckb","affixFile":"ckb/dictionaries/ckb.aff","affixBlobSha":"df5601ab487784e5b9d43c1804638f77d36e2746","directives":["BREAK","COMPLEXPREFIXES","IGNORE","KEY","LANG","PFX","REP","SET","SFX","TRY","WORDCHARS"],"documentedNotSupportedFound":["BREAK","COMPLEXPREFIXES","IGNORE","LANG","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"gu-in","locale":"gu-IN","affixFile":"gu_IN/gu_IN.aff","affixBlobSha":"201a8688d0fbcd0b7981cb84b4688e3c04bab82d","directives":["SET","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"gug-py","locale":"gug-PY","affixFile":"gug/gug.aff","affixBlobSha":"0a6c117cc1a9d9bd776ed26a093828263cfd9b72","directives":["MAP","SET","WORDCHARS"],"documentedNotSupportedFound":["MAP","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"hi-in","locale":"hi-IN","affixFile":"hi_IN/hi_IN.aff","affixBlobSha":"6fca3ed326ab982de207ae120efc1659fc90d093","directives":["BREAK","ICONV","KEY","MAP","MAXDIFF","MAXNGRAMSUGS","PFX","REP","SET","SFX","TRY","WORDCHARS"],"documentedNotSupportedFound":["BREAK","MAP","MAXDIFF","MAXNGRAMSUGS","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"id-id","locale":"id-ID","affixFile":"id/id_ID.aff","affixBlobSha":"6b1b68cdc83246434c2c87358dbd56470c26b17a","directives":["CIRCUMFIX","FLAG","NEEDAFFIX","PFX","REP","SET","SFX","TRY","WORDCHARS"],"documentedNotSupportedFound":["CIRCUMFIX","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"kmr-latn","locale":"kmr-Latn","affixFile":"kmr_Latn/kmr_Latn.aff","affixBlobSha":"502c19dc60989f443938f7210e6dc64509f540e4","directives":["PFX","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"kn-in","locale":"kn-IN","affixFile":"kn_IN/kn_IN.aff","affixBlobSha":"fba392988626691a70022ec0d484cdd7ff2db3be","directives":["FLAG","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"lij-it","locale":"lij-IT","affixFile":"lij_IT/lij_IT.aff","affixBlobSha":"b43b189456ca8f8e324cc64d1c171e192fb13ee4","directives":["COMPOUNDMIN","COMPOUNDRULE","COMPOUNDWORDMAX","FLAG","FORBIDDENWORD","HOME","ICONV","KEY","LANG","MAP","MAXCPDSUGS","NAME","NEEDAFFIX","NOSUGGEST","OCONV","ONLYINCOMPOUND","PFX","REP","SET","SFX","SUBSTANDARD","TRY","VERSION","WORDCHARS"],"documentedNotSupportedFound":["COMPOUNDWORDMAX","LANG","MAP","MAXCPDSUGS","SET","SUBSTANDARD"],"unlistedDirectives":["HOME","NAME","VERSION"],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"lo-la","locale":"lo-LA","affixFile":"lo_LA/lo_LA.aff","affixBlobSha":"979e3c22848ef7ff29a867191ddafaacbc4d4fbc","directives":["SET"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","tokenizerCaveat":"Lao word segmentation is not established by the current whitespace-oriented product checker; validate a dedicated segmenter or alternate tokenization before claiming support."},
-    {"id":"mr-in","locale":"mr-IN","affixFile":"mr_IN/mr_IN.aff","affixBlobSha":"047cf17415d0c59b8b40e0dad7d09f8354e341c7","directives":["BREAK","COMPOUNDFLAG","COMPOUNDMIN","FORBIDDENWORD","ICONV","IGNORE","MAXCPDSUGS","NEEDAFFIX","NOSPLITSUGS","NOSUGGEST","PFX","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["BREAK","COMPOUNDFLAG","IGNORE","MAXCPDSUGS","NOSPLITSUGS","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"or-in","locale":"or-IN","affixFile":"or_IN/or_IN.aff","affixBlobSha":"d319ac7c9d95b34b58da34d0e44829b3e5e8ab40","directives":["SET","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"pa-in","locale":"pa-IN","affixFile":"pa_IN/pa_IN.aff","affixBlobSha":"7dc4e17b11394bb6522c8e1cfcac9bff0b5b7426","directives":["SET","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"sa-in","locale":"sa-IN","affixFile":"sa_IN/sa_IN.aff","affixBlobSha":"16e694609510c8dff0a745ff668fedaea94706e7","directives":["BREAK","ICONV","IGNORE","MAXCPDSUGS","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["BREAK","IGNORE","MAXCPDSUGS","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","performanceNote":"The dictionary file is approximately 15.5 MB before packaging; measure load time and memory."},
-    {"id":"si-lk","locale":"si-LK","affixFile":"si_LK/si_LK.aff","affixBlobSha":"aba49c35e78a5fd341479c2a27ba5723b11395f9","directives":["FLAG","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","performanceNote":"Contains a very large suffix-rule table; measure load time and memory."},
-    {"id":"sq-al","locale":"sq-AL","affixFile":"sq_AL/sq_AL.aff","affixBlobSha":"62978266524af9304e2c296b3ef76521b0338fd4","directives":["PFX","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"sw-tz","locale":"sw-TZ","affixFile":"sw_TZ/sw_TZ.aff","affixBlobSha":"c1371abd05488f2d4f7dd27c35da5939a75dbbb7","directives":["PFX","SET","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","performanceNote":"The source wordlist includes several separately credited upstream wordlist contributions; see licence review before any packaging."},
-    {"id":"ta-in","locale":"ta-IN","affixFile":"ta_IN/ta_IN.aff","affixBlobSha":"985b2107110dd6bff12e6321956053afdbb168ff","directives":["PFX","REP","SET","SFX","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"te-in","locale":"te-IN","affixFile":"te_IN/te_IN.aff","affixBlobSha":"148aca62107fa52eb2f8f2671e5ba2a6bd0724d8","directives":["SET","TRY"],"documentedNotSupportedFound":["SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested"},
-    {"id":"th-th","locale":"th-TH","affixFile":"th_TH/th_TH.aff","affixBlobSha":"c830be2f7aecbd566dbddc1dda55f771371d4fd0","directives":["KEY","MAP","REP","SET"],"documentedNotSupportedFound":["MAP","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","tokenizerCaveat":"Thai text does not use spaces as a universal word separator. Brightdesk's current word-matching expression does not provide Thai word segmentation; a dedicated tokenizer is needed before reliable checking can be claimed."}
+    {
+      "id": "af-za",
+      "locale": "af-ZA",
+      "affixFile": "af_ZA/af_ZA.aff",
+      "affixBlobSha": "33348f4ed8e11a04f146edc79debd6c983d4cc2d",
+      "directives": [
+        "BREAK",
+        "COMPOUNDMIN",
+        "COMPOUNDRULE",
+        "MAP",
+        "NOSPLITSUGS",
+        "ONLYINCOMPOUND",
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY",
+        "WORDCHARS"
+      ],
+      "documentedNotSupportedFound": [
+        "BREAK",
+        "MAP",
+        "NOSPLITSUGS",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "an-es",
+      "locale": "an-ES",
+      "affixFile": "an_ES/an_ES.aff",
+      "affixBlobSha": "150d64a37acf293eef1c4979cd17d8ba14cc6b13",
+      "directives": [
+        "FLAG",
+        "ICONV",
+        "NEEDAFFIX",
+        "NOSUGGEST",
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "performanceNote": "The affix file is unusually large and contains a very high number of suffix rules; measure load time and memory on supported platforms."
+    },
+    {
+      "id": "ar",
+      "locale": "ar",
+      "affixFile": "ar/ar.aff",
+      "affixBlobSha": "42285cff6415879518b46bd05ce9d89e4a30d153",
+      "directives": [
+        "AF",
+        "AM",
+        "FLAG",
+        "ICONV",
+        "IGNORE",
+        "KEY",
+        "MAP",
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "AF",
+        "IGNORE",
+        "MAP",
+        "SET"
+      ],
+      "unlistedDirectives": [
+        "AM"
+      ],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "riskNote": "AF flag-vector aliases and AM morphology aliases require direct parser tests; do not assume word flags behave as intended."
+    },
+    {
+      "id": "as-in",
+      "locale": "as-IN",
+      "affixFile": "as_IN/as_IN.aff",
+      "affixBlobSha": "d7870e21959c22d88b293b51d10dd725c1264d0b",
+      "directives": [
+        "LANG",
+        "SET",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "LANG",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "be-by",
+      "locale": "be-BY",
+      "affixFile": "be_BY/be-official.aff",
+      "affixBlobSha": "4c1aa6651e3e51cbc9835e69e62dd22e333afaaf",
+      "directives": [
+        "FLAG",
+        "SET",
+        "SFX",
+        "TRY",
+        "WORDCHARS"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "performanceNote": "Contains a very large suffix-rule table; measure load time and memory."
+    },
+    {
+      "id": "bn-bd",
+      "locale": "bn-BD",
+      "affixFile": "bn_BD/bn_BD.aff",
+      "affixBlobSha": "969885f6f73bd6fe655979110238d4d20753c844",
+      "directives": [
+        "CIRCUMFIX",
+        "ICONV",
+        "MAP",
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "CIRCUMFIX",
+        "MAP",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "riskNote": "The separate licence review also finds that the generic GPL text is not enough to establish a dictionary-specific licence grant."
+    },
+    {
+      "id": "bo",
+      "locale": "bo",
+      "affixFile": "bo/bo.aff",
+      "affixBlobSha": "f583723c1669f88aa09205c26e8e7562b63f04b8",
+      "directives": [
+        "IGNORE",
+        "LANGCODE",
+        "NEEDAFFIX",
+        "NOSPLITSUGS",
+        "REP",
+        "SET",
+        "SFX"
+      ],
+      "documentedNotSupportedFound": [
+        "IGNORE",
+        "NOSPLITSUGS",
+        "SET"
+      ],
+      "unlistedDirectives": [
+        "LANGCODE"
+      ],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "tokenizerCaveat": "The upstream README describes syllable-level Tibetan spell checking and says Hunspell alone cannot check compound words; product tokenization and expected use need a dedicated test."
+    },
+    {
+      "id": "bs-ba",
+      "locale": "bs-BA",
+      "affixFile": "bs_BA/bs_BA.aff",
+      "affixBlobSha": "196ab5e9d9f84eeb19904ef8794a87d0eeb88e33",
+      "directives": [
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "ckb",
+      "locale": "ckb",
+      "affixFile": "ckb/dictionaries/ckb.aff",
+      "affixBlobSha": "df5601ab487784e5b9d43c1804638f77d36e2746",
+      "directives": [
+        "BREAK",
+        "COMPLEXPREFIXES",
+        "IGNORE",
+        "KEY",
+        "LANG",
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY",
+        "WORDCHARS"
+      ],
+      "documentedNotSupportedFound": [
+        "BREAK",
+        "COMPLEXPREFIXES",
+        "IGNORE",
+        "LANG",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "gu-in",
+      "locale": "gu-IN",
+      "affixFile": "gu_IN/gu_IN.aff",
+      "affixBlobSha": "201a8688d0fbcd0b7981cb84b4688e3c04bab82d",
+      "directives": [
+        "SET",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "gug-py",
+      "locale": "gug-PY",
+      "affixFile": "gug/gug.aff",
+      "affixBlobSha": "0a6c117cc1a9d9bd776ed26a093828263cfd9b72",
+      "directives": [
+        "MAP",
+        "SET",
+        "WORDCHARS"
+      ],
+      "documentedNotSupportedFound": [
+        "MAP",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "hi-in",
+      "locale": "hi-IN",
+      "affixFile": "hi_IN/hi_IN.aff",
+      "affixBlobSha": "6fca3ed326ab982de207ae120efc1659fc90d093",
+      "directives": [
+        "BREAK",
+        "ICONV",
+        "KEY",
+        "MAP",
+        "MAXDIFF",
+        "MAXNGRAMSUGS",
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY",
+        "WORDCHARS"
+      ],
+      "documentedNotSupportedFound": [
+        "BREAK",
+        "MAP",
+        "MAXDIFF",
+        "MAXNGRAMSUGS",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "id-id",
+      "locale": "id-ID",
+      "affixFile": "id/id_ID.aff",
+      "affixBlobSha": "6b1b68cdc83246434c2c87358dbd56470c26b17a",
+      "directives": [
+        "CIRCUMFIX",
+        "FLAG",
+        "NEEDAFFIX",
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY",
+        "WORDCHARS"
+      ],
+      "documentedNotSupportedFound": [
+        "CIRCUMFIX",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "kmr-latn",
+      "locale": "kmr-Latn",
+      "affixFile": "kmr_Latn/kmr_Latn.aff",
+      "affixBlobSha": "502c19dc60989f443938f7210e6dc64509f540e4",
+      "directives": [
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "kn-in",
+      "locale": "kn-IN",
+      "affixFile": "kn_IN/kn_IN.aff",
+      "affixBlobSha": "fba392988626691a70022ec0d484cdd7ff2db3be",
+      "directives": [
+        "FLAG",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "lij-it",
+      "locale": "lij-IT",
+      "affixFile": "lij_IT/lij_IT.aff",
+      "affixBlobSha": "b43b189456ca8f8e324cc64d1c171e192fb13ee4",
+      "directives": [
+        "COMPOUNDMIN",
+        "COMPOUNDRULE",
+        "COMPOUNDWORDMAX",
+        "FLAG",
+        "FORBIDDENWORD",
+        "HOME",
+        "ICONV",
+        "KEY",
+        "LANG",
+        "MAP",
+        "MAXCPDSUGS",
+        "NAME",
+        "NEEDAFFIX",
+        "NOSUGGEST",
+        "OCONV",
+        "ONLYINCOMPOUND",
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "SUBSTANDARD",
+        "TRY",
+        "VERSION",
+        "WORDCHARS"
+      ],
+      "documentedNotSupportedFound": [
+        "COMPOUNDWORDMAX",
+        "LANG",
+        "MAP",
+        "MAXCPDSUGS",
+        "SET",
+        "SUBSTANDARD"
+      ],
+      "unlistedDirectives": [
+        "HOME",
+        "NAME",
+        "VERSION"
+      ],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "lo-la",
+      "locale": "lo-LA",
+      "affixFile": "lo_LA/lo_LA.aff",
+      "affixBlobSha": "979e3c22848ef7ff29a867191ddafaacbc4d4fbc",
+      "directives": [
+        "SET"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "tokenizerCaveat": "Lao word segmentation is not established by the current whitespace-oriented product checker; validate a dedicated segmenter or alternate tokenization before claiming support."
+    },
+    {
+      "id": "mr-in",
+      "locale": "mr-IN",
+      "affixFile": "mr_IN/mr_IN.aff",
+      "affixBlobSha": "047cf17415d0c59b8b40e0dad7d09f8354e341c7",
+      "directives": [
+        "BREAK",
+        "COMPOUNDFLAG",
+        "COMPOUNDMIN",
+        "FORBIDDENWORD",
+        "ICONV",
+        "IGNORE",
+        "MAXCPDSUGS",
+        "NEEDAFFIX",
+        "NOSPLITSUGS",
+        "NOSUGGEST",
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "BREAK",
+        "COMPOUNDFLAG",
+        "IGNORE",
+        "MAXCPDSUGS",
+        "NOSPLITSUGS",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "or-in",
+      "locale": "or-IN",
+      "affixFile": "or_IN/or_IN.aff",
+      "affixBlobSha": "d319ac7c9d95b34b58da34d0e44829b3e5e8ab40",
+      "directives": [
+        "SET",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "pa-in",
+      "locale": "pa-IN",
+      "affixFile": "pa_IN/pa_IN.aff",
+      "affixBlobSha": "7dc4e17b11394bb6522c8e1cfcac9bff0b5b7426",
+      "directives": [
+        "SET",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "sa-in",
+      "locale": "sa-IN",
+      "affixFile": "sa_IN/sa_IN.aff",
+      "affixBlobSha": "16e694609510c8dff0a745ff668fedaea94706e7",
+      "directives": [
+        "BREAK",
+        "ICONV",
+        "IGNORE",
+        "MAXCPDSUGS",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "BREAK",
+        "IGNORE",
+        "MAXCPDSUGS",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "performanceNote": "The dictionary file is approximately 15.5 MB before packaging; measure load time and memory."
+    },
+    {
+      "id": "si-lk",
+      "locale": "si-LK",
+      "affixFile": "si_LK/si_LK.aff",
+      "affixBlobSha": "aba49c35e78a5fd341479c2a27ba5723b11395f9",
+      "directives": [
+        "FLAG",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "performanceNote": "Contains a very large suffix-rule table; measure load time and memory."
+    },
+    {
+      "id": "sq-al",
+      "locale": "sq-AL",
+      "affixFile": "sq_AL/sq_AL.aff",
+      "affixBlobSha": "62978266524af9304e2c296b3ef76521b0338fd4",
+      "directives": [
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "sw-tz",
+      "locale": "sw-TZ",
+      "affixFile": "sw_TZ/sw_TZ.aff",
+      "affixBlobSha": "c1371abd05488f2d4f7dd27c35da5939a75dbbb7",
+      "directives": [
+        "PFX",
+        "SET",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "performanceNote": "The source wordlist includes several separately credited upstream wordlist contributions; see licence review before any packaging."
+    },
+    {
+      "id": "ta-in",
+      "locale": "ta-IN",
+      "affixFile": "ta_IN/ta_IN.aff",
+      "affixBlobSha": "985b2107110dd6bff12e6321956053afdbb168ff",
+      "directives": [
+        "PFX",
+        "REP",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "te-in",
+      "locale": "te-IN",
+      "affixFile": "te_IN/te_IN.aff",
+      "affixBlobSha": "148aca62107fa52eb2f8f2671e5ba2a6bd0724d8",
+      "directives": [
+        "SET",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested"
+    },
+    {
+      "id": "th-th",
+      "locale": "th-TH",
+      "affixFile": "th_TH/th_TH.aff",
+      "affixBlobSha": "c830be2f7aecbd566dbddc1dda55f771371d4fd0",
+      "directives": [
+        "KEY",
+        "MAP",
+        "REP",
+        "SET"
+      ],
+      "documentedNotSupportedFound": [
+        "MAP",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "tokenizerCaveat": "Thai text does not use spaces as a universal word separator. Brightdesk's current word-matching expression does not provide Thai word segmentation; a dedicated tokenizer is needed before reliable checking can be claimed."
+    }
   ],
   "regionalVariantReviews": [
-    {"id":"no-nb","locale":"nb-NO","affixFile":"no/nb_NO.aff","affixBlobSha":"33ec7dfa33e3ee3528a469ec07e817d1a504a3b6","directives":["CHECKCOMPOUNDTRIPLE","COMPOUNDFLAG","COMPOUNDMIN","PFX","SET","SFX","SIMPLIFIEDTRIPLE","TRY"],"documentedNotSupportedFound":["CHECKCOMPOUNDTRIPLE","COMPOUNDFLAG","SET","SIMPLIFIEDTRIPLE"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","mapsToExistingCatalogueLocale":"nb"},
-    {"id":"no-nn","locale":"nn-NO","affixFile":"no/nn_NO.aff","affixBlobSha":"561b8e48e5adc290a4232abd7f0251b42d65fdf4","directives":["COMPOUNDFLAG","COMPOUNDMIN","PFX","SET","SFX","TRY"],"documentedNotSupportedFound":["COMPOUNDFLAG","SET"],"unlistedDirectives":[],"reviewStatus":"static-review-only","compatibility":"not-tested","mapsToExistingCatalogueLocale":"nn"}
+    {
+      "id": "no-nb",
+      "locale": "nb-NO",
+      "affixFile": "no/nb_NO.aff",
+      "affixBlobSha": "33ec7dfa33e3ee3528a469ec07e817d1a504a3b6",
+      "directives": [
+        "CHECKCOMPOUNDTRIPLE",
+        "COMPOUNDFLAG",
+        "COMPOUNDMIN",
+        "PFX",
+        "SET",
+        "SFX",
+        "SIMPLIFIEDTRIPLE",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "CHECKCOMPOUNDTRIPLE",
+        "COMPOUNDFLAG",
+        "SET",
+        "SIMPLIFIEDTRIPLE"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "mapsToExistingCatalogueLocale": "nb"
+    },
+    {
+      "id": "no-nn",
+      "locale": "nn-NO",
+      "affixFile": "no/nn_NO.aff",
+      "affixBlobSha": "561b8e48e5adc290a4232abd7f0251b42d65fdf4",
+      "directives": [
+        "COMPOUNDFLAG",
+        "COMPOUNDMIN",
+        "PFX",
+        "SET",
+        "SFX",
+        "TRY"
+      ],
+      "documentedNotSupportedFound": [
+        "COMPOUNDFLAG",
+        "SET"
+      ],
+      "unlistedDirectives": [],
+      "reviewStatus": "static-review-only",
+      "compatibility": "not-tested",
+      "mapsToExistingCatalogueLocale": "nn"
+    }
   ],
   "summary": {
     "additionalPrimaryLanguageCandidates": 27,
     "regionalLocaleVariants": 2,
-    "candidatesWithNoDocumentedUnsupportedDirectivesOtherThanSet": 13,
-    "candidatesWithAtLeastOneDocumentedUnsupportedDirectiveOtherThanSet": 14,
+    "candidatesWithNoDocumentedUnsupportedDirectivesOtherThanSet": 14,
+    "candidatesWithAtLeastOneDocumentedUnsupportedDirectiveOtherThanSet": 13,
     "compatibilityVerified": 0,
     "distributionCleared": 0,
     "note": "The group with no documented unsupported affix directives is not automatically compatible. Actual parser tests, representative spelling tests, script tokenization, source licence clearance, performance and product integration remain mandatory."
