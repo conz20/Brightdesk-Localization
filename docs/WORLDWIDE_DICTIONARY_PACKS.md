@@ -24,16 +24,18 @@ The pinned wooorm snapshot is not the only possible source of language coverage.
 - **elastic/hunspell** — its configuration enumerates a wider range of variants and records source/license metadata, but some records explicitly say the licence is unavailable or "None".
 - **plainlib/dictionaries** — a 120+ language/variant aggregate is useful for discovery, but its README says the authoritative licence remains the original upstream licence and it does not provide a complete machine-readable per-file licence list.
 
-The current 92-entry catalogue contains **59 distinct primary language subtags**; the remaining entries include regional or script variants. A conservative primary-subtag comparison against the LibreOffice folder names surfaced 28 additional candidate language codes not represented by the current baseline:
+The current 92-entry catalogue contains **59 distinct primary language subtags**; the remaining entries include regional or script variants. A conservative primary-subtag comparison against LibreOffice folder names surfaced 28 candidate folder codes not represented by the current baseline:
 
 **af, an, ar, as, be, bn, bo, bs, ckb, gu, gug, hi, id, kmr, kn, lij, lo, mr, no, or, pa, sa, si, sq, sw, ta, te, th.**
 
-This is a discovery shortlist only. Some may map to an existing variant under a different code; each requires explicit locale mapping, source-file inspection, redistribution licence review, script/encoding review and spelling-engine compatibility testing before being added as an approved catalogue entry.
+The follow-up tree inspection identified **27 additional primary-language candidates** with a visible .aff and .dic file pair. The no source folder is different: it contains separate nb_NO and nn_NO dictionary pairs, which map to the existing Bokmål (nb) and Nynorsk (nn) baseline entries. It is therefore tracked as a regional-variant review group, not counted as a new primary language. The proposed locale tags and exact source-file paths are recorded in **catalogue/dictionary-source-discovery.json**.
+
+This is a discovery shortlist only. The registry marks every entry **discovery-only**, **licence review pending** and **engine compatibility not tested**. Some source folders have no obvious licence file; others include one or more notices that still need to be read and matched to the actual dictionary files. A visible licence filename is not proof that redistribution is permitted. None of these candidates is added to the approved dictionary catalogue or pack index.
 
 Pinned source revisions checked on 7 November 2026:
-- LibreOffice/dictionaries: `c0865a85eb67dc377f2cf8e8fe2c4fa9e53f0dcb` (latest commit 6 November 2026).
-- JetBrains/hunspell-dictionaries: `d333eb4b532941468e9edaa7658cefaf4606714f` (latest commit 23 February 2018; discovery-only due to age).
-- elastic/hunspell: `cc1e74c4ca711f0625f6b73f883197794379aa97` (latest commit 25 October 2014; discovery-only due to age and mixed/unknown licence metadata).
+- LibreOffice/dictionaries:  c0865a85eb67dc377f2cf8e8fe2c4fa9e53f0dcb (latest commit 6 November 2026).
+- JetBrains/hunspell-dictionaries:  d333eb4b532941468e9edaa7658cefaf4606714f (latest commit 23 February 2018; discovery-only due to age).
+- elastic/hunspell:  cc1e74c4ca711f0625f6b73f883197794379aa97 (latest commit 25 October 2014; discovery-only due to age and mixed/unknown licence metadata).
 
 These counts are repository folder counts, not unique-language counts and not verified downloadable-pack counts. Collections overlap and may contain different versions, naming conventions, duplicate variants, unsupported rules or restrictive/unresolved licences. Do not merge them directly into the approved catalogue. For each new candidate, first map the exact source commit, locale tag, dictionary files, authors, redistribution licence and full notice; then run the same compatibility and integrity gates as existing entries.
 
@@ -42,7 +44,7 @@ Discovery references: [LibreOffice dictionaries](https://github.com/LibreOffice/
 ## Distribution architecture
 
 1. **Pinned source acquisition happens during Brightdesk's build/release preparation**, never from a customer's running product. Each pack build uses the exact upstream commit recorded in the catalogue and stores the original licence and attribution evidence.
-2. Build one versioned **.bddict** asset per locale. Each pack contains its dictionary files, manifest, SHA-256 integrity values, source revision, licence expression, licence text and upstream attribution.
+2. Build one versioned .bddict asset per locale. Each pack contains its dictionary files, manifest, SHA-256 integrity values, source revision, licence expression, licence text and upstream attribution.
 3. Test every pack against the actual Brightdesk spelling engine before marking it **verified**. Test decoding, dictionary load, representative words, diacritics, script handling and important affix/compound rules. A pack that fails or lacks representative test evidence remains unavailable.
 4. Publish verified assets and the generated pack index through the official **Brightdesk-Localization** release channel. The index records the locale, version, exact asset filename, size, SHA-256, licence and compatibility evidence.
 5. Customer products may check and download a selected language pack only as an official Brightdesk resource update. Runtime URLs must point only to the official Brightdesk release channel; customers' products must never fetch dictionaries directly from upstream dictionary projects or other third parties.
@@ -73,7 +75,7 @@ Use Node.js **24.22.2**:
 
 - **npm run check:catalogue** validates the pinned source catalogue and the full 92-entry availability index.
 - **npm test** validates unique IDs/locales, pinned source revisions, official-only distribution, licence alignment and the rule that unverified packs cannot be downloaded.
-- The repository's quality workflow uses an already registered self-hosted runner; it does not request paid hosted runners.
+- The repository's quality workflow uses a self-hosted runner, not paid hosted runners. The current check is queued because no eligible runner is available; no test pass is claimed for this revision.
 
 ## Customer requirements
 
