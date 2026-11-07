@@ -20,10 +20,77 @@ function assertString(value, field, maxLength = 200) {
 function validateLicenseExpression(expression) {
   assertString(expression, 'Dictionary licence expression');
   const normalized = expression.trim().replace(/\s+/g, ' ');
-  const identifiers = normalized.replaceAll('(', '').replaceAll(')', '').split(/\s+(?:OR|AND)\s+/);
-  if (identifiers.some(identifier => !APPROVED_LICENSES.has(identifier))) {
-    throw new Error('Dictionary licence is not on the approved open-source/public-domain list.');
+  const tokens = [];
+  let index = 0;
+
+  while (index < normalized.length) {
+    if (/\s/.test(normalized[index])) {
+      index += 1;
+      continue;
+    }
+
+    const remaining = normalized.slice(index);
+    const character = normalized[index];
+    if (character === '(' || character === ')') {
+      tokens.push(character);
+      index += 1;
+      continue;
+    }
+
+    const operator = /^(?:AND|OR)\b/.exec(remaining);
+    if (operator) {
+      tokens.push(operator[0]);
+      index += operator[0].length;
+      continue;
+    }
+
+    const identifier = /^[A-Za-z0-9][A-Za-z0-9.+-]*/.exec(remaining);
+    if (!identifier) {
+      throw new Error('Dictionary licence expression syntax is invalid.');
+    }
+    if (!APPROVED_LICENSES.has(identifier[0])) {
+      throw new Error('Dictionary licence is not on the approved open-source/public-domain list.');
+    }
+    tokens.push(identifier[0]);
+    index += identifier[0].length;
   }
+
+  let position = 0;
+
+  function parseTerm() {
+    const token = tokens[position];
+    if (token === '(') {
+      position += 1;
+      if (tokens[position] === undefined || tokens[position] === ')') {
+        throw new Error('Dictionary licence expression syntax is invalid.');
+      }
+      parseExpression();
+      if (tokens[position] !== ')') {
+        throw new Error('Dictionary licence expression syntax is invalid.');
+      }
+      position += 1;
+      return;
+    }
+
+    if (token === undefined || token === ')' || token === 'AND' || token === 'OR') {
+      throw new Error('Dictionary licence expression syntax is invalid.');
+    }
+    position += 1;
+  }
+
+  function parseExpression() {
+    parseTerm();
+    while (tokens[position] === 'AND' || tokens[position] === 'OR') {
+      position += 1;
+      parseTerm();
+    }
+  }
+
+  parseExpression();
+  if (position !== tokens.length) {
+    throw new Error('Dictionary licence expression syntax is invalid.');
+  }
+
   return normalized;
 }
 
