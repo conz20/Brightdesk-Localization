@@ -40,6 +40,9 @@ The pinned 92-entry source set is approximately **300 MB uncompressed**. Packs w
 
 A pack is not marked `verified` until its redistribution licence and attribution are checked, the actual spelling engine accepts it, representative language tests pass, and the official release asset has a verified size and SHA-256 hash.
 
+
+The follow-up review has also recorded 27 additional primary-language candidates and one Norwegian regional-variant group. Their source paths and locale mappings are in `catalogue/dictionary-source-discovery.json`; observed licence declarations and blockers are in `catalogue/dictionary-license-review.json`. **Zero candidates are cleared for distribution.** A licence reference is not legal approval, and no candidate has been added to the approved pack index.
+
 ## Other localisation foundations
 
 Planned and ongoing shared capabilities include:
