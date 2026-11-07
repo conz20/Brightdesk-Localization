@@ -141,11 +141,12 @@ function validateDictionaryPackIndex(index, catalogue) {
     }
 
     verifiedCount += 1;
+    const expectedAssetSuffix = '-' + index.releaseVersion + '.bddict';
     if (typeof record.assetName !== 'string' ||
         !record.assetName.startsWith('Brightdesk-Dictionary-' + source.locale + '-') ||
-        !record.assetName.endsWith('.bddict') ||
+        !record.assetName.endsWith(expectedAssetSuffix) ||
         record.assetName.includes('/') || record.assetName.includes('\\')) {
-      throw new Error('Verified dictionary pack asset name is invalid: ' + record.id + '.');
+      throw new Error('Verified dictionary pack asset name or version is invalid: ' + record.id + '.');
     }
     if (!Number.isSafeInteger(record.assetSize) || record.assetSize <= 0 || record.assetSize > 100 * 1024 * 1024) {
       throw new Error('Verified dictionary pack asset size is outside the 100 MB limit: ' + record.id + '.');
