@@ -30,6 +30,12 @@ The current 92-entry catalogue contains **59 distinct primary language subtags**
 
 The follow-up tree inspection identified **27 additional primary-language candidates** with a visible .aff and .dic file pair. The no source folder is different: it contains separate nb_NO and nn_NO dictionary pairs, which map to the existing Bokmål (nb) and Nynorsk (nn) baseline entries. It is therefore tracked as a regional-variant review group, not counted as a new primary language. The proposed locale tags and exact source-file paths are recorded in **catalogue/dictionary-source-discovery.json**.
 
+The candidate filenames, locale mappings and evidence status are recorded in `catalogue/dictionary-source-discovery.json`. A separate, pinned source review is recorded in `catalogue/dictionary-license-review.json`. It covers all 27 additional primary-language candidates and the Norwegian Bokmål/Nynorsk regional files, with the observed licence declarations, evidence-file paths and unresolved blockers.
+
+The review found declared licence references for some candidates, but not automatic clearance. Examples include mixed wordlist provenance, source chains involving third-party corpora, ShareAlike conditions, missing full notices, ambiguous links between a generic COPYING file and the actual spelling files, and one README reference to a CC0 file that is absent from the pinned tree. Three candidates have no licence/attribution evidence in the inspected folder. The Norwegian files include material with CC BY 4.0 and CLARIN PUB +BY attribution requirements, plus inherited affix files whose provenance still needs review.
+
+**Distribution clearance: zero.** Every candidate remains blocked from packaging and the approved pack index. The review records declared terms for evidence only; it does not interpret them as legal approval. The full licence text, author rights, source dataset terms, attribution, modification/share-alike duties and any other redistribution obligations must be reviewed before a pack can be built.
+
 This is a discovery shortlist only. The registry marks every entry **discovery-only**, **licence review pending** and **engine compatibility not tested**. Some source folders have no obvious licence file; others include one or more notices that still need to be read and matched to the actual dictionary files. A visible licence filename is not proof that redistribution is permitted. None of these candidates is added to the approved dictionary catalogue or pack index.
 
 Pinned source revisions checked on 7 November 2026:
