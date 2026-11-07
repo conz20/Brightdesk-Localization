@@ -77,6 +77,23 @@ test('verified language packs require a checksum, size, engine result and commit
   assert.equal(result.indexedEntries, 92);
 });
 
+test('verified dictionary asset filenames must match the index release version', () => {
+  const index = makePackIndex();
+  const entry = catalogue.entries.find(item => item.id === 'en-au');
+  const record = index.entries.find(item => item.id === entry.id);
+  record.status = 'verified';
+  record.assetName = 'Brightdesk-Dictionary-en-AU-0.2.0.bddict';
+  record.assetSize = 1024;
+  record.sha256 = 'a'.repeat(64);
+  record.engine = { name: 'nspell', compatibility: 'verified' };
+  record.verification = {
+    verifiedDate: '2026-11-07',
+    testSuiteCommit: 'b'.repeat(40),
+    testCount: 1
+  };
+  assert.throws(() => validateDictionaryPackIndex(index, catalogue), /asset name or version is invalid/i);
+});
+
 test('pack index rejects third-party runtime distribution', () => {
   const index = makePackIndex();
   index.channel = 'third-party-runtime-download';
