@@ -24,13 +24,13 @@ function assertString(value, field, maxLength = 200) {
 
 function validateLicenseExpression(expression) {
   assertString(expression, 'Dictionary licence expression');
-  const parts = expression.trim().replace(/\\s+/g, ' ').split(/\\s+(?:OR|AND)\\s+/);
-  const identifiers = parts.map(part => part.replace(/^\\(|\\)$/g, ''));
+  const normalized = expression.trim().replace(/\s+/g, ' ');
+  const parts = normalized.replace(/[()]/g, '').split(/\s+(?:OR|AND)\s+/);
   if (!parts.every(part => /^\\(?[A-Za-z0-9.+-]+\\)?$/.test(part)) ||
       identifiers.some(identifier => !APPROVED_LICENSES.has(identifier))) {
     throw new Error('Dictionary licence is not on the approved open-source/public-domain list.');
   }
-  return expression.trim().replace(/\\s+/g, ' ');
+  return normalized;
 }
 
 function validateDictionaryCatalogue(catalogue) {
@@ -47,7 +47,7 @@ function validateDictionaryCatalogue(catalogue) {
     throw new Error('Catalogue revision must be a 40-character commit SHA.');
   }
   if (typeof catalogue.catalogueSnapshotDate !== 'string' ||
-      !/^\\d{4}-\\d{2}-\\d{2}$/.test(catalogue.catalogueSnapshotDate) ||
+      !/^\d{4}-\d{2}-\d{2}$/.test(catalogue.catalogueSnapshotDate) ||
       Number.isNaN(Date.parse(`${catalogue.catalogueSnapshotDate}T00:00:00Z`))) {
     throw new Error('Catalogue snapshot date must be a valid ISO calendar date.');
   }
@@ -84,7 +84,8 @@ function validateDictionaryCatalogue(catalogue) {
       assertString(source.identifier, `${prefix} licence identifier`, 80);
       if (!APPROVED_LICENSES.has(source.identifier)) throw new Error(`${prefix} bundled licence is not approved.`);
       if (typeof source.file !== 'string' || !/^[A-Za-z0-9.-]+$/.test(source.file)) throw new Error(`${prefix} has an unsafe bundled licence filename.`);
-      if (typeof source.url !== 'string' || !/^https:\\/\\//i.test(source.url)) throw new Error(`${prefix} bundled licence source must use HTTPS.`);
+      let sourceUrl; try { sourceUrl = new URL(source.url); } catch { sourceUrl = null; }
+      if (!sourceUrl || sourceUrl.protocol !== 'https:') throw new Error(`${prefix} bundled licence source must use HTTPS.`);
     }
   }
 
@@ -144,7 +145,7 @@ function validateDictionaryPackManifest(manifest, catalogue) {
     throw new Error('Dictionary packs must use the official Brightdesk update channel.');
   }
   const assetName = manifest.distribution.assetName;
-  if (typeof assetName !== 'string' || !/^Brightdesk-Dictionary-[A-Za-z0-9-]+-[0-9]+\\.[0-9]+\\.[0-9]+\\.bddict$/.test(assetName) ||
+  if (typeof assetName !== 'string' || !/^Brightdesk-Dictionary-[A-Za-z0-9-]+-[0-9]+\.[0-9]+\.[0-9]+\.bddict$/.test(assetName) ||
       /[\\\\/]/.test(assetName)) {
     throw new Error('Dictionary pack asset name is invalid.');
   }
