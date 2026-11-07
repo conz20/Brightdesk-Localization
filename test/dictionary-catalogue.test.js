@@ -113,3 +113,25 @@ test('verified language packs with a changed licence cannot be published', () =>
   record.license = 'Proprietary';
   assert.throws(() => validateDictionaryPackIndex(index, catalogue), /approved open-source/i);
 });
+
+test('licence expressions reject unmatched parentheses and misplaced operators', () => {
+  const malformedExpressions = [
+    '(MIT OR BSD',
+    'MIT OR BSD)',
+    'MIT) OR (BSD',
+    'MIT OR ()',
+    'MIT AND OR BSD',
+    'MIT BSD'
+  ];
+
+  for (const expression of malformedExpressions) {
+    const candidate = structuredClone(catalogue);
+    candidate.entries[0].license = expression;
+    assert.throws(
+      () => validateDictionaryCatalogue(candidate),
+      /licence expression syntax/i,
+      'should reject malformed expression: ' + expression
+    );
+  }
+});
+
