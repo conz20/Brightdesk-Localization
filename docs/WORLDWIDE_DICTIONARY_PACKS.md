@@ -47,6 +47,18 @@ These counts are repository folder counts, not unique-language counts and not ve
 
 Discovery references: [LibreOffice dictionaries](https://github.com/LibreOffice/dictionaries), [JetBrains Hunspell dictionaries](https://github.com/JetBrains/hunspell-dictionaries), [Elastic Hunspell configuration](https://github.com/elastic/hunspell/blob/master/conf.yaml), and [plainlib dictionary collection](https://github.com/plainlib/dictionaries/blob/main/README.md).
 
+## Spelling-engine compatibility review
+
+The pinned candidate affix files have now been compared with the documented feature table for **nspell 2.1.5**, the version declared by Brightdesk Suite. The full static inventory, including source blob hashes, is recorded in `catalogue/dictionary-engine-review.json`.
+
+- **14 of 27** additional candidates contain no directive documented as unsupported by nspell other than `SET`.
+- **13 of 27** contain at least one additional directive that nspell 2.1.5 documents as unsupported, including examples such as `MAP`, `BREAK`, `CIRCUMFIX`, `IGNORE`, `COMPLEXPREFIXES`, `AF` and `COMPOUNDFLAG`.
+- The engine documentation also marks `SET` as unsupported. Brightdesk has a decoding layer that reads the declared encoding and decodes both files before passing text to nspell, but the `SET` line remains in the affix text. That complete path still needs an executable regression test against real dictionary files.
+- Some dictionaries have very large affix-rule tables; the engine must be measured for parsing time and memory. Thai and Lao need word segmentation that the current product text matcher does not provide. The Tibetan source describes syllable-level checking and does not handle compound words through Hunspell alone.
+- Norwegian Bokmål and Nynorsk each use their own source affix file. The current nspell feature table marks `COMPOUNDFLAG` unsupported for both, and Bokmål also uses `CHECKCOMPOUNDTRIPLE` and `SIMPLIFIEDTRIPLE`.
+
+This is a **static feature comparison only**. It does not prove a dictionary loads, gives correct results, handles the script correctly, or performs acceptably. The engine review currently records **zero compatibility-verified candidates**. All actual parser tests, representative word tests, tokenizer checks, performance tests and product integration checks remain outstanding.
+
 ## Distribution architecture
 
 1. **Pinned source acquisition happens during Brightdesk's build/release preparation**, never from a customer's running product. Each pack build uses the exact upstream commit recorded in the catalogue and stores the original licence and attribution evidence.
