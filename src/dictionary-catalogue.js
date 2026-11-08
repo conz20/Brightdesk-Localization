@@ -1,6 +1,6 @@
 'use strict';
 
-const APPROVED_LICENSES = new Set([
+const RECOGNIZED_LICENSES = new Set([
   'MIT', 'ISC', 'BSD', 'BSD-2-Clause', 'BSD-3-Clause', 'Apache-2.0',
   'GPL-2.0', 'GPL-2.0-only', 'GPL-2.0-or-later', 'GPL-3.0', 'GPL-3.0-only', 'GPL-3.0-or-later',
   'LGPL-2.1', 'LGPL-2.1-only', 'LGPL-2.1-or-later', 'LGPL-3.0', 'LGPL-3.0-only', 'LGPL-3.0-or-later',
@@ -10,6 +10,13 @@ const APPROVED_LICENSES = new Set([
 ]);
 
 const PACK_STATUSES = new Set(['not-built', 'licence-review', 'engine-review', 'unsupported', 'verified']);
+const REQUIRED_ENGINE = Object.freeze({
+  name: 'hunspell',
+  version: '1.7.6',
+  compatibility: 'verified',
+  segmentation: Object.freeze({ name: 'icu4x', version: '2.4.0' })
+});
+const REQUIRED_VERIFICATION_PLATFORMS = Object.freeze(['windows', 'macos', 'linux']);
 
 function assertString(value, field, maxLength = 200) {
   if (typeof value !== 'string' || !value.trim() || value.length > maxLength) {
@@ -48,8 +55,8 @@ function validateLicenseExpression(expression) {
     if (!identifier) {
       throw new Error('Dictionary licence expression syntax is invalid.');
     }
-    if (!APPROVED_LICENSES.has(identifier[0])) {
-      throw new Error('Dictionary licence is not on the approved open-source/public-domain list.');
+    if (!RECOGNIZED_LICENSES.has(identifier[0])) {
+      throw new Error('Dictionary licence identifier is not recognized by the Brightdesk licence-expression parser.');
     }
     tokens.push(identifier[0]);
     index += identifier[0].length;
@@ -148,7 +155,7 @@ function validateDictionaryCatalogue(catalogue) {
       const source = entry.licenseSource;
       if (!source || source.kind !== 'bundled-standard-license') throw new Error(prefix + ' has an unsupported licence source.');
       assertString(source.identifier, prefix + ' licence identifier', 80);
-      if (!APPROVED_LICENSES.has(source.identifier)) throw new Error(prefix + ' bundled licence is not approved.');
+      if (!RECOGNIZED_LICENSES.has(source.identifier)) throw new Error(prefix + ' bundled licence is not approved.');
       if (typeof source.file !== 'string' || !/^[A-Za-z0-9.-]+$/.test(source.file)) {
         throw new Error(prefix + ' has an unsafe bundled licence filename.');
       }
@@ -208,6 +215,30 @@ function validateDictionaryPackIndex(index, catalogue) {
     }
 
     verifiedCount += 1;
+
+    // A syntactically recognized licence expression is not legal clearance.
+    // A pack is distributable only when a source-linked human review record
+    // explicitly clears redistribution and confirms that required notices ship.
+    const licenceReview = record.licenseReview;
+    if (!licenceReview ||
+        licenceReview.status !== 'cleared' ||
+        !validIsoDate(licenceReview.reviewedDate) ||
+        typeof licenceReview.reviewerRole !== 'string' ||
+        !licenceReview.reviewerRole.trim() ||
+        licenceReview.reviewerRole.length > 80 ||
+        typeof licenceReview.evidencePath !== 'string' ||
+        !/^docs\\/licence-reviews\\/[a-z0-9]+(?:-[a-z0-9]+)*\\.md$/.test(licenceReview.evidencePath) ||
+        typeof licenceReview.evidenceCommit !== 'string' ||
+        !/^[a-f0-9]{40}$/.test(licenceReview.evidenceCommit) ||
+        typeof licenceReview.evidenceSha256 !== 'string' ||
+        !/^[a-f0-9]{64}$/.test(licenceReview.evidenceSha256) ||
+        licenceReview.sourceRevision !== catalogue.catalogueRevision ||
+        licenceReview.sourceLicense !== source.license ||
+        licenceReview.redistributionAllowed !== true ||
+        licenceReview.requiredNoticesIncluded !== true) {
+      throw new Error('Verified dictionary pack requires explicit, source-linked licence redistribution clearance evidence: ' + record.id + '.');
+    }
+
     const expectedAssetSuffix = '-' + index.releaseVersion + '.bddict';
     if (typeof record.assetName !== 'string' ||
         !record.assetName.startsWith('Brightdesk-Dictionary-' + source.locale + '-') ||
@@ -221,14 +252,29 @@ function validateDictionaryPackIndex(index, catalogue) {
     if (typeof record.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(record.sha256)) {
       throw new Error('Verified dictionary pack must include a valid SHA-256 hash: ' + record.id + '.');
     }
-    if (!record.engine || record.engine.name !== 'nspell' || record.engine.compatibility !== 'verified') {
-      throw new Error('Dictionary pack engine compatibility must be verified before official distribution: ' + record.id + '.');
+    const engine = record.engine;
+    if (!engine ||
+        engine.name !== REQUIRED_ENGINE.name ||
+        engine.version !== REQUIRED_ENGINE.version ||
+        engine.compatibility !== REQUIRED_ENGINE.compatibility ||
+        !engine.segmentation ||
+        engine.segmentation.name !== REQUIRED_ENGINE.segmentation.name ||
+        engine.segmentation.version !== REQUIRED_ENGINE.segmentation.version) {
+      throw new Error('Dictionary pack must be compatibility-verified with Hunspell 1.7.6 and ICU4X 2.4.0 before official distribution: ' + record.id + '.');
     }
-    if (!record.verification || !validIsoDate(record.verification.verifiedDate) ||
-        typeof record.verification.testSuiteCommit !== 'string' ||
-        !/^[a-f0-9]{40}$/.test(record.verification.testSuiteCommit) ||
-        !Number.isSafeInteger(record.verification.testCount) || record.verification.testCount < 1) {
-      throw new Error('Verified dictionary pack must include dated, commit-linked compatibility test evidence: ' + record.id + '.');
+
+    const verification = record.verification;
+    const platforms = Array.isArray(verification?.platforms) ? new Set(verification.platforms) : new Set();
+    if (!verification ||
+        !validIsoDate(verification.verifiedDate) ||
+        typeof verification.testSuiteCommit !== 'string' ||
+        !/^[a-f0-9]{40}$/.test(verification.testSuiteCommit) ||
+        typeof verification.engineCommit !== 'string' ||
+        !/^[a-f0-9]{40}$/.test(verification.engineCommit) ||
+        !Number.isSafeInteger(verification.testCount) || verification.testCount < 1 ||
+        platforms.size !== verification.platforms.length ||
+        !REQUIRED_VERIFICATION_PLATFORMS.every(platform => platforms.has(platform))) {
+      throw new Error('Verified dictionary pack must include dated, engine-commit-linked tests for Windows, macOS and Linux: ' + record.id + '.');
     }
   }
   if (seen.size !== catalogueSummary.entryCount) {
