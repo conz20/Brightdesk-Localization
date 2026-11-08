@@ -91,9 +91,21 @@ The allowed states are:
 - **licence-review**: original redistribution rights or notices still need review.
 - **engine-review**: data exists, but engine compatibility tests are incomplete.
 - **unsupported**: the current engine or product cannot reliably support the source.
-- **verified**: a pack exists, its licence and source are checked, its complete asset hash is recorded, and commit-linked compatibility tests passed.
+- **verified**: a built pack has source-linked redistribution-clearance evidence (review date, exact source revision and licence, evidence-file path and SHA-256, explicit permission to redistribute, and confirmation that required notices are included); its exact Hunspell 1.7.6 + ICU4X 2.4.0 engine result is recorded; its asset SHA-256 and size are recorded; and dated, commit-linked compatibility tests have passed on Windows, macOS and Linux. Recognizing a licence expression in the catalogue is not legal clearance.
 
 Only **verified** entries may expose a download asset. The validator rejects installable assets attached to any other state.
+
+## Pack verification evidence contract
+
+The pack-index validator now treats a recognized licence expression as syntax metadata only. It is not a legal approval. A pack may move to `verified` only when its record includes:
+
+- A reviewed clearance record tied to the exact pinned catalogue/source revision and exact licence expression.
+- A stable review evidence path and SHA-256 digest, review date, reviewer role, explicit redistribution permission, and confirmation that the required licence/attribution notices are included.
+- Exact spelling-engine compatibility metadata for Hunspell 1.7.6 and ICU4X 2.4.0.
+- A dated test report linked to both the test-suite commit and the Engine commit, with successful coverage recorded for Windows, macOS and Linux.
+- The final .bddict asset name, byte size and SHA-256 digest.
+
+These fields are release gates, not a substitute for an actual legal review, the presence and hash verification of the evidence file, or executed build and test jobs. The pack builder/release process must inspect the evidence file and compare its digest; this repository currently has no cleared pack evidence or built dictionary asset. All 92 index entries therefore remain `not-built`.
 
 ## Licence and language coverage safeguards
 
