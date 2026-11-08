@@ -58,6 +58,26 @@ test('official pack index accounts for all languages without pretending unbuilt 
   assert.equal(result.verifiedPacks, 0);
 });
 
+test('verified dictionary packs require explicit redistribution clearance evidence', () => {
+  const index = makePackIndex();
+  const record = index.entries.find(item => item.id === 'en-au');
+  record.status = 'verified';
+  record.assetName = 'Brightdesk-Dictionary-en-AU-0.1.0.bddict';
+  record.assetSize = 1024;
+  record.sha256 = 'a'.repeat(64);
+  record.engine = { name: 'hunspell', version: '1.7.6', compatibility: 'verified', segmentation: { name: 'icu4x', version: '2.4.0' } };
+  record.verification = {
+    verifiedDate: '2026-11-08',
+    testSuiteCommit: 'b'.repeat(40),
+    testCount: 1
+  };
+
+  assert.throws(
+    () => validateDictionaryPackIndex(index, catalogue),
+    /redistribution clearance/i
+  );
+});
+
 test('verified language packs require a checksum, size, engine result and commit-linked tests', () => {
   const index = makePackIndex();
   const entry = catalogue.entries.find(item => item.id === 'en-au');
@@ -67,10 +87,23 @@ test('verified language packs require a checksum, size, engine result and commit
   record.assetSize = 1024 * 1024;
   record.sha256 = 'a'.repeat(64);
   record.engine = { name: 'nspell', compatibility: 'verified' };
+  record.licenseReview = {
+    status: 'cleared',
+    reviewedDate: '2026-11-08',
+    reviewerRole: 'authorized-licence-reviewer',
+    evidencePath: 'docs/licence-reviews/en-au.md',
+    evidenceCommit: 'c'.repeat(40),
+    sourceRevision: catalogue.catalogueRevision,
+    sourceLicense: record.license,
+    redistributionAllowed: true,
+    requiredNoticesIncluded: true
+  };
   record.verification = {
-    verifiedDate: '2026-11-07',
+    verifiedDate: '2026-11-08',
     testSuiteCommit: 'b'.repeat(40),
-    testCount: 12
+    engineCommit: 'd'.repeat(40),
+    testCount: 12,
+    platforms: ['windows', 'macos', 'linux']
   };
   const result = validateDictionaryPackIndex(index, catalogue);
   assert.equal(result.verifiedPacks, 1);
@@ -111,7 +144,7 @@ test('verified language packs with a changed licence cannot be published', () =>
   const index = makePackIndex();
   const record = index.entries.find(item => item.id === 'en-au');
   record.license = 'Proprietary';
-  assert.throws(() => validateDictionaryPackIndex(index, catalogue), /approved open-source/i);
+  assert.throws(() => validateDictionaryPackIndex(index, catalogue), /recognized|recognised|licence identifier/i);
 });
 
 test('licence expressions reject unmatched parentheses and misplaced operators', () => {
