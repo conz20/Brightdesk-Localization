@@ -93,6 +93,7 @@ test('verified language packs require a checksum, size, engine result and commit
     reviewerRole: 'authorized-licence-reviewer',
     evidencePath: 'docs/licence-reviews/en-au.md',
     evidenceCommit: 'c'.repeat(40),
+    evidenceSha256: 'e'.repeat(64),
     sourceRevision: catalogue.catalogueRevision,
     sourceLicense: record.license,
     redistributionAllowed: true,
