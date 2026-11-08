@@ -86,7 +86,7 @@ test('verified language packs require a checksum, size, engine result and commit
   record.assetName = 'Brightdesk-Dictionary-en-AU-0.1.0.bddict';
   record.assetSize = 1024 * 1024;
   record.sha256 = 'a'.repeat(64);
-  record.engine = { name: 'nspell', compatibility: 'verified' };
+  record.engine = { name: 'hunspell', version: '1.7.6', compatibility: 'verified', segmentation: { name: 'icu4x', version: '2.4.0' } };
   record.licenseReview = {
     status: 'cleared',
     reviewedDate: '2026-11-08',
