@@ -155,7 +155,7 @@ function validateDictionaryCatalogue(catalogue) {
       const source = entry.licenseSource;
       if (!source || source.kind !== 'bundled-standard-license') throw new Error(prefix + ' has an unsupported licence source.');
       assertString(source.identifier, prefix + ' licence identifier', 80);
-      if (!RECOGNIZED_LICENSES.has(source.identifier)) throw new Error(prefix + ' bundled licence is not approved.');
+      if (!RECOGNIZED_LICENSES.has(source.identifier)) throw new Error(prefix + ' bundled licence identifier is not recognized by the parser.');
       if (typeof source.file !== 'string' || !/^[A-Za-z0-9.-]+$/.test(source.file)) {
         throw new Error(prefix + ' has an unsafe bundled licence filename.');
       }
@@ -227,7 +227,7 @@ function validateDictionaryPackIndex(index, catalogue) {
         !licenceReview.reviewerRole.trim() ||
         licenceReview.reviewerRole.length > 80 ||
         typeof licenceReview.evidencePath !== 'string' ||
-        !/^docs\\/licence-reviews\\/[a-z0-9]+(?:-[a-z0-9]+)*\\.md$/.test(licenceReview.evidencePath) ||
+        !/^docs\/licence-reviews\/[a-z0-9]+(?:-[a-z0-9]+)*\.md$/.test(licenceReview.evidencePath) ||
         typeof licenceReview.evidenceCommit !== 'string' ||
         !/^[a-f0-9]{40}$/.test(licenceReview.evidenceCommit) ||
         typeof licenceReview.evidenceSha256 !== 'string' ||
