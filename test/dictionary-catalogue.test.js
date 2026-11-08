@@ -119,11 +119,25 @@ test('verified dictionary asset filenames must match the index release version',
   record.assetName = 'Brightdesk-Dictionary-en-AU-0.2.0.bddict';
   record.assetSize = 1024;
   record.sha256 = 'a'.repeat(64);
-  record.engine = { name: 'nspell', compatibility: 'verified' };
+  record.engine = { name: 'hunspell', version: '1.7.6', compatibility: 'verified', segmentation: { name: 'icu4x', version: '2.4.0' } };
+  record.licenseReview = {
+    status: 'cleared',
+    reviewedDate: '2026-11-08',
+    reviewerRole: 'authorized-licence-reviewer',
+    evidencePath: 'docs/licence-reviews/en-au.md',
+    evidenceCommit: 'c'.repeat(40),
+    evidenceSha256: 'e'.repeat(64),
+    sourceRevision: catalogue.catalogueRevision,
+    sourceLicense: record.license,
+    redistributionAllowed: true,
+    requiredNoticesIncluded: true
+  };
   record.verification = {
-    verifiedDate: '2026-11-07',
+    verifiedDate: '2026-11-08',
     testSuiteCommit: 'b'.repeat(40),
-    testCount: 1
+    engineCommit: 'd'.repeat(40),
+    testCount: 12,
+    platforms: ['windows', 'macos', 'linux']
   };
   assert.throws(() => validateDictionaryPackIndex(index, catalogue), /asset name or version is invalid/i);
 });
