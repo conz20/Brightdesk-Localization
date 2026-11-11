@@ -1,0 +1,39 @@
+name: Brightdesk Localization quality
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 5 * * 5'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: localization-quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate worldwide language catalogue and packs
+    runs-on: [self-hosted, macOS, ARM64]
+    timeout-minutes: 15
+    steps:
+      - name: Check out Localization
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node.js 24.22.2
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24.22.2
+
+      - name: Verify exact Node.js version
+        run: node -e "if (process.versions.node !== '24.22.2') process.exit(1)"
+
+      - name: Verify catalogue and official pack index
+        run: npm run check:catalogue
+
+      - name: Run validation tests
+        run: npm test

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Discovery-only source evidence. This file is not consumed by the approved customer dictionary catalogue or pack index.",
+  "sourceRepository": "https://github.com/LibreOffice/dictionaries",
+  "sourceRevision": "c0865a85eb67dc377f2cf8e8fe2c4fa9e53f0dcb",
+  "snapshotDate": "2026-11-08",
+  "candidateEntries": [
+    {"id":"af-za","locale":"af-ZA","sourceFolder":"af_ZA","affixFile":"af_ZA/af_ZA.aff","dictionaryFile":"af_ZA/af_ZA.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"an-es","locale":"an-ES","sourceFolder":"an_ES","affixFile":"an_ES/an_ES.aff","dictionaryFile":"an_ES/an_ES.dic","licenceEvidenceFiles":["an_ES/LICENSES-en.txt","an_ES/licenses/AUTHORS-apertium.txt","an_ES/licenses/GPL-3.0.txt","an_ES/licenses/LGPL-3.0.txt","an_ES/licenses/MPL-1.1.txt"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"ar","locale":"ar","sourceFolder":"ar","affixFile":"ar/ar.aff","dictionaryFile":"ar/ar.dic","licenceEvidenceFiles":["ar/AUTHORS.txt","ar/COPYING.txt"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"as-in","locale":"as-IN","sourceFolder":"as_IN","affixFile":"as_IN/as_IN.aff","dictionaryFile":"as_IN/as_IN.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"be-by","locale":"be-BY","sourceFolder":"be_BY","affixFile":"be_BY/be-official.aff","dictionaryFile":"be_BY/be-official.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"bn-bd","locale":"bn-BD","sourceFolder":"bn_BD","affixFile":"bn_BD/bn_BD.aff","dictionaryFile":"bn_BD/bn_BD.dic","licenceEvidenceFiles":["bn_BD/COPYING"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"bo","locale":"bo","sourceFolder":"bo","affixFile":"bo/bo.aff","dictionaryFile":"bo/bo.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"bs-ba","locale":"bs-BA","sourceFolder":"bs_BA","affixFile":"bs_BA/bs_BA.aff","dictionaryFile":"bs_BA/bs_BA.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"ckb","locale":"ckb","sourceFolder":"ckb","affixFile":"ckb/dictionaries/ckb.aff","dictionaryFile":"ckb/dictionaries/ckb.dic","licenceEvidenceFiles":["ckb/LICENSES-en.txt"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"gu-in","locale":"gu-IN","sourceFolder":"gu_IN","affixFile":"gu_IN/gu_IN.aff","dictionaryFile":"gu_IN/gu_IN.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"gug-py","locale":"gug-PY","sourceFolder":"gug","affixFile":"gug/gug.aff","dictionaryFile":"gug/gug.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"hi-in","locale":"hi-IN","sourceFolder":"hi_IN","affixFile":"hi_IN/hi_IN.aff","dictionaryFile":"hi_IN/hi_IN.dic","licenceEvidenceFiles":["hi_IN/COPYING","hi_IN/Copyright"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"id-id","locale":"id-ID","sourceFolder":"id","affixFile":"id/id_ID.aff","dictionaryFile":"id/id_ID.dic","licenceEvidenceFiles":["id/LICENSE-dict"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"kmr-latn","locale":"kmr-Latn","sourceFolder":"kmr_Latn","affixFile":"kmr_Latn/kmr_Latn.aff","dictionaryFile":"kmr_Latn/kmr_Latn.dic","licenceEvidenceFiles":["kmr_Latn/license.txt","kmr_Latn/gpl-3.0.txt","kmr_Latn/lgpl-2.1.txt","kmr_Latn/MPL-1.1.txt"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"kn-in","locale":"kn-IN","sourceFolder":"kn_IN","affixFile":"kn_IN/kn_IN.aff","dictionaryFile":"kn_IN/kn_IN.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"lij-it","locale":"lij-IT","sourceFolder":"lij_IT","affixFile":"lij_IT/lij_IT.aff","dictionaryFile":"lij_IT/lij_IT.dic","licenceEvidenceFiles":["lij_IT/LICENSE_lij_IT.txt"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"lo-la","locale":"lo-LA","sourceFolder":"lo_LA","affixFile":"lo_LA/lo_LA.aff","dictionaryFile":"lo_LA/lo_LA.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"mr-in","locale":"mr-IN","sourceFolder":"mr_IN","affixFile":"mr_IN/mr_IN.aff","dictionaryFile":"mr_IN/mr_IN.dic","licenceEvidenceFiles":["mr_IN/COPYING"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"or-in","locale":"or-IN","sourceFolder":"or_IN","affixFile":"or_IN/or_IN.aff","dictionaryFile":"or_IN/or_IN.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"pa-in","locale":"pa-IN","sourceFolder":"pa_IN","affixFile":"pa_IN/pa_IN.aff","dictionaryFile":"pa_IN/pa_IN.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"sa-in","locale":"sa-IN","sourceFolder":"sa_IN","affixFile":"sa_IN/sa_IN.aff","dictionaryFile":"sa_IN/sa_IN.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"si-lk","locale":"si-LK","sourceFolder":"si_LK","affixFile":"si_LK/si_LK.aff","dictionaryFile":"si_LK/si_LK.dic","licenceEvidenceFiles":["si_LK/LICENSES-en.txt"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"sq-al","locale":"sq-AL","sourceFolder":"sq_AL","affixFile":"sq_AL/sq_AL.aff","dictionaryFile":"sq_AL/sq_AL.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"sw-tz","locale":"sw-TZ","sourceFolder":"sw_TZ","affixFile":"sw_TZ/sw_TZ.aff","dictionaryFile":"sw_TZ/sw_TZ.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"ta-in","locale":"ta-IN","sourceFolder":"ta_IN","affixFile":"ta_IN/ta_IN.aff","dictionaryFile":"ta_IN/ta_IN.dic","licenceEvidenceFiles":["ta_IN/COPYING"],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"te-in","locale":"te-IN","sourceFolder":"te_IN","affixFile":"te_IN/te_IN.aff","dictionaryFile":"te_IN/te_IN.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"},
+    {"id":"th-th","locale":"th-TH","sourceFolder":"th_TH","affixFile":"th_TH/th_TH.aff","dictionaryFile":"th_TH/th_TH.dic","licenceEvidenceFiles":[],"licenceReviewStatus":"pending","engineCompatibility":"not-tested","status":"discovery-only"}
+  ],
+  "regionalVariantGroups": [
+    {
+      "id": "no",
+      "sourceFolder": "no",
+      "localeFiles": [
+        {"locale":"nb-NO","affixFile":"no/nb_NO.aff","dictionaryFile":"no/nb_NO.dic","mapsToExistingCatalogueLocale":"nb"},
+        {"locale":"nn-NO","affixFile":"no/nn_NO.aff","dictionaryFile":"no/nn_NO.dic","mapsToExistingCatalogueLocale":"nn"}
+      ],
+      "licenceEvidenceFiles": ["no/COPYING"],
+      "licenceReviewStatus": "pending",
+      "engineCompatibility": "not-tested",
+      "status": "regional-variant-review",
+      "note": "These files map to the existing Bokmal and Nynorsk catalogue entries; they are not counted as new primary-language candidates."
+    }
+  ],
+  "releasePolicy": "No candidate in this discovery file is approved, built, downloadable, or installable. Promotion requires exact locale mapping, source and author review, redistribution licence clearance, script and encoding review, spelling-engine compatibility tests, and official Brightdesk pack verification."
+}
