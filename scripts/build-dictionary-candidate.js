@@ -373,7 +373,7 @@ async function main(argv = process.argv.slice(2)) {
     sourceRepositoryRoot: sourceRoot,
     sourceRevision: revision,
     catalogueRevision: catalogue.catalogueRevision,
-    sourceFilePins: pins.files
+    sourceFilePins: { ...pins.files, rootLicense: pins.rootLicense }
   });
 
   const outputDirectory = path.resolve(args['--output-dir']);
