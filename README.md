@@ -2,7 +2,7 @@
 
 Shared translations, language resources, spelling dictionaries and regional formatting for the ten approved Brightdesk products.
 
-> **Current status:** Initial worldwide dictionary catalogue and validation foundation implemented. Dictionary pack payloads, engine compatibility results and official update assets are not yet available.
+> **Current status:** Initial worldwide dictionary catalogue and validation foundation implemented. Dictionary pack payloads, engine compatibility results and official update assets are not yet available. The shared translation-catalogue runtime and translator workflow described below are required work; they are not yet implemented or verified in the current main branch.
 
 ## Scope
 
@@ -40,9 +40,7 @@ The pinned 92-entry source set is approximately **300 MB uncompressed**. Packs w
 
 A pack is not marked `verified` until its redistribution licence and attribution are checked, the actual spelling engine accepts it, representative language tests pass, and the official release asset has a verified size and SHA-256 hash.
 
-
 The follow-up review has also recorded 27 additional primary-language candidates and one Norwegian regional-variant group. Their source paths and locale mappings are in `catalogue/dictionary-source-discovery.json`; observed licence declarations and blockers are in `catalogue/dictionary-license-review.json`. **Zero candidates are cleared for distribution.** A licence reference is not legal approval, and no candidate has been added to the approved pack index.
-
 
 The static engine review against the pinned `nspell 2.1.5` feature table is in `catalogue/dictionary-engine-review.json`. Fourteen of the 27 additional candidates have no documented unsupported directive beyond `SET`; 13 contain at least one further unsupported feature. This is not an engine test: **zero candidates have verified engine compatibility**, and no candidate is cleared for distribution.
 
@@ -58,18 +56,122 @@ Spellchecking remains local in every mode. Document text is not sent to a remote
 
 This is the required architecture; the runtime integration and dictionary pack payloads are not yet verified as complete.
 
-## Other localisation foundations
+## Shared translation catalogues and localisation runtime
 
-Planned and ongoing shared capabilities include:
+**Status: REQUIRED WORK — not yet implemented or verified in the current main branch.** The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
 
-- Stable translation message identifiers and English fallback.
-- Locale selection, plural rules and right-to-left/bidirectional text.
-- Date, time, number, currency and measurement formatting.
-- Locale-aware parsing where product data requires it.
-- Missing-string reports, translator context and catalogue validation.
-- Versioned shared resources consumed consistently by all ten products.
+Brightdesk-Localization is the source of truth for shared translation catalogues, locale metadata, translation rules and translation-quality evidence for all ten approved products.
 
-Product-specific terminology and domain messages remain owned by the relevant product repository. Do not translate file-format syntax or persisted canonical data in ways that break interoperability.
+### Catalogue structure and ownership
+
+The implementation must provide:
+
+- A shared/common catalogue for messages used by two or more Brightdesk products.
+- A separate product catalogue for each product's own messages.
+- Explicit product-level overrides when a product genuinely needs different wording for a shared message. Overrides must be intentional, reviewable and tested; do not silently fork shared wording.
+- Stable, language-neutral message IDs. English source text must be the message value, not the identifier. Changing English wording must not silently change the message ID or disconnect existing translations.
+- Translator context for ambiguous or short strings, including where the message appears, what it describes, intended meaning, tone, character limits and whether it is a noun, verb or action.
+- A source-language entry for every message, including product-specific messages, with a documented source-language fallback.
+- A documented catalogue schema, versioning rules and migration guidance so all ten products interpret the same catalogue consistently.
+
+The catalogue must not force product-specific terminology into unrelated products. Product repositories continue to own their domain wording and user experience; shared wording belongs here only when the meaning is genuinely common.
+
+### Lookup, overrides and fallback
+
+The shared lookup contract must be deterministic and consistent in all ten products:
+
+1. Resolve the locally selected interface locale using a valid BCP 47 language tag.
+2. Prefer an explicitly approved product override when one exists for that message.
+3. Otherwise use the product's own translation where the message is product-specific, or the shared translation where the message is common.
+4. For a regional locale with no regional translation, fall back to its approved parent-language catalogue where available.
+5. If a translation is missing, incomplete, invalid or unavailable, show the original English source message rather than a blank string, message ID or broken placeholder.
+
+Fallback must work without internet access. Missing translations must be reported by the validation tooling, not silently treated as completed translation work. An intentionally empty value must be explicitly represented and reviewed; an absent or invalid entry must never be interpreted as an intentional blank.
+
+The interface locale, document proofing language, and regional formatting preferences are separate settings. Changing the language used for spellchecking a document must not unexpectedly change the product interface language.
+
+### Message syntax and translation safety
+
+The catalogue format and runtime must support:
+
+- Named placeholders with documented meaning and type. Translators must be able to reorder placeholders naturally for their language.
+- Placeholder parity checks so a translation cannot accidentally omit, rename or corrupt a required value.
+- Plural messages using the correct language-specific plural categories from Unicode CLDR, including every required category and an `other` fallback.
+- Select-style message variants where grammar or wording genuinely depends on a supplied value.
+- A documented, consistent message-format syntax and escaping rules. Malformed patterns must be rejected before release.
+- Preservation of product data, file-format syntax, code samples, keyboard shortcuts, URLs, identifiers and other non-translatable tokens.
+- Complete sentences or context-aware messages rather than concatenating translated sentence fragments.
+
+Use a maintained, deterministic message-format implementation with a versioned compatibility contract. Do not invent language-specific plural rules in product code or implement separate, conflicting interpolation engines in individual products.
+
+### Locale standards and regional formatting
+
+The localisation system must:
+
+- Use canonical BCP 47 language tags for language, script and region distinctions. Validate and normalise tags consistently.
+- Use Unicode CLDR-backed rules for locale-sensitive dates, times, numbers, decimal and grouping separators, percentages, currencies, measurements and plural behaviour.
+- Keep time-zone selection explicit; a locale or country must not be treated as a time zone.
+- Support right-to-left languages, bidirectional text isolation, mixed-direction text, script shaping, combining marks and complex-script input.
+- Use direction-aware layouts and controls. Do not assume that every interface element should be mechanically mirrored in an RTL layout.
+- Preserve the underlying numeric value and canonical stored data when displaying localised formatting. Localised display strings must not corrupt calculations, sorting, interchange or saved file formats.
+- Keep interface language, document language, regional format and system-locale detection independently testable.
+
+A product may use the operating system's locale as its initial default, but a user's explicit local preference must take precedence. Store preferences locally; do not introduce customer accounts, cloud profiles or synchronisation.
+
+### Translation workflow and language governance
+
+Provide a documented contribution workflow that allows a translator to:
+
+- Start a new locale from the complete English source catalogue.
+- Translate shared messages first, then product-specific messages.
+- Submit partial catalogues without making unfinished translations appear complete.
+- See the message ID, source English, product, context, placeholders, plural pattern and glossary guidance together.
+- Review changes through a pull request before they become an approved catalogue revision.
+
+Maintain a Brightdesk terminology glossary so product names, commands, controls and technical terms remain consistent across all ten products. Record translator attribution, source/provenance information, review status and whether machine-assisted translation was used. Machine-generated translations must not be represented as human-reviewed or approved without the required review.
+
+Translation content must be created from the plain meaning and context of Brightdesk's own English source messages. Do not copy another vendor's translated interface, proprietary catalogue or translation memory. Third-party translation data may be used only after its source, licence, attribution and redistribution rights have been reviewed and cleared.
+
+### Catalogue validation and release acceptance
+
+Add automated checks and regression tests for:
+
+- Unique, stable message IDs and valid catalogue/schema versions.
+- Valid, canonical locale tags and declared source-language metadata.
+- Duplicate, missing, unexpected and malformed catalogue entries.
+- Correct product ownership and explicit shared-message overrides.
+- Valid message-format syntax, placeholder names and placeholder parity.
+- Required plural categories and valid plural/select variants.
+- Accidental empty strings, untranslated source text, broken Unicode, invalid escaping and damaged non-translatable tokens.
+- Missing-translation and completion reports for every locale and product, with intentional English fallback shown honestly.
+- Regional fallback, product override precedence and deterministic English fallback.
+- RTL and bidirectional rendering cases, long translated strings, text expansion, combining marks and complex scripts.
+- Regression fixtures covering all ten products and representative locales.
+
+Validation must distinguish a technically well-formed catalogue from a linguistically reviewed translation. A passing structural check does not prove translation accuracy. Locale readiness must show separate states for catalogue completeness, technical validation, linguistic review and product integration.
+
+### Packaging, updates and offline behaviour
+
+- Ship a complete English source catalogue with every product so the interface always has a usable offline fallback.
+- Include approved translations in the installer or deliver them as versioned, integrity-checked language resources through official Brightdesk update infrastructure.
+- Use authenticated manifests, exact catalogue revisions and SHA-256 asset hashes for downloadable resources. Validate a resource before making it active.
+- Install updates atomically. A failed, interrupted, incompatible or corrupt update must leave the last known-good local catalogue available.
+- Keep installed translations available offline. The product must not require an internet connection, external translation API, third-party runtime download or remote translation service to display its interface.
+- Acquire external source material only during controlled engineering or release preparation. Customer products may access the internet only for official Brightdesk product updates and approved Brightdesk language-resource discovery, downloads and updates.
+- Never upload customer documents, typed text, selections, application content or personal data for translation.
+
+### Implementation sequence
+
+1. Define and version the translation catalogue schema, message-ID rules, locale metadata and lookup/fallback contract.
+2. Add shared/common and product-specific catalogue fixtures, including a reviewed example of a product override.
+3. Implement the parser, lookup, plural/interpolation handling and validation without duplicating the runtime in each product.
+4. Add glossary, translator context, attribution, review status and per-product/per-locale completion reports.
+5. Integrate the shared contract into all ten product repositories and keep product-specific wording with its owning product.
+6. Add local preference handling, regional formatting, RTL and complex-script verification.
+7. Add offline-safe packaging and official Brightdesk resource updates with integrity checks, atomic activation and rollback.
+8. Verify the complete workflow on Windows, macOS and Linux before describing any language or product as supported.
+
+These are implementation requirements, not claims that the translation runtime, catalogue files, translation coverage or product integrations already exist.
 
 ## Development
 
@@ -77,15 +179,17 @@ Requirements:
 
 - Node.js **24.22.2**
 
-Commands:
+Current commands:
 
 ```bash
 npm test
 npm run check:catalogue
 ```
 
-The dictionary system supports online, offline and combined operation. Internet access is optional for spelling checks; online catalogue, pack downloads and updates use official Brightdesk resources only. Spellchecking remains local, with automatic fallback to installed dictionaries when disconnected.
+These commands currently validate the implemented dictionary catalogue foundation. They do not yet prove that the translation catalogue, runtime, formatting, translator workflow or ten-product integrations are implemented. Add focused commands and regression tests as those capabilities are built.
 
 ## Status and evidence
 
-No worldwide dictionary coverage claim should be made until actual dictionary pack payloads, licence records, engine compatibility tests, official release assets and online, offline and combined-mode integration checks are available. Unsupported or unverified languages must remain clearly identified.
+No worldwide dictionary coverage claim should be made until actual dictionary pack payloads, licence records, engine compatibility tests, official release assets and online, offline and combined-mode integration checks are available.
+
+No translation-language or localisation-runtime support claim should be made until the corresponding catalogue exists, its schema and fallback tests pass, required linguistic review is recorded, and every claimed product integration has been verified on its supported operating systems. Unsupported, incomplete or unverified languages and product integrations must remain clearly identified.
