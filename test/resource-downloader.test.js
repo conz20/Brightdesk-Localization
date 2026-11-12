@@ -98,8 +98,8 @@ test('fetches the latest signed manifest only from the official Brightdesk relea
     [manifestPath]: fakeResponse(200, [signed.manifestBytes], {
       'content-length': String(signed.manifestBytes.length)
     }),
-    [signaturePath]: fakeResponse(200, [Buffer.from(signed.signatureBase64 + '\\n')], {
-      'content-length': String(Buffer.byteLength(signed.signatureBase64 + '\\n'))
+    [signaturePath]: fakeResponse(200, [Buffer.from(signed.signatureBase64 + '\n')], {
+      'content-length': String(Buffer.byteLength(signed.signatureBase64 + '\n'))
     })
   });
   t.after(responses.restore);
