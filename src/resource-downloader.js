@@ -280,7 +280,7 @@ async function readOfficialReleaseAsset(fileName, maximumBytes, options) {
 
   const length = response.headers['content-length'];
   if (length !== undefined &&
-      (typeof length !== 'string' || !/^\\d+$/.test(length) ||
+      (typeof length !== 'string' || !/^\d+$/.test(length) ||
        !Number.isSafeInteger(Number(length)) || Number(length) < 1 ||
        Number(length) > maximumBytes)) {
     response.destroy();
