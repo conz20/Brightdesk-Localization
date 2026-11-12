@@ -109,12 +109,12 @@ test('builds a candidate-only archive with exact source files and all upstream n
 
   const files = readStoredZip(result.archive);
   assert.deepEqual([...files.keys()].sort(), [
+    'LICENSE.txt',
     'UPSTREAM_PACKAGE.json',
     'UPSTREAM_README.md',
     'candidate.json',
     'index.aff',
-    'index.dic',
-    'LICENSE.txt'
+    'index.dic'
   ]);
   assert.equal(files.get('index.aff').bytes.toString('utf8'), FILES['index.aff']);
   assert.equal(files.get('index.dic').bytes.toString('utf8'), FILES['index.dic']);
