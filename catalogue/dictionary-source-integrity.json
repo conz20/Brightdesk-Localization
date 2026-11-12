@@ -15,7 +15,8 @@
         "readme.md": "636c1a5061a38642da871295390e276e8ecb453e",
         "package.json": "617a6eb400561a88221e29196f87c32642a15967"
       },
-      "note": "The original upstream files must be retained unmodified in the candidate archive. The complete licence/provenance file contains multiple source and attribution obligations. Human legal review is still required before any distribution."
+      "note": "The original upstream dictionary source files and separate repository-root MIT package notice must be retained unmodified in the candidate archive. Source integrity evidence is not redistribution clearance; human legal review is still required before any distribution.",
+      "rootLicense": "32e7a3d93ca5a2b8cce57405841a44e78f3fbb55"
     }
   ]
 }
