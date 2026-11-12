@@ -13,6 +13,12 @@ const SOURCE_FILES = Object.freeze([
   { name: 'readme.md', archiveName: 'UPSTREAM_README.md', maxBytes: 1024 * 1024 },
   { name: 'package.json', archiveName: 'UPSTREAM_PACKAGE.json', maxBytes: 64 * 1024 }
 ]);
+const PACKAGE_LICENSE_FILE = Object.freeze({
+  name: 'root-license',
+  relativePath: 'license',
+  archiveName: 'UPSTREAM_PACKAGE_LICENSE.txt',
+  maxBytes: 2 * 1024 * 1024
+});
 const MAX_CANDIDATE_BYTES = 80 * 1024 * 1024;
 const MAX_ARCHIVE_ENTRIES = 16;
 
@@ -140,7 +146,7 @@ async function readPinnedSourceFile(sourceRoot, sourceFile, sourceFilePins) {
     throw new Error('The pinned source integrity record is missing the Git blob SHA for ' + sourceFile.name + '.');
   }
 
-  const candidatePath = path.join(sourceRoot, sourceFile.name);
+  const candidatePath = path.join(sourceRoot, sourceFile.relativePath || sourceFile.name);
   const info = await fs.lstat(candidatePath);
   if (info.isSymbolicLink() || !info.isFile()) {
     throw new Error('The upstream ' + sourceFile.name + ' source must be a regular file, not a symbolic link.');
@@ -172,6 +178,7 @@ async function readPinnedSourceFile(sourceRoot, sourceFile, sourceFilePins) {
 async function buildDictionaryCandidate({
   entry,
   sourceRoot,
+  sourceRepositoryRoot,
   sourceRevision,
   catalogueRevision,
   sourceFilePins
@@ -186,9 +193,17 @@ async function buildDictionaryCandidate({
       sourceRevision !== catalogueRevision) {
     throw new Error('The upstream source revision must exactly match the pinned catalogue revision.');
   }
-  if (typeof sourceRoot !== 'string' || !sourceRoot.trim()) {
-    throw new Error('A pinned upstream dictionary folder is required.');
+  if (typeof sourceRoot !== 'string' || !sourceRoot.trim() ||
+      typeof sourceRepositoryRoot !== 'string' || !sourceRepositoryRoot.trim()) {
+    throw new Error('The pinned upstream dictionary folder and repository root are required.');
   }
+
+  const requestedRepositoryRoot = path.resolve(sourceRepositoryRoot);
+  const repositoryRootInfo = await fs.lstat(requestedRepositoryRoot);
+  if (repositoryRootInfo.isSymbolicLink() || !repositoryRootInfo.isDirectory()) {
+    throw new Error('The pinned upstream repository root must be a real directory.');
+  }
+  const realRepositoryRoot = await fs.realpath(requestedRepositoryRoot);
 
   const requestedRoot = path.resolve(sourceRoot);
   const rootInfo = await fs.lstat(requestedRoot);
@@ -200,6 +215,9 @@ async function buildDictionaryCandidate({
   for (const sourceFile of SOURCE_FILES) {
     loaded.push(await readPinnedSourceFile(realRoot, sourceFile, sourceFilePins || {}));
   }
+  loaded.push(await readPinnedSourceFile(realRepositoryRoot, PACKAGE_LICENSE_FILE, {
+    'root-license': sourceFilePins && sourceFilePins.rootLicense
+  }));
 
   const byName = new Map(loaded.map(file => [file.name, file]));
   const affText = decodeUtf8(byName.get('index.aff').bytes, 'index.aff');
@@ -265,7 +283,7 @@ async function buildDictionaryCandidate({
     notes: [
       'This archive is a private engineering candidate, not a customer resource pack.',
       'It deliberately has no product-installable manifest.json.',
-      'The complete original upstream licence and attribution files are retained without modification.',
+      'The complete original upstream dictionary licence/provenance file and separate repository-root MIT package notice are retained without modification.',
       'A declared licence expression is not legal clearance.',
       'macOS ARM64 engine compatibility has passed; Windows, macOS Intel and Linux compatibility remain unverified.'
     ]
@@ -352,6 +370,7 @@ async function main(argv = process.argv.slice(2)) {
   const result = await buildDictionaryCandidate({
     entry,
     sourceRoot: path.join(sourceRoot, 'dictionaries', entry.sourceFolder),
+    sourceRepositoryRoot: sourceRoot,
     sourceRevision: revision,
     catalogueRevision: catalogue.catalogueRevision,
     sourceFilePins: pins.files
