@@ -28,6 +28,22 @@ The following five source files are pinned in `catalogue/dictionary-source-integ
 
 The repository-root `license` file is a separate MIT notice, blob `32e7a3d93ca5a2b8cce57405841a44e78f3fbb55`, at the same pinned commit. It is separately pinned in `catalogue/dictionary-source-integrity.json` and included in the candidate archive as `UPSTREAM_PACKAGE_LICENSE.txt`. This is a conservative notice-preservation step; it is not a legal conclusion about the scope of that notice or whether additional conditions apply.
 
+### Build-specific provenance clarification
+
+The exact pinned `dictionaries/en-AU/license` file ends with the recorded build command:
+
+```text
+mk-list --accents=strip en_AU 60
+```
+
+The same source notice says the normal dictionary uses SCOWL size 60. It separately says the size-80 level includes the UK Advanced Cryptics Dictionary (UKACD), and separately records that accent information was taken from UKACD. Therefore the notice's general UKACD paragraph must not be treated as proof that the complete UKACD word list is present in this particular size-60 output; equally, the size-60 command alone is not proof that no UKACD-derived material or conditions are relevant. The reviewer must determine whether any UKACD-derived data remains in this exact generated en-AU file, including the stated accent information, and whether the UKACD verbatim-document condition is triggered.
+
+The same notice says WordNet 1.6 was used to create the inflections database. The size-60 build description includes inflections added to the 12Dicts material via that inflections database. This is a concrete provenance link that warrants checking for WordNet-derived content in the delivered `.dic` file and preserving the complete applicable WordNet notice and disclaimer. It is not resolved merely by the package-level `(MIT AND BSD)` expression.
+
+The source notice also says the Australian and other normal English dictionaries are generated from SCOWL size 60, while the separately named large dictionaries use size 70. Brightdesk's pinned command explicitly selects `en_AU` size 60; do not substitute assumptions based on the large-dictionary variants.
+
+This clarification narrows the review questions but does not answer them. The reviewer still needs to inspect the exact output and establish which upstream material is actually present, which terms apply to those portions, and which notices must accompany the proposed Brightdesk binary distribution.
+
 ## 2. What the upstream evidence says
 
 The upstream English dictionary README says the data is generated from SCOWL through the Hunspell dictionary-generation script. The en-AU licence/provenance file says the English dictionaries come from SCOWL and identifies additional source material and notices. In particular, it records:
