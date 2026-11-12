@@ -10,7 +10,8 @@
     "test": "node --test test/*.test.js",
     "check:catalogue": "node scripts/verify-dictionary-catalogue.js",
     "check:resources": "node --test test/resource-downloader.test.js",
-    "sign:resources": "node scripts/sign-resource-manifest.js"
+    "sign:resources": "node scripts/sign-resource-manifest.js",
+    "build:dictionary-candidate": "node scripts/build-dictionary-candidate.js"
   },
   "license": "UNLICENSED"
 }
