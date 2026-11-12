@@ -61,14 +61,14 @@ function fakeRequest(response) {
 
 
 function fakeRequests(responsesByPath) {
-  const request = new EventEmitter();
-  request.setTimeout = () => request;
-  request.destroy = error => {
-    if (error) request.emit('error', error);
-  };
   const originalGet = https.get;
   const requestedPaths = [];
   https.get = (url, options, callback) => {
+    const request = new EventEmitter();
+    request.setTimeout = () => request;
+    request.destroy = error => {
+      if (error) request.emit('error', error);
+    };
     const pathname = new URL(url).pathname;
     requestedPaths.push(pathname);
     const response = responsesByPath[pathname];
