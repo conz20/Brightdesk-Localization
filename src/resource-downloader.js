@@ -125,6 +125,13 @@ function buildOfficialReleaseAssetUrl(releaseTag, fileName) {
     '/' + encodeURIComponent(fileName);
 }
 
+
+function buildLatestOfficialResourceAssetUrl(fileName) {
+  assertSafeFileName(fileName);
+  return 'https://github.com/' + OFFICIAL_RELEASE_REPOSITORY +
+    '/releases/latest/download/' + encodeURIComponent(fileName);
+}
+
 function abortError() {
   const error = new Error('The Brightdesk resource download was cancelled.');
   error.name = 'AbortError';
@@ -186,9 +193,29 @@ function validateInitialUrl(url) {
       (url.port && url.port !== '443') || url.search || url.hash) {
     throw new Error('The resource URL must use the official Brightdesk HTTPS release host.');
   }
+
+  const latestPrefix = '/' + OFFICIAL_RELEASE_REPOSITORY + '/releases/latest/download/';
+  if (url.pathname.startsWith(latestPrefix)) {
+    const encodedName = url.pathname.slice(latestPrefix.length);
+    if (!encodedName || encodedName.includes('/')) {
+      throw new Error('The latest resource URL must name exactly one official release asset.');
+    }
+    let name;
+    try {
+      name = decodeURIComponent(encodedName);
+    } catch (error) {
+      throw new Error('The official release URL contains invalid path encoding.', { cause: error });
+    }
+    assertSafeFileName(name);
+    return;
+  }
+
   const prefix = '/' + OFFICIAL_RELEASE_REPOSITORY + '/releases/download/';
+  if (!url.pathname.startsWith(prefix)) {
+    throw new Error('The URL is outside the official Brightdesk release path.');
+  }
   const parts = url.pathname.slice(prefix.length).split('/');
-  if (!url.pathname.startsWith(prefix) || parts.length !== 2) {
+  if (parts.length !== 2) {
     throw new Error('The URL is outside the official Brightdesk release path.');
   }
   let tag;
@@ -237,6 +264,90 @@ async function getOfficialResponse(initialUrl, options) {
     validateRedirectUrl(next);
     current = next;
   }
+}
+
+
+async function readOfficialReleaseAsset(fileName, maximumBytes, options) {
+  const response = await getOfficialResponse(
+    buildLatestOfficialResourceAssetUrl(fileName),
+    options
+  );
+  if (response.statusCode !== 200) {
+    response.resume();
+    throw new Error('The official Brightdesk resource server must return HTTP 200; received HTTP ' +
+      response.statusCode + '.');
+  }
+
+  const length = response.headers['content-length'];
+  if (length !== undefined &&
+      (typeof length !== 'string' || !/^\\d+$/.test(length) ||
+       !Number.isSafeInteger(Number(length)) || Number(length) < 1 ||
+       Number(length) > maximumBytes)) {
+    response.destroy();
+    throw new Error('The official resource response has an invalid or excessive Content-Length.');
+  }
+
+  const chunks = [];
+  let received = 0;
+  for await (const chunk of response) {
+    const bytes = Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk);
+    received += bytes.length;
+    if (received > maximumBytes) {
+      response.destroy();
+      throw new Error('The official resource response exceeded its permitted size.');
+    }
+    chunks.push(bytes);
+  }
+  if (received < 1) throw new Error('The official Brightdesk resource response is empty.');
+  if (length !== undefined && received !== Number(length)) {
+    throw new Error('The official resource response Content-Length does not match its received bytes.');
+  }
+  return Buffer.concat(chunks, received);
+}
+
+async function fetchOfficialResourceManifest({
+  publicKeyPem,
+  signal,
+  timeoutMs = 30000
+} = {}) {
+  if (typeof publicKeyPem !== 'string' || !publicKeyPem.trim()) {
+    throw new Error('A pinned Ed25519 public key is required before fetching Brightdesk resources.');
+  }
+  if (signal !== undefined && (!signal || typeof signal.aborted !== 'boolean' ||
+      typeof signal.addEventListener !== 'function')) {
+    throw new Error('The resource manifest signal must be an AbortSignal.');
+  }
+  if (!Number.isSafeInteger(timeoutMs) || timeoutMs < 1000 || timeoutMs > 120000) {
+    throw new Error('The resource manifest timeout must be between 1000 and 120000 milliseconds.');
+  }
+  let key;
+  try {
+    key = crypto.createPublicKey(publicKeyPem);
+  } catch (error) {
+    throw new Error('The pinned Ed25519 public key could not be loaded.', { cause: error });
+  }
+  if (key.asymmetricKeyType !== 'ed25519') {
+    throw new Error('The resource manifest public key must use Ed25519.');
+  }
+
+  const requestOptions = { signal, timeoutMs };
+  const manifestBytes = await readOfficialReleaseAsset(
+    'Brightdesk-Resource-Manifest.json',
+    MAX_MANIFEST_BYTES,
+    requestOptions
+  );
+  const signatureBytes = await readOfficialReleaseAsset(
+    'Brightdesk-Resource-Manifest.sig',
+    1024,
+    requestOptions
+  );
+  const signatureText = signatureBytes.toString('utf8');
+  if (!Buffer.from(signatureText, 'utf8').equals(signatureBytes)) {
+    throw new Error('The detached resource signature is not valid UTF-8.');
+  }
+  const signatureBase64 = signatureText.trim();
+  const manifest = verifySignedManifest({ manifestBytes, signatureBase64, publicKeyPem });
+  return { manifest, manifestBytes, signatureBase64 };
 }
 
 async function resolveDestination(directory, fileName, overwrite) {
@@ -373,6 +484,8 @@ module.exports = {
   OFFICIAL_RELEASE_CHANNEL,
   MAX_RESOURCE_BYTES,
   buildOfficialReleaseAssetUrl,
+  buildLatestOfficialResourceAssetUrl,
   verifySignedManifest,
+  fetchOfficialResourceManifest,
   downloadVerifiedResource
 };
