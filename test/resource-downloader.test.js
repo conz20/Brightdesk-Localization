@@ -16,6 +16,7 @@ const {
   OFFICIAL_RELEASE_CHANNEL,
   buildOfficialReleaseAssetUrl,
   verifySignedManifest,
+  fetchOfficialResourceManifest,
   downloadVerifiedResource
 } = require('../src/resource-downloader');
 const { createSignedResourceManifest } = require('../scripts/sign-resource-manifest');
@@ -58,12 +59,77 @@ function fakeRequest(response) {
   return () => { https.get = originalGet; };
 }
 
+
+function fakeRequests(responsesByPath) {
+  const originalGet = https.get;
+  const requestedPaths = [];
+  https.get = (url, options, callback) => {
+    const request = new EventEmitter();
+    request.setTimeout = () => request;
+    request.destroy = error => {
+      if (error) request.emit('error', error);
+    };
+    const pathname = new URL(url).pathname;
+    requestedPaths.push(pathname);
+    const response = responsesByPath[pathname];
+    if (!response) throw new Error('Unexpected request path: ' + pathname);
+    queueMicrotask(() => callback(response));
+    return request;
+  };
+  return {
+    requestedPaths,
+    restore: () => { https.get = originalGet; }
+  };
+}
+
 function fakeResponse(statusCode, chunks, headers = {}) {
   const response = Readable.from(chunks);
   response.statusCode = statusCode;
   response.headers = headers;
   return response;
 }
+
+
+test('fetches the latest signed manifest only from the official Brightdesk release channel', async t => {
+  const signed = signedManifest();
+  const manifestPath = '/conz20/Brightdesk-Localization/releases/latest/download/Brightdesk-Resource-Manifest.json';
+  const signaturePath = '/conz20/Brightdesk-Localization/releases/latest/download/Brightdesk-Resource-Manifest.sig';
+  const responses = fakeRequests({
+    [manifestPath]: fakeResponse(200, [signed.manifestBytes], {
+      'content-length': String(signed.manifestBytes.length)
+    }),
+    [signaturePath]: fakeResponse(200, [Buffer.from(signed.signatureBase64 + '\n')], {
+      'content-length': String(Buffer.byteLength(signed.signatureBase64 + '\n'))
+    })
+  });
+  t.after(responses.restore);
+  const result = await fetchOfficialResourceManifest({ publicKeyPem });
+  assert.equal(result.manifest.resources[0].id, 'en-au');
+  assert.deepEqual(result.manifestBytes, signed.manifestBytes);
+  assert.equal(result.signatureBase64, signed.signatureBase64);
+  assert.deepEqual(responses.requestedPaths.sort(), [manifestPath, signaturePath].sort());
+});
+
+test('rejects a latest resource manifest whose detached signature is invalid', async t => {
+  const signed = signedManifest();
+  const manifestPath = '/conz20/Brightdesk-Localization/releases/latest/download/Brightdesk-Resource-Manifest.json';
+  const signaturePath = '/conz20/Brightdesk-Localization/releases/latest/download/Brightdesk-Resource-Manifest.sig';
+  const responses = fakeRequests({
+    [manifestPath]: fakeResponse(200, [signed.manifestBytes]),
+    [signaturePath]: fakeResponse(200, [Buffer.from('A'.repeat(88))])
+  });
+  t.after(responses.restore);
+  await assert.rejects(fetchOfficialResourceManifest({ publicKeyPem }), /signature/i);
+});
+
+test('rejects an unapproved redirect while fetching the latest resource manifest', async t => {
+  const manifestPath = '/conz20/Brightdesk-Localization/releases/latest/download/Brightdesk-Resource-Manifest.json';
+  const responses = fakeRequests({
+    [manifestPath]: fakeResponse(302, [], { location: 'https://example.invalid/manifest.json' })
+  });
+  t.after(responses.restore);
+  await assert.rejects(fetchOfficialResourceManifest({ publicKeyPem }), /unapproved download host/i);
+});
 
 test('builds only an official Brightdesk HTTPS release asset URL', () => {
   assert.equal(

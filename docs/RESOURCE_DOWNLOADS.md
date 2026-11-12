@@ -16,10 +16,18 @@ Brightdesk-Localization owns the catalogue, signed resource manifests and approv
 `src/resource-downloader.js` exports:
 
 - `buildOfficialReleaseAssetUrl(releaseTag, fileName)`
+- `buildLatestOfficialResourceAssetUrl(fileName)`
+- `fetchOfficialResourceManifest({ publicKeyPem, signal, timeoutMs })`
 - `verifySignedManifest({ manifestBytes, signatureBase64, publicKeyPem })`
 - `downloadVerifiedResource({ manifestBytes, signatureBase64, publicKeyPem, resourceId, destinationDirectory, signal, onProgress, overwrite })`
 
-The downloader uses Node.js built-ins only. It contains no third-party runtime dependency and does not contact dictionary sources or any non-Brightdesk resource provider.
+The downloader uses Node.js built-ins only. It contains no third-party runtime dependency and does not contact dictionary sources or any non-Brightdesk resource provider. `fetchOfficialResourceManifest` retrieves the two fixed manifest assets from the official repository's latest-release path, follows only approved GitHub release redirects, applies strict response-size limits, and verifies the detached Ed25519 signature before returning the manifest bytes for a resource download.
+
+## Discovering the latest signed manifest
+
+The consuming application first calls `fetchOfficialResourceManifest({ publicKeyPem, signal })`. This retrieves `Brightdesk-Resource-Manifest.json` and `Brightdesk-Resource-Manifest.sig` from the official latest-release URL, verifies the signature with the product's pinned Ed25519 public key, and returns the verified manifest plus the exact bytes and detached signature. Pass those returned values to `downloadVerifiedResource`; do not accept manifest bytes, signatures or public keys from the renderer or from a third-party URL.
+
+The latest-release route is not usable by customers while this repository is private. Production use still requires an approved customer-accessible release channel and pinned product public key.
 
 ## Signing
 
