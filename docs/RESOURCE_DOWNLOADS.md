@@ -18,7 +18,7 @@ Brightdesk-Localization owns the catalogue, signed resource manifests and approv
 - `buildOfficialReleaseAssetUrl(releaseTag, fileName)`
 - `buildLatestOfficialResourceAssetUrl(fileName)`
 - `fetchOfficialResourceManifest({ publicKeyPem, signal, timeoutMs })`
-- `verifySignedManifest({ manifestBytes, signatureBase64, publicKeyPem })
+- `verifySignedManifest({ manifestBytes, signatureBase64, publicKeyPem })`
 - `downloadVerifiedResource({ manifestBytes, signatureBase64, publicKeyPem, resourceId, destinationDirectory, signal, onProgress, overwrite })`
 
 The downloader uses Node.js built-ins only. It contains no third-party runtime dependency and does not contact dictionary sources or any non-Brightdesk resource provider. `fetchOfficialResourceManifest` retrieves the two fixed manifest assets from the official repository's latest-release path, follows only approved GitHub release redirects, applies strict response-size limits, and verifies the detached Ed25519 signature before returning the manifest bytes for a resource download.
