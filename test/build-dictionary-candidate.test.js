@@ -27,6 +27,8 @@ const FILES = {
   })
 };
 
+const ROOT_LICENSE = 'Upstream package MIT notice for package documentation and metadata.\n';
+
 const entry = {
   id: 'en-au',
   locale: 'en-AU',
@@ -40,19 +42,25 @@ const entry = {
 };
 
 async function makeSource(t) {
-  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'brightdesk-en-au-candidate-'));
-  t.after(() => fs.rm(root, { recursive: true, force: true }));
+  const repositoryRoot = await fs.mkdtemp(path.join(os.tmpdir(), 'brightdesk-en-au-candidate-'));
+  t.after(() => fs.rm(repositoryRoot, { recursive: true, force: true }));
+  const sourceRoot = path.join(repositoryRoot, 'dictionaries', 'en-AU');
+  await fs.mkdir(sourceRoot, { recursive: true });
+  await fs.writeFile(path.join(repositoryRoot, 'license'), ROOT_LICENSE);
   for (const [name, content] of Object.entries(FILES)) {
-    await fs.writeFile(path.join(root, name), content);
+    await fs.writeFile(path.join(sourceRoot, name), content);
   }
-  return root;
+  return { repositoryRoot, sourceRoot };
 }
 
 function sourcePins() {
-  return Object.fromEntries(Object.entries(FILES).map(([name, content]) => [
-    name,
-    gitBlobSha1(Buffer.from(content, 'utf8'))
-  ]));
+  return {
+    ...Object.fromEntries(Object.entries(FILES).map(([name, content]) => [
+      name,
+      gitBlobSha1(Buffer.from(content, 'utf8'))
+    ])),
+    rootLicense: gitBlobSha1(Buffer.from(ROOT_LICENSE, 'utf8'))
+  };
 }
 
 function readStoredZip(archive) {
@@ -90,10 +98,11 @@ function crc32(bytes) {
 }
 
 test('builds a candidate-only archive with exact source files and all upstream notices', async t => {
-  const sourceRoot = await makeSource(t);
+  const { repositoryRoot, sourceRoot } = await makeSource(t);
   const result = await buildDictionaryCandidate({
     entry,
     sourceRoot,
+    sourceRepositoryRoot: repositoryRoot,
     sourceRevision: SOURCE_REVISION,
     catalogueRevision: SOURCE_REVISION,
     sourceFilePins: sourcePins()
@@ -111,6 +120,7 @@ test('builds a candidate-only archive with exact source files and all upstream n
   assert.deepEqual([...files.keys()].sort(), [
     'LICENSE.txt',
     'UPSTREAM_PACKAGE.json',
+    'UPSTREAM_PACKAGE_LICENSE.txt',
     'UPSTREAM_README.md',
     'candidate.json',
     'index.aff',
@@ -121,6 +131,7 @@ test('builds a candidate-only archive with exact source files and all upstream n
   assert.equal(files.get('LICENSE.txt').bytes.toString('utf8'), FILES.license);
   assert.equal(files.get('UPSTREAM_README.md').bytes.toString('utf8'), FILES['readme.md']);
   assert.equal(files.get('UPSTREAM_PACKAGE.json').bytes.toString('utf8'), FILES['package.json']);
+  assert.equal(files.get('UPSTREAM_PACKAGE_LICENSE.txt').bytes.toString('utf8'), ROOT_LICENSE);
   assert.equal(files.has('manifest.json'), false, 'candidate must not be accepted by product bundle import');
   for (const item of files.values()) assert.equal(item.crc, crc32(item.bytes));
   const metadata = JSON.parse(files.get('candidate.json').bytes.toString('utf8'));
@@ -128,11 +139,25 @@ test('builds a candidate-only archive with exact source files and all upstream n
   assert.equal(metadata.status, 'candidate-only');
 });
 
-test('refuses a source checkout that does not match the pinned catalogue revision', async t => {
-  const sourceRoot = await makeSource(t);
+test('refuses a changed repository-root MIT notice', async t => {
+  const { repositoryRoot, sourceRoot } = await makeSource(t);
+  await fs.appendFile(path.join(repositoryRoot, 'license'), 'changed\\n');
   await assert.rejects(buildDictionaryCandidate({
     entry,
     sourceRoot,
+    sourceRepositoryRoot: repositoryRoot,
+    sourceRevision: SOURCE_REVISION,
+    catalogueRevision: SOURCE_REVISION,
+    sourceFilePins: sourcePins()
+  }), /source integrity.*root-license/i);
+});
+
+test('refuses a source checkout that does not match the pinned catalogue revision', async t => {
+  const { repositoryRoot, sourceRoot } = await makeSource(t);
+  await assert.rejects(buildDictionaryCandidate({
+    entry,
+    sourceRoot,
+    sourceRepositoryRoot: repositoryRoot,
     sourceRevision: 'f'.repeat(40),
     catalogueRevision: SOURCE_REVISION,
     sourceFilePins: sourcePins()
@@ -140,11 +165,12 @@ test('refuses a source checkout that does not match the pinned catalogue revisio
 });
 
 test('refuses a changed upstream file even when its filename is unchanged', async t => {
-  const sourceRoot = await makeSource(t);
+  const { repositoryRoot, sourceRoot } = await makeSource(t);
   await fs.appendFile(path.join(sourceRoot, 'index.dic'), 'changed\n');
   await assert.rejects(buildDictionaryCandidate({
     entry,
     sourceRoot,
+    sourceRepositoryRoot: repositoryRoot,
     sourceRevision: SOURCE_REVISION,
     catalogueRevision: SOURCE_REVISION,
     sourceFilePins: sourcePins()
@@ -152,7 +178,7 @@ test('refuses a changed upstream file even when its filename is unchanged', asyn
 });
 
 test('refuses a source package whose declared licence differs from the Brightdesk catalogue', async t => {
-  const sourceRoot = await makeSource(t);
+  const { repositoryRoot, sourceRoot } = await makeSource(t);
   await fs.writeFile(path.join(sourceRoot, 'package.json'), JSON.stringify({
     name: 'dictionary-en-au',
     version: '3.0.0',
@@ -164,6 +190,7 @@ test('refuses a source package whose declared licence differs from the Brightdes
   await assert.rejects(buildDictionaryCandidate({
     entry,
     sourceRoot,
+    sourceRepositoryRoot: repositoryRoot,
     sourceRevision: SOURCE_REVISION,
     catalogueRevision: SOURCE_REVISION,
     sourceFilePins: pins
@@ -171,7 +198,7 @@ test('refuses a source package whose declared licence differs from the Brightdes
 });
 
 test('refuses symbolic-link source files', async t => {
-  const sourceRoot = await makeSource(t);
+  const { repositoryRoot, sourceRoot } = await makeSource(t);
   const original = path.join(sourceRoot, 'index.aff');
   await fs.unlink(original);
   try {
@@ -183,6 +210,7 @@ test('refuses symbolic-link source files', async t => {
   await assert.rejects(buildDictionaryCandidate({
     entry,
     sourceRoot,
+    sourceRepositoryRoot: repositoryRoot,
     sourceRevision: SOURCE_REVISION,
     catalogueRevision: SOURCE_REVISION,
     sourceFilePins: sourcePins()
