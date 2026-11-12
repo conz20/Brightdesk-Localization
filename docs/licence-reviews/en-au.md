@@ -26,7 +26,7 @@ The following five source files are pinned in `catalogue/dictionary-source-integ
 | `readme.md` | `636c1a5061a38642da871295390e276e8ecb453e` |
 | `package.json` | `617a6eb400561a88221e29196f87c32642a15967` |
 
-The repository-root `license` file is a separate MIT notice, blob `32e7a3d93ca5a2b8cce57405841a44e78f3fbb55`, at the same pinned commit. It is not one of the five files listed above and is not currently included in the candidate archive. The reviewer must decide whether its notice is needed for the material retained in the candidate archive, and the build contents must be changed if required.
+The repository-root `license` file is a separate MIT notice, blob `32e7a3d93ca5a2b8cce57405841a44e78f3fbb55`, at the same pinned commit. It is separately pinned in `catalogue/dictionary-source-integrity.json` and included in the candidate archive as `UPSTREAM_PACKAGE_LICENSE.txt`. This is a conservative notice-preservation step; it is not a legal conclusion about the scope of that notice or whether additional conditions apply.
 
 ## 2. What the upstream evidence says
 
@@ -45,7 +45,7 @@ This is a layered provenance inventory, not a single simple licence. The reviewe
 
 Localization PR #7 adds a private, deterministic **candidate-only** ZIP builder. Its intended contents are the original `.aff` and `.dic` files, the complete upstream dictionary licence/provenance file, the upstream README, and upstream package metadata. The generated archive is marked `candidate-only`, has `installable: false`, and has no product-installable `manifest.json`.
 
-The successful CI run created the archive only in temporary private runner storage. It was not uploaded as a workflow artifact, committed to the repository, signed for customers, added to the pack index, or released. The root MIT notice identified above is not currently included; its treatment remains an explicit review/build question.
+The successful CI run created the archive only in temporary private runner storage. It was not uploaded as a workflow artifact, committed to the repository, signed for customers, added to the pack index, or released. The root MIT notice identified above is now included as `UPSTREAM_PACKAGE_LICENSE.txt`. Its scope and any additional package-level obligations still require human review.
 
 ## 4. Questions the reviewer must resolve
 
@@ -56,7 +56,7 @@ Record a reasoned answer with evidence for each item. “Licence expression pres
 3. **UKACD condition:** Is UKACD content present in this generated en-AU dictionary, and if so, does the candidate and eventual customer pack satisfy the stated prominent-notice and verbatim-document condition?
 4. **WordNet condition:** Is WordNet-derived material present in this generated en-AU dictionary? If so, are all required notices preserved in every relevant redistribution form, and are the publicity/name restrictions respected?
 5. **Ispell/VarCon/SCOWL conditions:** Are source and binary notice requirements, modification marking, and endorsement restrictions satisfied by an unmodified data pack and by any later repackaging?
-6. **MIT package remainder:** Does the repository-root MIT notice apply to any README, metadata, or other material retained in the candidate? Must the root notice be added to the archive or its notices?
+6. **MIT package remainder:** Confirm the scope of the repository-root MIT notice over the README, metadata, and other retained package material. The candidate now includes the exact pinned notice as `UPSTREAM_PACKAGE_LICENSE.txt`; determine whether any additional package-level conditions or notices apply.
 7. **Brightdesk distribution:** Is redistribution inside a free, locally installed commercial/non-commercial desktop software suite permitted under the applicable terms? Identify any required source availability, notices, attribution placement, or restrictions on the installer, pack, documentation, and update channel.
 8. **Change control:** What exact changes, if any, may Brightdesk make to the source data? What must be marked as modified? The current candidate builder preserves the upstream data files unchanged.
 9. **Conclusion:** Is this exact source snapshot cleared for the proposed Brightdesk distribution? If yes, state the permitted scope and conditions. If no or uncertain, list the blocker and required evidence.
@@ -82,7 +82,7 @@ A review of this source revision does not automatically clear later upstream rev
 |---|---|
 | Exact source revision and five file identities pinned | Evidence recorded |
 | Upstream licence/provenance file inspected | Evidence recorded; human assessment pending |
-| Root package MIT notice identified | Evidence recorded; archive treatment pending |
+| Root package MIT notice pinned and included in candidate | Evidence recorded; legal scope assessment pending |
 | Human redistribution clearance | **Pending — not cleared** |
 | Windows, macOS and Linux engine qualification | Incomplete |
 | Production signing and official customer delivery | Not approved |
