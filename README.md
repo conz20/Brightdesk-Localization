@@ -26,6 +26,7 @@ It is not an eleventh customer application.
 - A pinned source catalogue with **92 unique language/locale metadata entries** from the upstream **wooorm/dictionaries** snapshot.
 - A pack availability index that tracks the build and verification state of every catalogue entry.
 - Node.js **24.22.2** validation for unique locale IDs, pinned source revisions, licence expressions, official update distribution and evidence requirements for verified packs.
+- A tested, dependency-free resource downloader and Ed25519 manifest-signing tool. It is an engineering foundation only; no production signing key, published resource release or product integration is configured.
 - A self-hosted-only quality workflow; no paid hosted runners are requested.
 
 **Important:** The 92 entries are catalogue metadata, not 92 completed offline dictionaries. The current pack index correctly marks all 92 entries as `not-built`; zero packs are presently verified or downloadable. The four general UI language files in the Suite are translations, not spelling dictionaries.
@@ -43,6 +44,10 @@ A pack is not marked `verified` until its redistribution licence and attribution
 The follow-up review has also recorded 27 additional primary-language candidates and one Norwegian regional-variant group. Their source paths and locale mappings are in `catalogue/dictionary-source-discovery.json`; observed licence declarations and blockers are in `catalogue/dictionary-license-review.json`. **Zero candidates are cleared for distribution.** A licence reference is not legal approval, and no candidate has been added to the approved pack index.
 
 The static engine review against the pinned `nspell 2.1.5` feature table is in `catalogue/dictionary-engine-review.json`. Fourteen of the 27 additional candidates have no documented unsupported directive beyond `SET`; 13 contain at least one further unsupported feature. This is not an engine test: **zero candidates have verified engine compatibility**, and no candidate is cleared for distribution.
+
+## Official resource downloader
+
+The shared HTTPS downloader and release-manifest signer are documented in [Official resource downloads](docs/RESOURCE_DOWNLOADS.md). They accept only signed manifests and the official Brightdesk-Localization release channel, verify resource size and SHA-256, and install verified files safely. They do not make unbuilt or uncleared dictionaries downloadable. Production use remains blocked until a public signing key is pinned into customer builds, approved assets are published and the ten products are integrated and verified.
 
 ## Online, offline and combined dictionary use
 
