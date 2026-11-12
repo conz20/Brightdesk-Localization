@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Pinned upstream source object identities for private, non-installable dictionary candidate builds. This file is source-integrity evidence only, not redistribution clearance or engine approval.",
+  "sourceRepository": "https://github.com/wooorm/dictionaries",
+  "sourceRevision": "8cfea406b505e4d7df52d5a19bce525df98c54ab",
+  "entries": [
+    {
+      "id": "en-au",
+      "locale": "en-AU",
+      "sourceFolder": "en-AU",
+      "files": {
+        "index.aff": "9e7cb1e2f1c2cc3faff5a7ae2d5c041091017bdb",
+        "index.dic": "c7e8ccb71535d1c854ee0ba71cf27cfc93ac48ba",
+        "license": "ba8e81a2847b17228734e98530c5ad52e25ae526",
+        "readme.md": "636c1a5061a38642da871295390e276e8ecb453e",
+        "package.json": "617a6eb400561a88221e29196f87c32642a15967"
+      },
+      "note": "The original upstream dictionary source files and separate repository-root MIT package notice must be retained unmodified in the candidate archive. Source integrity evidence is not redistribution clearance; human legal review is still required before any distribution.",
+      "rootLicense": "32e7a3d93ca5a2b8cce57405841a44e78f3fbb55"
+    }
+  ]
+}

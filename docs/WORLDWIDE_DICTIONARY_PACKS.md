@@ -22,7 +22,7 @@ These are required behaviours for the architecture. They are not a claim that th
 
 - **catalogue/dictionaries.json** is a pinned metadata snapshot of the **wooorm/dictionaries** repository at commit **8cfea406b505e4d7df52d5a19bce525df98c54ab**. The source snapshot date is 9 September 2024.
 - The upstream repository's latest commit was checked on 7 November 2026 and still resolves to that same commit. The current snapshot contains 92 unique language/locale entries.
-- **catalogue/dictionary-pack-index.json** tracks all 92 entries. At this foundation stage, zero entries are marked verified or installable; all remain **not-built**.
+- **catalogue/dictionary-pack-index.json** tracks all 92 entries. Zero entries are marked verified or installable; all remain **not-built**. A new source-integrity file pins the exact upstream Git blob IDs for the English (Australia) affix, dictionary, licence, readme and package metadata.
 - The source repository's dictionary files total approximately 300 MB before compression. Some individual entries are unusually large, so putting every dictionary into every Suite and product installer would inflate all eleven customer installers unnecessarily.
 - The current Suite dictionary metadata marks the source entries **nspell-subset-review-required**. Engine compatibility is not established merely because a source folder exists.
 - The four current general UI translation JSON files in the Suite are interface-language packs, not spelling dictionaries. They must not be counted as dictionary coverage.
@@ -110,6 +110,10 @@ These fields are release gates, not a substitute for an actual legal review, the
 ## Licence and language coverage safeguards
 
 Dictionary data is not automatically free to redistribute. Preserve each upstream licence expression, full licence text where supplied, authorship and source attribution. Entries with unresolved or incompatible terms must not be packaged or distributed until reviewed.
+
+The English (Australia) dictionary from this pinned baseline has passed the real native Hunspell/ICU4X compatibility test on the private macOS ARM64 runner. The test checks Australian roots and inflections, common US spellings and locale-aware text checking. This is engine evidence for one platform only. It is not licensing clearance, full platform qualification or a product release. The shared engine PR recording that test remains open for review.
+
+A private candidate builder is being added for this one dictionary. It retains the exact original `.aff`, `.dic`, full dictionary licence/provenance file, readme, package metadata and separately pinned repository-root MIT notice in a ZIP candidate with `candidate-only` status and `installable: false`. It deliberately has no product-installable `manifest.json`, is generated only in temporary private CI storage, and is not uploaded or published. The approved pack index remains unchanged with every entry at `not-built`.
 
 The current 92-entry catalogue is the starting baseline, not a claim to cover every language spoken worldwide. Further language sources may be added only after source authenticity, licence compatibility, writing-system support and test quality are established. Be transparent about unsupported languages and regional variants.
 

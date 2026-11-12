@@ -2,7 +2,7 @@
 
 Shared translations, language resources, spelling dictionaries and regional formatting for the ten approved Brightdesk products.
 
-> **Current status:** Initial worldwide dictionary catalogue and validation foundation implemented. Dictionary pack payloads, engine compatibility results and official update assets are not yet available. The shared translation-catalogue runtime and translator workflow described below are required work; they are not yet implemented or verified in the current main branch.
+> **Current status:** The 92-entry dictionary catalogue and signed resource-download foundation are implemented. A real English (Australia) source test has passed against the shared Hunspell 1.7.6 + ICU4X 2.4.0 engine on the private macOS ARM64 runner. A separate private CI job is being added to build a **candidate-only, non-installable** archive from the exact pinned source. No distributable dictionary pack, approved production signing key, public resource release or ten-product integration exists. The shared translation-catalogue runtime and translator workflow described below are still required work.
 
 ## Scope
 
@@ -27,9 +27,10 @@ It is not an eleventh customer application.
 - A pack availability index that tracks the build and verification state of every catalogue entry.
 - Node.js **24.22.2** validation for unique locale IDs, pinned source revisions, licence expressions, official update distribution and evidence requirements for verified packs.
 - A tested, dependency-free resource downloader and Ed25519 manifest-signing tool. It is an engineering foundation only; no production signing key, published resource release or product integration is configured.
+- Real English (Australia) engine compatibility evidence on macOS ARM64, with its exact upstream source revision and file identities pinned. The private candidate archive builder retains the dictionary licence/provenance file and separately pinned repository-root MIT notice; it remains non-installable and must not alter the verified-pack index.
 - A self-hosted-only quality workflow; no paid hosted runners are requested.
 
-**Important:** The 92 entries are catalogue metadata, not 92 completed offline dictionaries. The current pack index correctly marks all 92 entries as `not-built`; zero packs are presently verified or downloadable. The four general UI language files in the Suite are translations, not spelling dictionaries.
+**Important:** The 92 entries are catalogue metadata, not 92 completed offline dictionaries. The current pack index correctly marks all 92 entries as `not-built`; zero packs are presently verified or downloadable. The English (Australia) compatibility test is a single-platform engine result, not legal approval or a distributable pack. The four general UI language files in the Suite are translations, not spelling dictionaries.
 
 ## Worldwide spelling dictionary delivery
 

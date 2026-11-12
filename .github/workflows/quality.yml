@@ -32,6 +32,26 @@ jobs:
       - name: Verify exact Node.js version
         run: node -e "if (process.versions.node !== '24.22.2') process.exit(1)"
 
+
+      - name: Fetch the exact pinned dictionary source revision
+        run: |
+          set -euo pipefail
+          source_dir="$RUNNER_TEMP/brightdesk-dictionaries"
+          source_revision=8cfea406b505e4d7df52d5a19bce525df98c54ab
+          git init "$source_dir"
+          git -C "$source_dir" remote add origin https://github.com/wooorm/dictionaries.git
+          git -C "$source_dir" fetch --depth=1 origin "$source_revision"
+          git -C "$source_dir" checkout --detach FETCH_HEAD
+          test "$(git -C "$source_dir" rev-parse HEAD)" = "$source_revision"
+
+      - name: Build the private non-installable English Australia candidate
+        run: |
+          set -euo pipefail
+          output_dir="$RUNNER_TEMP/brightdesk-dictionary-candidates"
+          mkdir -p "$output_dir"
+          npm run build:dictionary-candidate -- --id en-au --source-root "$RUNNER_TEMP/brightdesk-dictionaries" --output-dir "$output_dir"
+          test -s "$output_dir/Brightdesk-Dictionary-en-AU-candidate.zip"
+
       - name: Verify catalogue and official pack index
         run: npm run check:catalogue
 
