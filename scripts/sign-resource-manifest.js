@@ -66,12 +66,8 @@ async function createSignedResourceManifest({
       throw new Error('A resource asset is empty or exceeds the 512 MB limit.');
     }
     const hash = crypto.createHash('sha256');
-    const handle = await fs.open(realAsset, 'r');
-    try {
-      const stream = handle.createReadStream();
-      for await (const chunk of stream) hash.update(chunk);
-    } finally {
-      await handle.close();
+    for await (const chunk of require('node:fs').createReadStream(realAsset)) {
+      hash.update(chunk);
     }
     records.push({
       id: item.id,
