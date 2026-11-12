@@ -47,7 +47,7 @@ The static engine review against the pinned `nspell 2.1.5` feature table is in `
 
 ## Official resource downloader
 
-The shared HTTPS downloader and release-manifest signer are documented in [Official resource downloads](docs/RESOURCE_DOWNLOADS.md). They accept only signed manifests and the official Brightdesk-Localization release channel, verify resource size and SHA-256, and install verified files safely. They do not make unbuilt or uncleared dictionaries downloadable. Production use remains blocked until a public signing key is pinned into customer builds, approved assets are published and the ten products are integrated and verified.
+The shared HTTPS downloader and release-manifest signer are documented in [Official resource downloads](docs/RESOURCE_DOWNLOADS.md). They retrieve and verify the latest detached Ed25519 manifest from the official Brightdesk-Localization release channel, verify resource size and SHA-256, and install verified files safely. They do not make unbuilt or uncleared dictionaries downloadable. Production use remains blocked until a public signing key is pinned into customer builds, approved assets are published and the ten products are integrated and verified.
 
 ## Online, offline and combined dictionary use
 
