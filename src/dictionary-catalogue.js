@@ -181,7 +181,7 @@ function validateDictionaryPackIndex(index, catalogue) {
   if (index.catalogueRevision !== catalogue.catalogueRevision) {
     throw new Error('Dictionary pack index does not match the pinned catalogue revision.');
   }
-  if (index.releaseRepository !== 'connormolloy12/Brightdesk-Localization' ||
+  if (index.releaseRepository !== 'conz20/Brightdesk-Localization' ||
       index.channel !== 'brightdesk-official-update') {
     throw new Error('Dictionary packs must use the official Brightdesk update channel.');
   }

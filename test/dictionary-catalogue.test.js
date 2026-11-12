@@ -17,7 +17,7 @@ function makePackIndex() {
     schemaVersion: 1,
     catalogueRevision: catalogue.catalogueRevision,
     releaseVersion: '0.1.0',
-    releaseRepository: 'connormolloy12/Brightdesk-Localization',
+    releaseRepository: 'conz20/Brightdesk-Localization',
     channel: 'brightdesk-official-update',
     entries: catalogue.entries.map(entry => ({
       id: entry.id,

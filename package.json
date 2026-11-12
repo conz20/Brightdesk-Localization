@@ -2,13 +2,15 @@
   "name": "@brightdesk/localization",
   "version": "0.1.0",
   "private": true,
-  "description": "Shared Brightdesk language catalogues, dictionary pack manifests and locale validation.",
+  "description": "Shared Brightdesk language catalogues, dictionary packs, signed resource manifests and locale validation.",
   "engines": {
     "node": "24.22.2"
   },
   "scripts": {
     "test": "node --test test/*.test.js",
-    "check:catalogue": "node scripts/verify-dictionary-catalogue.js"
+    "check:catalogue": "node scripts/verify-dictionary-catalogue.js",
+    "check:resources": "node --test test/resource-downloader.test.js",
+    "sign:resources": "node scripts/sign-resource-manifest.js"
   },
   "license": "UNLICENSED"
 }
