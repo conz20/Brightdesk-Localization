@@ -312,3 +312,33 @@ test('publishes a versioned JSON Schema for the ten-product translation catalogu
     ['plural', 'select', 'text']
   );
 });
+
+
+test('validates the checked-in common English source catalogue and resolves it offline', () => {
+  const sourceCatalogue = JSON.parse(fs.readFileSync(
+    path.join(__dirname, '..', 'catalogue', 'translations', 'en', 'common.json'),
+    'utf8'
+  ));
+  const validation = validateTranslationCatalogue(sourceCatalogue);
+  assert.equal(validation.product, 'common');
+  assert.equal(validation.locale, 'en');
+  assert.equal(validation.messageCount, 22);
+
+  const resolver = createTranslationResolver({ commonCatalogues: [sourceCatalogue] });
+  const save = resolver.resolveMessage({
+    product: 'pages',
+    locale: 'en-AU',
+    messageId: 'action.save'
+  });
+  const selected = resolver.resolveMessage({
+    product: 'pages',
+    locale: 'en-AU',
+    messageId: 'items.selected',
+    values: { count: 3 }
+  });
+  assert.equal(save.text, 'Save');
+  assert.equal(save.sourceFallback, true);
+  assert.equal(selected.text, '3 items selected');
+  assert.equal(selected.sourceFallback, true);
+  assert.equal(selected.resolvedLocale, 'en');
+});
