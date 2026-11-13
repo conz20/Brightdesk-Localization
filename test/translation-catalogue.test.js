@@ -69,7 +69,11 @@ function resolverFixture() {
       count: { type: 'integer', description: 'Number of items.' }
     }),
     'greeting.person': entry(
-      text('Hello {name}'),
+      select('gender', {
+        female: 'Hello {name}',
+        male: 'Hello {name}',
+        other: 'Hello {name}'
+      }),
       select('gender', {
         female: 'Bonjour, Mme {name}',
         male: 'Bonjour, M. {name}',
@@ -78,7 +82,7 @@ function resolverFixture() {
       'reviewed',
       {
         gender: { type: 'string', description: 'The selected form of address.' },
-        name: { type: 'string', description: 'The person's display name.' }
+        name: { type: 'string', description: 'Person display name.' }
       }
     )
   });
