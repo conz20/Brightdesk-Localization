@@ -71,6 +71,10 @@ The resolver operates only on catalogue objects supplied by the caller. It has n
 
 Product repositories must consume one shared contract and must not create separate interpolation or plural-rule engines. Before any product is described as integrated, it requires a pinned local copy or approved library reference, product UI tests, RTL/Unicode checks and Windows, macOS and Linux verification.
 
+## Initial shared English source catalogue
+
+Draft PR #8 includes `catalogue/translations/en/common.json`, a source-only `common` catalogue with 22 shared command, label and status messages. The entries carry context and review status `source`; they have no translated values. A count message uses the structured plural pattern and an integer placeholder. The test suite loads this real file, validates it with the runtime and resolves it offline for a product request. These are initial shared source messages, not a complete product vocabulary or evidence that a translated locale is ready.
+
 ## Current evidence boundary
 
-This PR adds the schema and shared runtime foundation only. It does not add production translation catalogues, approve any translated locale, complete a translator workflow, or integrate any of the ten products. All of those remain separate release gates.
+This PR adds the schema, shared runtime and an initial source-only English common catalogue. It does not add a translated locale, approve any translated value, complete a translator workflow, or integrate any of the ten products. Those remain separate release gates.
