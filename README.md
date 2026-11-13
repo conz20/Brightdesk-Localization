@@ -64,7 +64,7 @@ This is the required architecture; the runtime integration and dictionary pack p
 
 ## Shared translation catalogues and localisation runtime
 
-**Status:** The first versioned translation-catalogue schema and shared offline resolver are under review in draft PR #8. No production translation catalogues, approved translations or ten-product integrations are present on `main`. The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
+**Status:** The first versioned translation-catalogue schema and shared offline resolver are under review in draft PR #8. A source-only English common catalogue is also included in draft PR #8; no translated locale, approved translation or ten-product integration is present on `main`. The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
 
 The draft contract is documented in [the translation catalogue contract](docs/TRANSLATION-CATALOGUE-CONTRACT.md). It covers source messages, common and product ownership, explicit overrides, review status, locale fallback, placeholder checks and CLDR-backed plural selection.
 
