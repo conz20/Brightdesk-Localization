@@ -273,7 +273,8 @@ function validateValues(values, placeholders) {
       : definition.type === 'number' ? typeof value === 'number' && Number.isFinite(value)
       : false;
     if (!valid) {
-      fail('placeholder ' + name + ' must be a ' + definition.type + '.');
+      const article = definition.type === 'integer' ? 'an' : 'a';
+      fail('placeholder ' + name + ' must be ' + article + ' ' + definition.type + '.');
     }
   }
 }
@@ -306,6 +307,7 @@ function renderPattern(pattern, values, placeholders, locale) {
  * are activated. Missing/unreviewed values fall back to their English source.
  */
 function createTranslationResolver({ commonCatalogues = [], productCatalogues = [] } = {}) {
+  if (!Array.isArray(productCatalogues)) fail('productCatalogues must be an array.');
   const sourceLocales = new Set();
   const common = indexCatalogues(commonCatalogues, 'common', sourceLocales);
   if (common.size === 0) fail('at least one common catalogue is required.');

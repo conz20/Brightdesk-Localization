@@ -64,7 +64,9 @@ This is the required architecture; the runtime integration and dictionary pack p
 
 ## Shared translation catalogues and localisation runtime
 
-**Status: REQUIRED WORK — not yet implemented or verified in the current main branch.** The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
+**Status:** The first versioned translation-catalogue schema and shared offline resolver are under review in draft PR #8. No production translation catalogues, approved translations or ten-product integrations are present on `main`. The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
+
+The draft contract is documented in [the translation catalogue contract](docs/TRANSLATION-CATALOGUE-CONTRACT.md). It covers source messages, common and product ownership, explicit overrides, review status, locale fallback, placeholder checks and CLDR-backed plural selection.
 
 Brightdesk-Localization is the source of truth for shared translation catalogues, locale metadata, translation rules and translation-quality evidence for all ten approved products.
 

@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/conz20/Brightdesk-Localization/blob/main/schemas/translation-catalogue.schema.json",
+  "title": "Brightdesk Translation Catalogue",
+  "description": "Versioned source and translation messages for the shared Brightdesk localisation runtime.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "locale", "sourceLocale", "product", "messages"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "locale": { "$ref": "#/$defs/locale" },
+    "sourceLocale": { "$ref": "#/$defs/locale" },
+    "product": {
+      "type": "string",
+      "enum": ["common", "pages", "sheets", "decks", "notes", "database", "forms", "lists", "planner", "to-do", "workspace"]
+    },
+    "messages": { "$ref": "#/$defs/messageMap" },
+    "overrides": { "$ref": "#/$defs/messageMap" }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "product": { "const": "common" } },
+        "required": ["product"]
+      },
+      "then": { "not": { "required": ["overrides"] } }
+    }
+  ],
+  "$defs": {
+    "locale": {
+      "type": "string",
+      "minLength": 2,
+      "pattern": "^[A-Za-z]{2,8}(?:-[A-Za-z0-9]{1,8})*$",
+      "description": "Canonical BCP 47 language tag. Canonical casing is enforced by the runtime."
+    },
+    "messageId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9]*(?:[._-][a-z0-9]+)*$"
+    },
+    "placeholder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "description"],
+      "properties": {
+        "type": { "type": "string", "enum": ["string", "number", "integer", "boolean"] },
+        "description": { "type": "string", "minLength": 1 }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["meaning", "location", "tone"],
+      "properties": {
+        "meaning": { "type": "string", "minLength": 1 },
+        "location": { "type": "string", "minLength": 1 },
+        "tone": { "type": "string", "minLength": 1 }
+      }
+    },
+    "messagePattern": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "value"],
+          "properties": {
+            "kind": { "const": "text" },
+            "value": { "type": "string", "minLength": 1 }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "argument", "options"],
+          "properties": {
+            "kind": { "const": "plural" },
+            "argument": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*$" },
+            "options": {
+              "type": "object",
+              "propertyNames": { "enum": ["zero", "one", "two", "few", "many", "other"] },
+              "required": ["other"],
+              "additionalProperties": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "argument", "options"],
+          "properties": {
+            "kind": { "const": "select" },
+            "argument": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*$" },
+            "options": {
+              "type": "object",
+              "propertyNames": { "pattern": "^[A-Za-z0-9_-]+$" },
+              "required": ["other"],
+              "additionalProperties": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      ]
+    },
+    "messageEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "context", "placeholders", "status"],
+      "properties": {
+        "source": { "$ref": "#/$defs/messagePattern" },
+        "translation": { "$ref": "#/$defs/messagePattern" },
+        "context": { "$ref": "#/$defs/context" },
+        "placeholders": {
+          "type": "object",
+          "propertyNames": { "pattern": "^[A-Za-z][A-Za-z0-9_]*$" },
+          "additionalProperties": { "$ref": "#/$defs/placeholder" }
+        },
+        "status": { "type": "string", "enum": ["source", "missing", "draft", "needs-review", "reviewed"] }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": { "status": { "enum": ["source", "missing"] } },
+            "required": ["status"]
+          },
+          "then": { "not": { "required": ["translation"] } },
+          "else": { "required": ["translation"] }
+        }
+      ]
+    },
+    "messageMap": {
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/messageId" },
+      "additionalProperties": { "$ref": "#/$defs/messageEntry" }
+    }
+  }
+}

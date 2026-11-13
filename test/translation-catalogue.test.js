@@ -2,6 +2,8 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
 const {
   validateTranslationCatalogue,
   createTranslationResolver,
@@ -292,4 +294,21 @@ test('rejects duplicate product-locale catalogue registrations', () => {
   assert.throws(() => createTranslationResolver({
     commonCatalogues: [english, structuredClone(english)]
   }), /duplicate catalogue/i);
+});
+
+
+test('publishes a versioned JSON Schema for the ten-product translation catalogue contract', () => {
+  const schema = JSON.parse(fs.readFileSync(
+    path.join(__dirname, '..', 'schemas', 'translation-catalogue.schema.json'),
+    'utf8'
+  ));
+  assert.equal(schema.properties.schemaVersion.const, 1);
+  assert.deepEqual(schema.properties.product.enum, [
+    'common', 'pages', 'sheets', 'decks', 'notes', 'database',
+    'forms', 'lists', 'planner', 'to-do', 'workspace'
+  ]);
+  assert.deepEqual(
+    schema.$defs.messagePattern.oneOf.map(item => item.properties.kind.const).sort(),
+    ['plural', 'select', 'text']
+  );
 });
