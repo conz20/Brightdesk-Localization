@@ -2,7 +2,7 @@
 
 Shared translations, language resources, spelling dictionaries and regional formatting for the ten approved Brightdesk products.
 
-> **Current status:** The 92-entry dictionary catalogue and signed resource-download foundation are implemented. A real English (Australia) source test has passed against the shared Hunspell 1.7.6 + ICU4X 2.4.0 engine on the private macOS ARM64 runner. A separate private CI job is being added to build a **candidate-only, non-installable** archive from the exact pinned source. No distributable dictionary pack, approved production signing key, public resource release or ten-product integration exists. The shared translation-catalogue runtime and translator workflow described below are still required work.
+> **Current status — 24 November 2026:** The 92-entry dictionary catalogue, pack-availability index, signed resource-download foundation and candidate-only, non-installable English (Australia) archive workflow are present in source. The exact current `main` quality run [#44686576312](https://github.com/conz20/Brightdesk-Localization/actions/runs/44686576312) was **cancelled** before any steps ran, so no pass is claimed for this revision. The shared Hunspell 1.7.6 + ICU4X 2.4.0 engine has a real English (Australia) compatibility test, but this is single-platform test input only. The versioned translation-catalogue schema, offline resolver and source-only English common catalogue are implemented on `main` (`src/translation-catalogue.js`, `schemas/translation-catalogue.schema.json`, `catalogue/translations/en/common.json`) with regression coverage in `test/translation-catalogue.test.js`; the current main workflow has not yet passed on this commit. No distributable dictionary pack, production signing key, public resource release, linguistically reviewed translation or ten-product integration is approved or verified.
 
 ## Scope
 
@@ -64,7 +64,7 @@ This is the required architecture; the runtime integration and dictionary pack p
 
 ## Shared translation catalogues and localisation runtime
 
-**Status:** The first versioned translation-catalogue schema and shared offline resolver are under review in draft PR #8. A source-only English common catalogue is also included in draft PR #8; no translated locale, approved translation or ten-product integration is present on `main`. The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
+**Status — source implemented, coverage not complete:** The versioned translation-catalogue schema, shared offline resolver and source-only English common catalogue are present on `main` at commit `44ba1dcd82e066fe0e152454aa12364031275044`. The tests cover canonical BCP 47 tags, the ten-product scope, placeholder parity, product overrides, regional fallback, plural/select formatting and offline English fallback. The exact current main quality run was cancelled before steps ran, not passed; this is source-confirmed, not current-head CI-verified. No translated locale, approved linguistic review, translator workflow or product integration has been verified. The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
 
 The draft contract is documented in [the translation catalogue contract](docs/TRANSLATION-CATALOGUE-CONTRACT.md). It covers source messages, common and product ownership, explicit overrides, review status, locale fallback, placeholder checks and CLDR-backed plural selection.
 
@@ -170,16 +170,16 @@ Validation must distinguish a technically well-formed catalogue from a linguisti
 
 ### Implementation sequence
 
-1. Define and version the translation catalogue schema, message-ID rules, locale metadata and lookup/fallback contract.
-2. Add shared/common and product-specific catalogue fixtures, including a reviewed example of a product override.
-3. Implement the parser, lookup, plural/interpolation handling and validation without duplicating the runtime in each product.
-4. Add glossary, translator context, attribution, review status and per-product/per-locale completion reports.
-5. Integrate the shared contract into all ten product repositories and keep product-specific wording with its owning product.
-6. Add local preference handling, regional formatting, RTL and complex-script verification.
-7. Add offline-safe packaging and official Brightdesk resource updates with integrity checks, atomic activation and rollback.
-8. Verify the complete workflow on Windows, macOS and Linux before describing any language or product as supported.
+1. **Implemented in source on `main`:** the versioned schema, message-ID and locale validation, and deterministic lookup/fallback contract.
+2. **Implemented in source on `main`:** the source-only English common catalogue and regression fixtures. No translated locale is approved.
+3. **Implemented in source on `main`:** the parser, resolver, plural/select formatting and validation tests. The exact current main quality run remains queued, not passed.
+4. **Outstanding:** glossary, translator context, attribution, linguistic review status and per-product/per-locale completion reports.
+5. **Outstanding:** integrate the shared contract into all ten product repositories and keep product-specific wording with its owning product.
+6. **Outstanding:** local preference handling, regional formatting, RTL and complex-script verification.
+7. **Outstanding:** offline-safe packaging and official Brightdesk resource updates with integrity checks, atomic activation and rollback.
+8. **Outstanding:** verify the complete workflow on Windows, macOS and Linux before describing any language or product as supported.
 
-These are implementation requirements, not claims that the translation runtime, catalogue files, translation coverage or product integrations already exist.
+The first three stages have source implementation on `main`; the remaining stages are not complete. No translated language or ten-product integration is claimed.
 
 ## Development
 
@@ -194,10 +194,10 @@ npm test
 npm run check:catalogue
 ```
 
-These commands currently validate the implemented dictionary catalogue foundation. They do not yet prove that the translation catalogue, runtime, formatting, translator workflow or ten-product integrations are implemented. Add focused commands and regression tests as those capabilities are built.
+`npm test` runs the repository's Node test suite, including dictionary/resource and translation-catalogue contract tests. `check:catalogue` validates dictionary metadata and the pack-availability index. `check:resources` runs resource-downloader tests. `build:dictionary-candidate` creates a non-installable candidate archive only; it is not a customer language pack. The current main quality workflow was cancelled before steps ran, so these source files and test definitions must not be reported as a current-head CI pass.
 
 ## Status and evidence
 
 No worldwide dictionary coverage claim should be made until actual dictionary pack payloads, licence records, engine compatibility tests, official release assets and online, offline and combined-mode integration checks are available.
 
-No translation-language or localisation-runtime support claim should be made until the corresponding catalogue exists, its schema and fallback tests pass, required linguistic review is recorded, and every claimed product integration has been verified on its supported operating systems. Unsupported, incomplete or unverified languages and product integrations must remain clearly identified.
+The translation resolver and English source catalogue now exist on `main`, but that does not establish translated-language coverage or customer-visible localisation support. Do not claim a language is supported until its catalogue is complete, structurally tested, linguistically reviewed and integrated into every product and operating system being claimed. Unsupported, incomplete or unverified languages and product integrations must remain clearly identified.
