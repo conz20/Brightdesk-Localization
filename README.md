@@ -2,7 +2,7 @@
 
 Shared translations, language resources, spelling dictionaries and regional formatting for the ten approved Brightdesk products.
 
-> **Current status:** The 92-entry dictionary catalogue and signed resource-download foundation are implemented. A real English (Australia) source test has passed against the shared Hunspell 1.7.6 + ICU4X 2.4.0 engine on the private macOS ARM64 runner. A separate private CI job is being added to build a **candidate-only, non-installable** archive from the exact pinned source. No distributable dictionary pack, approved production signing key, public resource release or ten-product integration exists. The shared translation-catalogue runtime and translator workflow described below are still required work.
+> **Current status:** The 92-entry dictionary catalogue and signed resource-download foundation are implemented. A real English (Australia) source test has passed against the shared Hunspell 1.7.6 + ICU4X 2.4.0 engine; this remains a platform-specific compatibility result. A separate private CI job is being added to build a **candidate-only, non-installable** archive from the exact pinned source. No distributable dictionary pack, approved production signing key, public resource release or ten-product integration exists. The shared translation-catalogue runtime and translator workflow described below are still required work.
 
 ## Scope
 
@@ -28,7 +28,7 @@ It is not an eleventh customer application.
 - Node.js **24.22.2** validation for unique locale IDs, pinned source revisions, licence expressions, official update distribution and evidence requirements for verified packs.
 - A tested, dependency-free resource downloader and Ed25519 manifest-signing tool. It is an engineering foundation only; no production signing key, published resource release or product integration is configured.
 - Real English (Australia) engine compatibility evidence on macOS ARM64, with its exact upstream source revision and file identities pinned. The private candidate archive builder retains the dictionary licence/provenance file and separately pinned repository-root MIT notice; it remains non-installable and must not alter the verified-pack index.
-- A self-hosted-only quality workflow; no paid hosted runners are requested.
+- A GitHub-hosted Ubuntu quality workflow; no self-hosted or paid runners are used.
 
 **Important:** The 92 entries are catalogue metadata, not 92 completed offline dictionaries. The current pack index correctly marks all 92 entries as `not-built`; zero packs are presently verified or downloadable. The English (Australia) compatibility test is a single-platform engine result, not legal approval or a distributable pack. The four general UI language files in the Suite are translations, not spelling dictionaries.
 
@@ -201,3 +201,8 @@ These commands currently validate the implemented dictionary catalogue foundatio
 No worldwide dictionary coverage claim should be made until actual dictionary pack payloads, licence records, engine compatibility tests, official release assets and online, offline and combined-mode integration checks are available.
 
 No translation-language or localisation-runtime support claim should be made until the corresponding catalogue exists, its schema and fallback tests pass, required linguistic review is recorded, and every claimed product integration has been verified on its supported operating systems. Unsupported, incomplete or unverified languages and product integrations must remain clearly identified.
+
+
+## GitHub-only validation
+
+The quality workflow runs on GitHub-hosted Ubuntu. It fetches the pinned public dictionary source, builds a candidate-only non-installable archive and runs catalogue and regression checks. It does not require the owner's MacBook or another personal computer. If included hosted capacity is unavailable, report that blocker rather than using a self-hosted or paid runner.
