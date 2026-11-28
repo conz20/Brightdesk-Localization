@@ -18,7 +18,7 @@ concurrency:
 jobs:
   validate:
     name: Validate worldwide language catalogue and packs
-    runs-on: [self-hosted, macOS, ARM64]
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Check out Localization
