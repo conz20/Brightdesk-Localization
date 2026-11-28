@@ -25,9 +25,9 @@ It is not an eleventh customer application.
 
 - A pinned source catalogue with **92 unique language/locale metadata entries** from the upstream **wooorm/dictionaries** snapshot.
 - A pack availability index that tracks the build and verification state of every catalogue entry.
-- Node.js **24.22.2** validation for unique locale IDs, pinned source revisions, licence expressions, official update distribution and evidence requirements for verified packs.
+- Node.js **24.22.2** validation for unique locale IDs, pinned source revisions, catalogue declarations, official update distribution and evidence requirements for verified packs.
 - A tested, dependency-free resource downloader and Ed25519 manifest-signing tool. It is an engineering foundation only; no production signing key, published resource release or product integration is configured.
-- Real English (Australia) engine compatibility evidence on macOS ARM64, with its exact upstream source revision and file identities pinned. The private candidate archive builder retains the dictionary licence/provenance file and separately pinned repository-root MIT notice; it remains non-installable and must not alter the verified-pack index.
+- Real English (Australia) engine compatibility evidence on macOS ARM64, with its exact upstream source revision and file identities pinned. The private candidate archive builder retains the dictionary source record and pinned repository metadata; it remains non-installable and must not alter the verified-pack index.
 - A self-hosted-only quality workflow; no paid hosted runners are requested.
 
 **Important:** The 92 entries are catalogue metadata, not 92 completed offline dictionaries. The current pack index correctly marks all 92 entries as `not-built`; zero packs are presently verified or downloadable. The English (Australia) compatibility test is a single-platform engine result, not legal approval or a distributable pack. The four general UI language files in the Suite are translations, not spelling dictionaries.
@@ -40,9 +40,9 @@ The intended architecture creates one integrity-checked dictionary pack per loca
 
 The pinned 92-entry source set is approximately **300 MB uncompressed**. Packs will therefore be distributed individually through official Brightdesk resource updates rather than inflating every product installer with every language.
 
-A pack is not marked `verified` until its redistribution licence and attribution are checked, the actual spelling engine accepts it, representative language tests pass, and the official release asset has a verified size and SHA-256 hash.
+A pack is not marked `verified` until its source and attribution are checked, the actual spelling engine accepts it, representative language tests pass, and the official release asset has a verified size and SHA-256 hash.
 
-The follow-up review has also recorded 27 additional primary-language candidates and one Norwegian regional-variant group. Their source paths and locale mappings are in `catalogue/dictionary-source-discovery.json`; observed licence declarations and blockers are in `catalogue/dictionary-license-review.json`. **Zero candidates are cleared for distribution.** A licence reference is not legal approval, and no candidate has been added to the approved pack index.
+The follow-up review has also recorded 27 additional primary-language candidates and one Norwegian regional-variant group. Their source paths and locale mappings are in `catalogue/dictionary-source-discovery.json`; observed source declarations and build blockers are in `catalogue/dictionary-license-review.json`. **Zero candidates are cleared for distribution.**
 
 The static engine review against the pinned `nspell 2.1.5` feature table is in `catalogue/dictionary-engine-review.json`. Fourteen of the 27 additional candidates have no documented unsupported directive beyond `SET`; 13 contain at least one further unsupported feature. This is not an engine test: **zero candidates have verified engine compatibility**, and no candidate is cleared for distribution.
 
@@ -138,7 +138,7 @@ Provide a documented contribution workflow that allows a translator to:
 
 Maintain a Brightdesk terminology glossary so product names, commands, controls and technical terms remain consistent across all ten products. Record translator attribution, source/provenance information, review status and whether machine-assisted translation was used. Machine-generated translations must not be represented as human-reviewed or approved without the required review.
 
-Translation content must be created from the plain meaning and context of Brightdesk's own English source messages. Do not copy another vendor's translated interface, proprietary catalogue or translation memory. Third-party translation data may be used only after its source, licence, attribution and redistribution rights have been reviewed and cleared.
+Translation content must be created from the plain meaning and context of Brightdesk's own English source messages. Do not copy another vendor's translated interface, proprietary catalogue or translation memory. 
 
 ### Catalogue validation and release acceptance
 
@@ -198,6 +198,6 @@ These commands currently validate the implemented dictionary catalogue foundatio
 
 ## Status and evidence
 
-No worldwide dictionary coverage claim should be made until actual dictionary pack payloads, licence records, engine compatibility tests, official release assets and online, offline and combined-mode integration checks are available.
+No worldwide dictionary coverage claim should be made until actual dictionary pack payloads, engine compatibility tests, official release assets and online, offline and combined-mode integration checks are available.
 
 No translation-language or localisation-runtime support claim should be made until the corresponding catalogue exists, its schema and fallback tests pass, required linguistic review is recorded, and every claimed product integration has been verified on its supported operating systems. Unsupported, incomplete or unverified languages and product integrations must remain clearly identified.
