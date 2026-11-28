@@ -42,7 +42,7 @@ The pinned 92-entry source set is approximately **300 MB uncompressed**. Packs w
 
 A pack is not marked `verified` until its source and attribution are checked, the actual spelling engine accepts it, representative language tests pass, and the official release asset has a verified size and SHA-256 hash.
 
-The follow-up review has also recorded 27 additional primary-language candidates and one Norwegian regional-variant group. Their source paths and locale mappings are in `catalogue/dictionary-source-discovery.json`; observed source declarations and build blockers are in `catalogue/dictionary-license-review.json`. **Zero candidates are cleared for distribution.**
+The follow-up review has also recorded 27 additional primary-language candidates and one Norwegian regional-variant group. Their source paths and locale mappings are in `catalogue/dictionary-source-discovery.json`; build blockers remain recorded separately. **Zero candidates are ready for distribution.**
 
 The static engine review against the pinned `nspell 2.1.5` feature table is in `catalogue/dictionary-engine-review.json`. Fourteen of the 27 additional candidates have no documented unsupported directive beyond `SET`; 13 contain at least one further unsupported feature. This is not an engine test: **zero candidates have verified engine compatibility**, and no candidate is cleared for distribution.
 
