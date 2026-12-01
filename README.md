@@ -2,7 +2,7 @@
 
 Shared translations, language resources, spelling dictionaries and regional formatting for the ten approved Brightdesk products.
 
-> **Current status:** The 92-entry dictionary catalogue and signed resource-download foundation are implemented. A real English (Australia) source test has passed against the shared Hunspell 1.7.6 + ICU4X 2.4.0 engine on the private macOS ARM64 runner. A separate private CI job is being added to build a **candidate-only, non-installable** archive from the exact pinned source. No distributable dictionary pack, approved production signing key, public resource release or ten-product integration exists. The shared translation-catalogue runtime and translator workflow described below are still required work.
+> **Reviewed: 2 December 2026.** The 92-entry dictionary metadata catalogue and signed resource-download foundation are on `main`. The private English (Australia) candidate-archive builder was merged in PR #7 on 12 November 2026; the archive remains candidate-only and non-installable. No distributable dictionary pack, approved production signing key, public resource release or ten-product product integration is verified. The shared translation-catalogue schema, source-only English common catalogue and offline resolver were merged to `main` in PR #8 on 14 November 2026. No translated locale, approved translation or ten-product integration is present yet; the translator workflow remains outstanding.
 
 ## Scope
 
@@ -64,7 +64,7 @@ This is the required architecture; the runtime integration and dictionary pack p
 
 ## Shared translation catalogues and localisation runtime
 
-**Status:** The first versioned translation-catalogue schema and shared offline resolver are under review in draft PR #8. A source-only English common catalogue is also included in draft PR #8; no translated locale, approved translation or ten-product integration is present on `main`. The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
+**Status:** The first versioned translation-catalogue schema, shared offline resolver and source-only English common catalogue were merged to `main` through PR #8 on 14 November 2026 (merge commit [`44ba1dcd`](https://github.com/conz20/Brightdesk-Localization/commit/44ba1dcd82e066fe0e152454aa12364031275044)). No translated locale, approved translation or ten-product integration is present yet; the translator workflow remains outstanding. The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
 
 The draft contract is documented in [the translation catalogue contract](docs/TRANSLATION-CATALOGUE-CONTRACT.md). It covers source messages, common and product ownership, explicit overrides, review status, locale fallback, placeholder checks and CLDR-backed plural selection.
 
