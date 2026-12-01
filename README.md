@@ -25,7 +25,7 @@ It is not an eleventh customer application.
 
 - A pinned source catalogue with **92 unique language/locale metadata entries** from the upstream **wooorm/dictionaries** snapshot.
 - A pack availability index that tracks the build and verification state of every catalogue entry.
-- Node.js **24.22.2** validation for unique locale IDs, pinned source revisions, licence expressions, official update distribution and evidence requirements for verified packs.
+- Node.js **26.14.0** validation for unique locale IDs, pinned source revisions, licence expressions, official update distribution and evidence requirements for verified packs.
 - A tested, dependency-free resource downloader and Ed25519 manifest-signing tool. It is an engineering foundation only; no production signing key, published resource release or product integration is configured.
 - Real English (Australia) engine compatibility evidence on macOS ARM64, with its exact upstream source revision and file identities pinned. The private candidate archive builder retains the dictionary licence/provenance file and separately pinned repository-root MIT notice; it remains non-installable and must not alter the verified-pack index.
 - A self-hosted-only quality workflow; no paid hosted runners are requested.
@@ -185,7 +185,7 @@ These are implementation requirements, not claims that the translation runtime, 
 
 Requirements:
 
-- Node.js **24.22.2**
+- Node.js **26.14.0**
 
 Current commands:
 
@@ -201,3 +201,8 @@ These commands currently validate the implemented dictionary catalogue foundatio
 No worldwide dictionary coverage claim should be made until actual dictionary pack payloads, licence records, engine compatibility tests, official release assets and online, offline and combined-mode integration checks are available.
 
 No translation-language or localisation-runtime support claim should be made until the corresponding catalogue exists, its schema and fallback tests pass, required linguistic review is recorded, and every claimed product integration has been verified on its supported operating systems. Unsupported, incomplete or unverified languages and product integrations must remain clearly identified.
+
+
+## Development toolchain
+
+Brightdesk Localization uses Node.js **26.14.0 LTS** for validation, dictionary-candidate generation and GitHub-hosted CI. This is a developer/build requirement only. Customers receive signed Brightdesk language resources through the approved Brightdesk delivery path, not through this repository's developer environment.
