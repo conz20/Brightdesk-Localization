@@ -4,7 +4,7 @@
   "private": true,
   "description": "Shared Brightdesk language catalogues, dictionary packs, signed resource manifests and locale validation.",
   "engines": {
-    "node": "24.22.2"
+    "node": "26.13.1"
   },
   "scripts": {
     "test": "node --test test/*.test.js",
