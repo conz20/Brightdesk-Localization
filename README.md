@@ -25,7 +25,7 @@ It is not an eleventh customer application.
 
 - A pinned source catalogue with **92 unique language/locale metadata entries** from the upstream **wooorm/dictionaries** snapshot.
 - A pack availability index that tracks the build and verification state of every catalogue entry.
-- Node.js **26.13.1** validation for unique locale IDs, pinned source revisions, licence expressions, official update distribution and evidence requirements for verified packs.
+- Node.js **26.14.0** validation for unique locale IDs, pinned source revisions, licence expressions, official update distribution and evidence requirements for verified packs.
 - A tested, dependency-free resource downloader and Ed25519 manifest-signing tool. It is an engineering foundation only; no production signing key, published resource release or product integration is configured.
 - Real English (Australia) engine compatibility evidence on macOS ARM64, with its exact upstream source revision and file identities pinned. The private candidate archive builder retains the dictionary licence/provenance file and separately pinned repository-root MIT notice; it remains non-installable and must not alter the verified-pack index.
 - GitHub Actions quality checks run on standard GitHub-hosted Ubuntu. Because this repository is private, that compute draws on the account's included monthly GitHub Actions allowance; usage beyond the allowance can be billed.
@@ -185,7 +185,7 @@ These are implementation requirements, not claims that the translation runtime, 
 
 Requirements:
 
-- Node.js **26.13.1**
+- Node.js **26.14.0**
 
 Current commands:
 
@@ -205,4 +205,4 @@ No translation-language or localisation-runtime support claim should be made unt
 
 ## Development toolchain
 
-Brightdesk Localization uses Node.js **26.13.1 LTS** for validation, dictionary-candidate generation and GitHub-hosted CI. This is a developer/build requirement only. Customers receive signed Brightdesk language resources through the approved Brightdesk delivery path, not through this repository's developer environment.
+Brightdesk Localization uses Node.js **26.14.0 LTS** for validation, dictionary-candidate generation and GitHub-hosted CI. This is a developer/build requirement only. Customers receive signed Brightdesk language resources through the approved Brightdesk delivery path, not through this repository's developer environment.
