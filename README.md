@@ -1,5 +1,7 @@
 # Brightdesk Localization
 
+For the portfolio-level division of responsibility around local media, background work and shared resource boundaries, see the [Brightdesk repository hand-off map](https://github.com/conz20/Brightdesk-suite/blob/main/docs/architecture/REPOSITORY_HANDOFF_MAP.md). This repository retains the specific ownership and release rules described here.
+
 Shared translations, language resources, spelling dictionaries and regional formatting for the ten approved Brightdesk products.
 
 > **Reviewed: 2 December 2026.** The 92-entry dictionary metadata catalogue and signed resource-download foundation are on `main`. The private English (Australia) candidate-archive builder was merged in PR #7 on 12 November 2026; the archive remains candidate-only and non-installable. No distributable dictionary pack, approved production signing key, public resource release or ten-product product integration is verified. The shared translation-catalogue schema, source-only English common catalogue and offline resolver were merged to `main` in PR #8 on 14 November 2026. No translated locale, approved translation or ten-product integration is present yet; the translator workflow remains outstanding.
