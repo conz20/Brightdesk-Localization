@@ -79,4 +79,6 @@ PR #8 added `catalogue/translations/en/common.json`, a source-only `common` cata
 
 PR #8 added the schema, shared runtime and an initial source-only English common catalogue. It did not add a translated locale, approve any translated value, complete a translator workflow, or integrate any of the ten products. Those remain separate release gates.
 
+The 22 messages were translated into 15 languages on 22 December 2026, reusing the products' own wording where it exists. The translations were machine-written and every entry is `needs-review`, so the resolver keeps showing English until a speaker of the language marks an entry `reviewed`.
+
 The wording the products already use is held separately in `catalogue/interface`. See [Translating Brightdesk](TRANSLATING.md).

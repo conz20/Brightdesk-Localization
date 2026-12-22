@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "sourceLocale": "en",
+  "product": "common",
+  "messages": {
+    "action.apply": {
+      "source": {
+        "kind": "text",
+        "value": "Apply"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "套用"
+      },
+      "context": {
+        "meaning": "A command that applies the user's current settings or selection.",
+        "location": "A shared settings panel or dialog.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.cancel": {
+      "source": {
+        "kind": "text",
+        "value": "Cancel"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "取消"
+      },
+      "context": {
+        "meaning": "A command that cancels the current dialog or pending operation.",
+        "location": "A shared dialog or confirmation surface.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.close": {
+      "source": {
+        "kind": "text",
+        "value": "Close"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "關閉"
+      },
+      "context": {
+        "meaning": "A command that closes the active panel or window.",
+        "location": "A shared panel, dialog or window control.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.copy": {
+      "source": {
+        "kind": "text",
+        "value": "Copy"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "複製"
+      },
+      "context": {
+        "meaning": "A command that copies the selected content locally.",
+        "location": "A shared edit menu or toolbar.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.delete": {
+      "source": {
+        "kind": "text",
+        "value": "Delete"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "刪除"
+      },
+      "context": {
+        "meaning": "A command that removes the selected item after any required confirmation.",
+        "location": "A shared item menu or toolbar.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.paste": {
+      "source": {
+        "kind": "text",
+        "value": "Paste"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "貼上"
+      },
+      "context": {
+        "meaning": "A command that inserts locally copied content.",
+        "location": "A shared edit menu or toolbar.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.redo": {
+      "source": {
+        "kind": "text",
+        "value": "Redo"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "重做"
+      },
+      "context": {
+        "meaning": "A command that reapplies the last undone editing operation.",
+        "location": "A shared edit menu or toolbar.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.rename": {
+      "source": {
+        "kind": "text",
+        "value": "Rename"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "重新命名"
+      },
+      "context": {
+        "meaning": "A command that changes the selected item's name.",
+        "location": "A shared file or item menu.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.restore": {
+      "source": {
+        "kind": "text",
+        "value": "Restore"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "還原"
+      },
+      "context": {
+        "meaning": "A command that restores a previously saved or recoverable item.",
+        "location": "A shared recovery or history surface.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.save": {
+      "source": {
+        "kind": "text",
+        "value": "Save"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "儲存"
+      },
+      "context": {
+        "meaning": "A command that saves the current local document or workspace changes.",
+        "location": "A shared file menu or toolbar.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.search": {
+      "source": {
+        "kind": "text",
+        "value": "Search"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "搜尋"
+      },
+      "context": {
+        "meaning": "An action or field label used to find content within the current product workspace.",
+        "location": "A shared search field or command surface.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.select-all": {
+      "source": {
+        "kind": "text",
+        "value": "Select all"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "全選"
+      },
+      "context": {
+        "meaning": "A command that selects all items or editable content in the current scope.",
+        "location": "A shared edit menu or toolbar.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.settings": {
+      "source": {
+        "kind": "text",
+        "value": "Settings"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "設定"
+      },
+      "context": {
+        "meaning": "The destination for the current product's local preferences.",
+        "location": "A shared navigation or command surface.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "action.undo": {
+      "source": {
+        "kind": "text",
+        "value": "Undo"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "復原"
+      },
+      "context": {
+        "meaning": "A command that reverses the last supported editing operation.",
+        "location": "A shared edit menu or toolbar.",
+        "tone": "Direct and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "label.file-name": {
+      "source": {
+        "kind": "text",
+        "value": "File name"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "檔案名稱"
+      },
+      "context": {
+        "meaning": "A label for the name of a local file.",
+        "location": "A shared file dialog or metadata form.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "label.folder-name": {
+      "source": {
+        "kind": "text",
+        "value": "Folder name"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "資料夾名稱"
+      },
+      "context": {
+        "meaning": "A label for the name of a local folder.",
+        "location": "A shared folder dialog or metadata form.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "status.error": {
+      "source": {
+        "kind": "text",
+        "value": "Unable to complete this action."
+      },
+      "translation": {
+        "kind": "text",
+        "value": "無法完成此動作。"
+      },
+      "context": {
+        "meaning": "A concise status shown when the requested local operation could not be completed.",
+        "location": "A shared status message area.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "status.loading": {
+      "source": {
+        "kind": "text",
+        "value": "Loading…"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "正在載入…"
+      },
+      "context": {
+        "meaning": "A status shown while the current local view or resource is being prepared.",
+        "location": "A shared loading status area.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "status.saved": {
+      "source": {
+        "kind": "text",
+        "value": "Saved"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "已儲存"
+      },
+      "context": {
+        "meaning": "A status confirming that the latest local changes were saved.",
+        "location": "A shared document or workspace status area.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "status.saving": {
+      "source": {
+        "kind": "text",
+        "value": "Saving…"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "正在儲存…"
+      },
+      "context": {
+        "meaning": "A status shown while the current local changes are being saved.",
+        "location": "A shared document or workspace status area.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "status.unsaved": {
+      "source": {
+        "kind": "text",
+        "value": "Unsaved changes"
+      },
+      "translation": {
+        "kind": "text",
+        "value": "未儲存的變更"
+      },
+      "context": {
+        "meaning": "A status indicating that the current content has changes not yet saved.",
+        "location": "A shared document or workspace status area.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {},
+      "status": "needs-review"
+    },
+    "items.selected": {
+      "source": {
+        "kind": "plural",
+        "argument": "count",
+        "options": {
+          "one": "{count} item selected",
+          "other": "{count} items selected"
+        }
+      },
+      "translation": {
+        "kind": "plural",
+        "argument": "count",
+        "options": {
+          "other": "已選取 {count} 個項目"
+        }
+      },
+      "context": {
+        "meaning": "The number of items selected in the current view.",
+        "location": "A shared selection summary or status area.",
+        "tone": "Clear and neutral."
+      },
+      "placeholders": {
+        "count": {
+          "type": "integer",
+          "description": "Number of selected items."
+        }
+      },
+      "status": "needs-review"
+    }
+  }
+}
