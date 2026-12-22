@@ -15,22 +15,22 @@ The automatic checks prove that nothing is missing, empty or damaged compared wi
 
 | Language | Code | Menu entries | Window words | Same as English | Review |
 | --- | --- | ---: | ---: | ---: | --- |
-| Arabic | ar-SA | 153 | 2473 | 0 | Needs review |
-| German (Germany) | de-DE | 487 | 2473 | 46 | Needs review |
+| Arabic | ar-SA | 153 | 2878 | 1 | Needs review |
+| German (Germany) | de-DE | 487 | 2878 | 48 | Needs review |
 | English (Australia) | en-AU | 506 | Source | – | Source language |
-| Spanish (Spain) | es-ES | 487 | 2473 | 20 | Needs review |
-| French (France) | fr-FR | 487 | 2473 | 70 | Needs review |
-| Hindi | hi-IN | 153 | 2473 | 0 | Needs review |
-| Indonesian | id-ID | 153 | 2473 | 40 | Needs review |
-| Italian | it-IT | 153 | 2473 | 27 | Needs review |
-| Japanese | ja-JP | 153 | 2473 | 1 | Needs review |
-| Korean | ko-KR | 153 | 2473 | 0 | Needs review |
-| Portuguese (Brazil) | pt-BR | 153 | 2473 | 30 | Needs review |
-| Russian | ru-RU | 153 | 2473 | 0 | Needs review |
-| Turkish | tr-TR | 153 | 2473 | 9 | Needs review |
-| Vietnamese | vi-VN | 153 | 2473 | 6 | Needs review |
-| Chinese (Simplified) | zh-CN | 153 | 2473 | 0 | Needs review |
-| Chinese (Traditional) | zh-TW | 153 | 2473 | 0 | Needs review |
+| Spanish (Spain) | es-ES | 487 | 2878 | 21 | Needs review |
+| French (France) | fr-FR | 487 | 2878 | 73 | Needs review |
+| Hindi | hi-IN | 153 | 2878 | 1 | Needs review |
+| Indonesian | id-ID | 153 | 2878 | 41 | Needs review |
+| Italian | it-IT | 153 | 2878 | 27 | Needs review |
+| Japanese | ja-JP | 153 | 2878 | 1 | Needs review |
+| Korean | ko-KR | 153 | 2878 | 0 | Needs review |
+| Portuguese (Brazil) | pt-BR | 153 | 2878 | 31 | Needs review |
+| Russian | ru-RU | 153 | 2878 | 0 | Needs review |
+| Turkish | tr-TR | 153 | 2878 | 9 | Needs review |
+| Vietnamese | vi-VN | 153 | 2878 | 7 | Needs review |
+| Chinese (Simplified) | zh-CN | 153 | 2878 | 0 | Needs review |
+| Chinese (Traditional) | zh-TW | 153 | 2878 | 0 | Needs review |
 
 ## English wording that differs between apps
 
@@ -73,7 +73,9 @@ A difference can be right: "Record" is a database row in Database and a recordin
 
 | English | Languages |
 | --- | --- |
+| Accessibility | hi-IN, ru-RU |
 | Bullets | id-ID |
+| Choose the colour | ar-SA, de-DE |
 | Decrease indent | ko-KR |
 | Email text | ar-SA, de-DE, es-ES, fr-FR, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | Equation | ru-RU |
@@ -96,6 +98,7 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Rename | ar-SA |
 | Restore | fr-FR, ja-JP, zh-CN |
 | Shadow | vi-VN |
+| Speak and Brightdesk types it, on this computer and without the internet | ar-SA, de-DE, hi-IN, id-ID, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | Spell check | ar-SA, de-DE, es-ES, fr-FR, id-ID, it-IT, pt-BR, ru-RU, vi-VN |
 | Strikethrough | hi-IN |
 | {count} pages | ar-SA, de-DE, es-ES, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, tr-TR, vi-VN, zh-CN, zh-TW |
@@ -104,14 +107,14 @@ A difference can be right: "Record" is a database row in Database and a recordin
 
 | App | Commit |
 | --- | --- |
-| suite | `d62f6524625418d893d999fbe7aeb7b80e093359` |
-| pages | `089efdc4502b8046e831e4c211ea09d4b7e79e9f` |
-| sheets | `a667d7339132f438f0836e60fa998e7debb0d72b` |
-| decks | `e268814317cb3ef090979f41bde9c973f90248a2` |
-| notes | `bce116dfddf15358493735b0eb315b6083cff819` |
-| database | `ff8932f7dab4cd9eb5f2d5623868b241ea9c77fa` |
-| forms | `7996f1547f3fe6c1022364d4be682ea8126cab48` |
-| lists | `365c57bca8fdc4e5b978d383f536811dfa6ce814` |
-| planner | `67f0169f6d62ec7da5857c76e791ba8bd35d99bd` |
-| to-do | `3c65707e594bd053113b3b3148f2b63d95b4fa6c` |
-| workspace | `366fbafba43adeafd71e3d9e97d1ab57c2a66605` |
+| suite | `ead696da539e1ce1efa9c3bb686cb0a0e245f50c` |
+| pages | `aed4e18514cb234361bcf6f56b38ea5a10d4110e` |
+| sheets | `b9a5e75b863b626b83a8f19b8bd224708576df9d` |
+| decks | `3496c2a11224a35077afef4374080e2411a3316a` |
+| notes | `f93f2892ef13fbb8c34749aa832f6b45c37bffde` |
+| database | `78b91967994debf1c1101ac7de6e600c81135ec4` |
+| forms | `cff1cf6d4fa99c18eef6143e5ea02bdcafa6e190` |
+| lists | `fd7ea6eee7dfe7e48ab75cab16be83b9b96bfab9` |
+| planner | `6d8f2192bdef43a7e94a5d8ad74388a3e0c450f2` |
+| to-do | `0442cfe9c2accbf4af08694baa8cc3812bfab43b` |
+| workspace | `0f382f91a135b4baec3bab6059c58968b9ac67c5` |
