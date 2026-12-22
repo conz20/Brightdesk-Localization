@@ -751,7 +751,7 @@
       "windowWords": []
     },
     "pages": {
-      "revision": "4cd44f99622e4c55752df47f46fc6a598b5ed3f4",
+      "revision": "089efdc4502b8046e831e4c211ea09d4b7e79e9f",
       "keys": [
         {
           "locales": [
@@ -1420,7 +1420,7 @@
       ]
     },
     "sheets": {
-      "revision": "266216936518a341fc9ca94e56fe1466d125efa8",
+      "revision": "a667d7339132f438f0836e60fa998e7debb0d72b",
       "keys": [
         {
           "locales": [
@@ -2406,7 +2406,7 @@
       ]
     },
     "decks": {
-      "revision": "b5fa5c5737982fbf8c8029953d6428e9acce23ba",
+      "revision": "e268814317cb3ef090979f41bde9c973f90248a2",
       "keys": [
         {
           "locales": [
@@ -3287,6 +3287,7 @@
             "Pink, large",
             "Templates",
             "More templates",
+            "Start new",
             "Search for templates",
             "What is inside",
             "Business",
@@ -3424,7 +3425,7 @@
       ]
     },
     "notes": {
-      "revision": "7aa5fe16198b4dbff16a28d3b5e2706bb89264fd",
+      "revision": "bce116dfddf15358493735b0eb315b6083cff819",
       "keys": [
         {
           "locales": [
@@ -4932,7 +4933,7 @@
       ]
     },
     "database": {
-      "revision": "46ef5af02be7fe4282542c19e1ce2bba0fe416b5",
+      "revision": "ff8932f7dab4cd9eb5f2d5623868b241ea9c77fa",
       "keys": [
         {
           "locales": [
@@ -5889,7 +5890,7 @@
       ]
     },
     "forms": {
-      "revision": "46c67d2b282504cef25291c85c7ab83c4e9b20c9",
+      "revision": "7996f1547f3fe6c1022364d4be682ea8126cab48",
       "keys": [
         {
           "locales": [
@@ -6451,6 +6452,7 @@
             "PDF document",
             "Templates",
             "More templates",
+            "Start new",
             "Search for templates",
             "What is inside",
             "Business",
@@ -6734,7 +6736,7 @@
       ]
     },
     "lists": {
-      "revision": "a17dc81ed1058befe6905b40eea9c80e4d3ea732",
+      "revision": "365c57bca8fdc4e5b978d383f536811dfa6ce814",
       "keys": [
         {
           "locales": [
@@ -7146,6 +7148,7 @@
             "PDF document",
             "Templates",
             "More templates",
+            "Start new",
             "Search for templates",
             "What is inside",
             "Business",
@@ -7392,7 +7395,7 @@
       ]
     },
     "planner": {
-      "revision": "b9c723543d8d94c4ca8ec409485606b4ff51b340",
+      "revision": "67f0169f6d62ec7da5857c76e791ba8bd35d99bd",
       "keys": [
         {
           "locales": [
@@ -7792,6 +7795,7 @@
             "PDF document",
             "Templates",
             "More templates",
+            "Start new",
             "Search for templates",
             "What is inside",
             "The picture shows exactly what opens. You can change every word and colour.",
@@ -8031,7 +8035,7 @@
       ]
     },
     "to-do": {
-      "revision": "fc28f3f29bc1596f6b1ce3f7064aa07d1340281c",
+      "revision": "3c65707e594bd053113b3b3148f2b63d95b4fa6c",
       "keys": [
         {
           "locales": [
@@ -8412,6 +8416,7 @@
             "PDF document",
             "Templates",
             "More templates",
+            "Start new",
             "Search for templates",
             "What is inside",
             "Personal",
@@ -8747,7 +8752,7 @@
       ]
     },
     "workspace": {
-      "revision": "e3e72f99feb0fc2d1cb578d52a600fc69c8a2ded",
+      "revision": "366fbafba43adeafd71e3d9e97d1ab57c2a66605",
       "keys": [
         {
           "locales": [
@@ -9154,6 +9159,7 @@
             "PDF document",
             "Templates",
             "More templates",
+            "Start new",
             "Search for templates",
             "What is inside",
             "Business",
