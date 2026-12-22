@@ -38,6 +38,12 @@ Mark a language as reviewed only when someone who speaks it well has read the wh
 
 Machine checking does not count as a review. If the wording or its English later changes through an import, the language returns to `needs-review`.
 
+## Shared messages
+
+[`catalogue/translations`](../catalogue/translations) holds 22 messages meant for every app, such as "Saving…". Each entry shows its English, its translation and where it appears. When a speaker has checked an entry, change its `status` from `needs-review` to `reviewed`.
+
+Counted messages have one form for each plural the language uses, such as `one` and `few` in Russian. Keep every form.
+
 ## Checking a change
 
 ```bash
