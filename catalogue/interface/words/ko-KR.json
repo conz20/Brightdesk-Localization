@@ -1769,9 +1769,10 @@
     "Reading your handwriting…": "손글씨를 읽는 중…",
     "Reads the page with a voice of this computer, from the cursor or only what is selected": "이 컴퓨터의 음성으로 페이지를 읽어 줍니다. 커서부터 또는 선택한 부분만",
     "Ready": {
-      "shared": "준비",
+      "shared": "준비됨",
       "products": {
-        "to-do": "준비됨"
+        "sheets": "준비",
+        "lists": "준비"
       }
     },
     "Ready, default printer": "준비됨, 기본 프린터",

@@ -1420,7 +1420,7 @@
       ]
     },
     "sheets": {
-      "revision": "95ea7f61931d411bb01ddf9e62cb7206d7d60953",
+      "revision": "266216936518a341fc9ca94e56fe1466d125efa8",
       "keys": [
         {
           "locales": [
@@ -2379,13 +2379,34 @@
             "No email program could be opened on this computer.",
             "{name} cannot be used here",
             "Nothing to undo",
-            "Nothing to redo"
+            "Nothing to redo",
+            "Ready, default printer",
+            "Printing now",
+            "Paused",
+            "Offline",
+            "Add a printer…",
+            "Opens the printer settings of this computer",
+            "Custom margins",
+            "Type your own margins",
+            "Top",
+            "Bottom",
+            "This printer prints in black and white only",
+            "This printer prints on one side only",
+            "The margins leave no room on the paper.",
+            "The printer settings could not be opened.",
+            "Print scaling",
+            "No scaling",
+            "Print at the actual size",
+            "Fit sheet on one page",
+            "Shrink it to one page",
+            "Fit all columns on one page",
+            "Shrink it to one page wide"
           ]
         }
       ]
     },
     "decks": {
-      "revision": "eaf86576ecebeda664638deb797678219dcca0ae",
+      "revision": "b5fa5c5737982fbf8c8029953d6428e9acce23ba",
       "keys": [
         {
           "locales": [
@@ -3375,13 +3396,35 @@
             "Downloading update: {blank}%",
             "Update service is not configured in this build.",
             "Brightdesk {blank} and its updated app modules are ready. Restart to apply the update.",
-            "File opened"
+            "File opened",
+            "Ready",
+            "Ready, default printer",
+            "Printing now",
+            "Paused",
+            "Offline",
+            "Add a printer…",
+            "Opens the printer settings of this computer",
+            "Custom margins",
+            "Type your own margins",
+            "Top",
+            "Bottom",
+            "This printer prints in black and white only",
+            "This printer prints on one side only",
+            "The margins leave no room on the paper.",
+            "The printer settings could not be opened.",
+            "Print scaling",
+            "No scaling",
+            "Print at the actual size",
+            "Fit sheet on one page",
+            "Shrink it to one page",
+            "Fit all columns on one page",
+            "Shrink it to one page wide"
           ]
         }
       ]
     },
     "notes": {
-      "revision": "8fbd276008d647b0889c9f1b018fa76f8ede86ec",
+      "revision": "7aa5fe16198b4dbff16a28d3b5e2706bb89264fd",
       "keys": [
         {
           "locales": [
@@ -4861,13 +4904,35 @@
             "Brightdesk is up to date.",
             "Downloading update: {blank}%",
             "Update service is not configured in this build.",
-            "Brightdesk {blank} and its updated app modules are ready. Restart to apply the update."
+            "Brightdesk {blank} and its updated app modules are ready. Restart to apply the update.",
+            "Ready",
+            "Ready, default printer",
+            "Printing now",
+            "Paused",
+            "Offline",
+            "Add a printer…",
+            "Opens the printer settings of this computer",
+            "Custom margins",
+            "Type your own margins",
+            "Top",
+            "Bottom",
+            "This printer prints in black and white only",
+            "This printer prints on one side only",
+            "The margins leave no room on the paper.",
+            "The printer settings could not be opened.",
+            "Print scaling",
+            "No scaling",
+            "Print at the actual size",
+            "Fit sheet on one page",
+            "Shrink it to one page",
+            "Fit all columns on one page",
+            "Shrink it to one page wide"
           ]
         }
       ]
     },
     "database": {
-      "revision": "33f9bc57fd542dfd148d681e18e25f6f4493ed81",
+      "revision": "46ef5af02be7fe4282542c19e1ce2bba0fe416b5",
       "keys": [
         {
           "locales": [
@@ -5796,13 +5861,35 @@
             "Downloading update: {blank}%",
             "Update service is not configured in this build.",
             "Brightdesk {blank} and its updated app modules are ready. Restart to apply the update.",
-            "Brightdesk {blank} is available. Download the update when you are ready."
+            "Brightdesk {blank} is available. Download the update when you are ready.",
+            "Ready",
+            "Ready, default printer",
+            "Printing now",
+            "Paused",
+            "Offline",
+            "Add a printer…",
+            "Opens the printer settings of this computer",
+            "Custom margins",
+            "Type your own margins",
+            "Top",
+            "Bottom",
+            "This printer prints in black and white only",
+            "This printer prints on one side only",
+            "The margins leave no room on the paper.",
+            "The printer settings could not be opened.",
+            "Print scaling",
+            "No scaling",
+            "Print at the actual size",
+            "Fit sheet on one page",
+            "Shrink it to one page",
+            "Fit all columns on one page",
+            "Shrink it to one page wide"
           ]
         }
       ]
     },
     "forms": {
-      "revision": "a83daef9ecda8e9c85c3a2b426c3d316176a6021",
+      "revision": "46c67d2b282504cef25291c85c7ab83c4e9b20c9",
       "keys": [
         {
           "locales": [
@@ -6619,13 +6706,35 @@
             "Brightdesk {blank} and its updated app modules are ready. Restart to apply the update.",
             "The update could not be downloaded: {name}",
             "The chart could not be saved as a picture.",
-            "Brightdesk {blank} is available. Download the update when you are ready."
+            "Brightdesk {blank} is available. Download the update when you are ready.",
+            "Ready",
+            "Ready, default printer",
+            "Printing now",
+            "Paused",
+            "Offline",
+            "Add a printer…",
+            "Opens the printer settings of this computer",
+            "Custom margins",
+            "Type your own margins",
+            "Top",
+            "Bottom",
+            "This printer prints in black and white only",
+            "This printer prints on one side only",
+            "The margins leave no room on the paper.",
+            "The printer settings could not be opened.",
+            "Print scaling",
+            "No scaling",
+            "Print at the actual size",
+            "Fit sheet on one page",
+            "Shrink it to one page",
+            "Fit all columns on one page",
+            "Shrink it to one page wide"
           ]
         }
       ]
     },
     "lists": {
-      "revision": "f143a262540b7d6cffcd242be8db57738a3288aa",
+      "revision": "a17dc81ed1058befe6905b40eea9c80e4d3ea732",
       "keys": [
         {
           "locales": [
@@ -7256,13 +7365,34 @@
             "Automatic updates are not configured for this build yet.",
             "For .deb installs, update Brightdesk with your Linux package manager or install the latest .deb.",
             "Update service is not configured in this build.",
-            "The update could not be downloaded: {name}"
+            "The update could not be downloaded: {name}",
+            "Ready, default printer",
+            "Printing now",
+            "Paused",
+            "Offline",
+            "Add a printer…",
+            "Opens the printer settings of this computer",
+            "Custom margins",
+            "Type your own margins",
+            "Top",
+            "Bottom",
+            "This printer prints in black and white only",
+            "This printer prints on one side only",
+            "The margins leave no room on the paper.",
+            "The printer settings could not be opened.",
+            "Print scaling",
+            "No scaling",
+            "Print at the actual size",
+            "Fit sheet on one page",
+            "Shrink it to one page",
+            "Fit all columns on one page",
+            "Shrink it to one page wide"
           ]
         }
       ]
     },
     "planner": {
-      "revision": "c38a27eb3b24d138b2f415d90ba83dd38cc9cfc8",
+      "revision": "b9c723543d8d94c4ca8ec409485606b4ff51b340",
       "keys": [
         {
           "locales": [
@@ -7873,7 +8003,29 @@
             "Brightdesk {blank} and its updated product features are ready. Restart to apply the update.",
             "The update could not be downloaded: {name}",
             "Brightdesk {blank} is available. Download the update when you are ready.",
-            "Delete this comment?"
+            "Delete this comment?",
+            "Ready",
+            "Ready, default printer",
+            "Printing now",
+            "Paused",
+            "Offline",
+            "Add a printer…",
+            "Opens the printer settings of this computer",
+            "Custom margins",
+            "Type your own margins",
+            "Top",
+            "Bottom",
+            "This printer prints in black and white only",
+            "This printer prints on one side only",
+            "The margins leave no room on the paper.",
+            "The printer settings could not be opened.",
+            "Print scaling",
+            "No scaling",
+            "Print at the actual size",
+            "Fit sheet on one page",
+            "Shrink it to one page",
+            "Fit all columns on one page",
+            "Shrink it to one page wide"
           ]
         }
       ]
@@ -8595,7 +8747,7 @@
       ]
     },
     "workspace": {
-      "revision": "42976cb04741eee8e3eb15635106c7b24b15abcb",
+      "revision": "e3e72f99feb0fc2d1cb578d52a600fc69c8a2ded",
       "keys": [
         {
           "locales": [
@@ -9431,7 +9583,29 @@
             "Brightdesk {blank} and its updated product features are ready. Restart to apply the update.",
             "The update could not be downloaded: {name}",
             "Brightdesk {blank} is available. Download the update when you are ready.",
-            "Delete this comment?"
+            "Delete this comment?",
+            "Ready",
+            "Ready, default printer",
+            "Printing now",
+            "Paused",
+            "Offline",
+            "Add a printer…",
+            "Opens the printer settings of this computer",
+            "Custom margins",
+            "Type your own margins",
+            "Top",
+            "Bottom",
+            "This printer prints in black and white only",
+            "This printer prints on one side only",
+            "The margins leave no room on the paper.",
+            "The printer settings could not be opened.",
+            "Print scaling",
+            "No scaling",
+            "Print at the actual size",
+            "Fit sheet on one page",
+            "Shrink it to one page",
+            "Fit all columns on one page",
+            "Shrink it to one page wide"
           ]
         }
       ]

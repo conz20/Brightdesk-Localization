@@ -119,11 +119,11 @@ The current 92-entry catalogue is the starting baseline, not a claim to cover ev
 
 ## Validation
 
-Use Node.js **24.22.2**:
+Use Node.js **26.14.0**:
 
 - **npm run check:catalogue** validates the pinned source catalogue and the full 92-entry availability index.
 - **npm test** validates unique IDs/locales, pinned source revisions, official-only distribution, licence alignment and the rule that unverified packs cannot be downloaded.
-- The repository's quality workflow uses a self-hosted runner, not paid hosted runners. The current check is queued because no eligible runner is available; no test pass is claimed for this revision.
+- The repository's quality workflow runs these checks on a standard GitHub-hosted Ubuntu runner for every pull request and every change to `main`.
 
 ## Customer requirements
 

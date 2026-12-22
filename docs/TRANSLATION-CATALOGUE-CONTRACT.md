@@ -1,6 +1,6 @@
 # Brightdesk translation catalogue contract — version 1
 
-**Status:** The schema and shared offline resolver are under review in draft PR #8. This is an engineering contract, not evidence of completed translations or product integration.
+**Status:** The schema and shared offline resolver were merged to `main` in PR #8 on 14 November 2026. This is an engineering contract, not evidence of completed translations or product integration.
 
 ## Separation of resource types
 
@@ -73,8 +73,10 @@ Product repositories must consume one shared contract and must not create separa
 
 ## Initial shared English source catalogue
 
-Draft PR #8 includes `catalogue/translations/en/common.json`, a source-only `common` catalogue with 22 shared command, label and status messages. The entries carry context and review status `source`; they have no translated values. A count message uses the structured plural pattern and an integer placeholder. The test suite loads this real file, validates it with the runtime and resolves it offline for a product request. These are initial shared source messages, not a complete product vocabulary or evidence that a translated locale is ready.
+PR #8 added `catalogue/translations/en/common.json`, a source-only `common` catalogue with 22 shared command, label and status messages. The entries carry context and review status `source`; they have no translated values. A count message uses the structured plural pattern and an integer placeholder. The test suite loads this real file, validates it with the runtime and resolves it offline for a product request. These are initial shared source messages, not a complete product vocabulary or evidence that a translated locale is ready.
 
 ## Current evidence boundary
 
-This PR adds the schema, shared runtime and an initial source-only English common catalogue. It does not add a translated locale, approve any translated value, complete a translator workflow, or integrate any of the ten products. Those remain separate release gates.
+PR #8 added the schema, shared runtime and an initial source-only English common catalogue. It did not add a translated locale, approve any translated value, complete a translator workflow, or integrate any of the ten products. Those remain separate release gates.
+
+The wording the products already use is held separately in `catalogue/interface`. See [Translating Brightdesk](TRANSLATING.md).
