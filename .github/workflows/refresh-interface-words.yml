@@ -1,0 +1,71 @@
+name: Refresh interface wording
+
+# Copies wording changes from the Suite and the ten products into this repository.
+# It reads the public product repositories and can write only to this one.
+on:
+  schedule:
+    - cron: '23 17 * * *' # 4:23 am in Sydney during daylight saving, 3:23 am otherwise
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: refresh-interface-words
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Bring in the latest wording
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Get this repository and the products
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" localization
+          mkdir apps
+          for app in suite pages sheets decks notes database forms lists planner to-do workspace; do
+            GIT_LFS_SKIP_SMUDGE=1 git clone --quiet --depth=1 "https://github.com/conz20/brightdesk-$app.git" "apps/brightdesk-$app"
+          done
+
+      - name: Install the pinned Node.js version
+        run: |
+          set -euo pipefail
+          version="$(cat localization/.node-version)"
+          npm install --silent --no-audit --no-fund --prefix "$RUNNER_TEMP/node" "node@$version"
+          echo "$RUNNER_TEMP/node/node_modules/node/bin" >> "$GITHUB_PATH"
+
+      - name: Import the wording
+        working-directory: localization
+        run: |
+          set -euo pipefail
+          test "$(node --version)" = "v$(cat .node-version)"
+          node scripts/interface-words.js import --apps ../apps
+
+      - name: Run every check
+        working-directory: localization
+        run: |
+          set -euo pipefail
+          npm run check:catalogue
+          npm run check:words
+          npm test
+
+      - name: Save the wording if any of it changed
+        working-directory: localization
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add catalogue/interface docs/INTERFACE_LANGUAGE_STATUS.md
+          if git diff --cached --quiet -- catalogue/interface/words; then
+            echo "No wording has changed."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m 'chore(localization): bring in the latest wording from the apps'
+          git push --quiet "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" HEAD:main
+          git show --stat --format='Saved %h' HEAD

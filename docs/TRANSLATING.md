@@ -65,11 +65,13 @@ This rewrites that app's `languages` and `window-words` folders. Run the app's o
 
 ## Bringing in changes made in the apps
 
-The apps still hold their own copies. Until they take their words from here, import again after an app's wording changes. Put up-to-date checkouts of the Suite and all ten apps in one folder, then run:
+The apps still hold their own copies. Each day the [Refresh interface wording](../.github/workflows/refresh-interface-words.yml) workflow brings their changes in, runs every test and saves the result only if all of them pass. It can also be started by hand from the Actions tab.
+
+To do the same on a computer, put up-to-date checkouts of the Suite and all ten apps in one folder, then run:
 
 ```bash
 node scripts/interface-words.js check --apps /path/to/folder
 node scripts/interface-words.js import --apps /path/to/folder
 ```
 
-`check` names every file that differs. `import` replaces the wording here with the wording in the apps, so export any corrections made here first.
+`check` names every file that differs. `import` brings in new and changed wording and keeps corrections made here. If the same wording was changed both here and in an app, it stops and names the wording, so a person can choose.
