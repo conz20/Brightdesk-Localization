@@ -7,7 +7,7 @@ For the portfolio-level division of responsibility around local media, backgroun
 
 Shared translations, language resources, spelling dictionaries and regional formatting for the ten approved Brightdesk products.
 
-> **Reviewed: 2 December 2026.** The 92-entry dictionary metadata catalogue and signed resource-download foundation are on `main`. The private English (Australia) candidate-archive builder was merged in PR #7 on 12 November 2026; the archive remains candidate-only and non-installable. No distributable dictionary pack, approved production signing key, public resource release or ten-product product integration is verified. The shared translation-catalogue schema, source-only English common catalogue and offline resolver were merged to `main` in PR #8 on 14 November 2026. No translated locale, approved translation or ten-product integration is present yet; the translator workflow remains outstanding.
+> **Reviewed: 22 December 2026.** The interface wording that the Suite and all ten products use, in 16 languages, is held in `catalogue/interface`. None of the 15 translations has a recorded review by a speaker of the language, and the products still use their own copies. The 92-entry dictionary metadata catalogue and signed resource-download foundation are on `main`. The private English (Australia) candidate-archive builder was merged in PR #7 on 12 November 2026; the archive remains candidate-only and non-installable. No distributable dictionary pack, approved production signing key, public resource release or ten-product product integration is verified. The shared translation-catalogue schema, source-only English common catalogue and offline resolver were merged to `main` in PR #8 on 14 November 2026. That separate shared-message catalogue still has no translated locale, approved translation or product integration.
 
 ## Scope
 
@@ -26,6 +26,15 @@ This repository is shared engineering infrastructure for exactly these ten custo
 
 It is not an eleventh customer application.
 
+## Interface wording in 16 languages
+
+- `catalogue/interface/words` has one file per language, combining the wording of the Suite and the ten products. Wording that differs between products is kept.
+- `catalogue/interface/index.json` records which product uses each entry and the exact commit it came from.
+- [Interface language status](docs/INTERFACE_LANGUAGE_STATUS.md) shows each language, its review status and the wording most worth checking.
+- [Translating Brightdesk](docs/TRANSLATING.md) explains how to correct, review, import and export wording.
+
+The export recreates each product's language files exactly. Automated checks refuse missing, empty or damaged wording; they cannot judge whether a translation reads well.
+
 ## Current implementation
 
 - A pinned source catalogue with **92 unique language/locale metadata entries** from the upstream **wooorm/dictionaries** snapshot.
@@ -33,7 +42,7 @@ It is not an eleventh customer application.
 - Node.js **26.14.0** validation for unique locale IDs, pinned source revisions, licence expressions, official update distribution and evidence requirements for verified packs.
 - A tested, dependency-free resource downloader and Ed25519 manifest-signing tool. It is an engineering foundation only; no production signing key, published resource release or product integration is configured.
 - Real English (Australia) engine compatibility evidence on macOS ARM64, with its exact upstream source revision and file identities pinned. The private candidate archive builder retains the dictionary licence/provenance file and separately pinned repository-root MIT notice; it remains non-installable and must not alter the verified-pack index.
-- GitHub Actions quality checks run on standard GitHub-hosted Ubuntu. Because this repository is private, that compute draws on the account's included monthly GitHub Actions allowance; usage beyond the allowance can be billed.
+- GitHub Actions quality checks run on standard GitHub-hosted Ubuntu. This repository is public.
 
 **Important:** The 92 entries are catalogue metadata, not 92 completed offline dictionaries. The current pack index correctly marks all 92 entries as `not-built`; zero packs are presently verified or downloadable. The English (Australia) compatibility test is a single-platform engine result, not legal approval or a distributable pack. The four general UI language files in the Suite are translations, not spelling dictionaries.
 
@@ -69,7 +78,7 @@ This is the required architecture; the runtime integration and dictionary pack p
 
 ## Shared translation catalogues and localisation runtime
 
-**Status:** The first versioned translation-catalogue schema, shared offline resolver and source-only English common catalogue were merged to `main` through PR #8 on 14 November 2026 (merge commit [`44ba1dcd`](https://github.com/conz20/Brightdesk-Localization/commit/44ba1dcd82e066fe0e152454aa12364031275044)). No translated locale, approved translation or ten-product integration is present yet; the translator workflow remains outstanding. The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
+**Status:** The first versioned translation-catalogue schema, shared offline resolver and source-only English common catalogue were merged to `main` through PR #8 on 14 November 2026 (merge commit [`44ba1dcd`](https://github.com/conz20/Brightdesk-Localization/commit/44ba1dcd82e066fe0e152454aa12364031275044)). It has no translated locale or product integration yet. The wording the products already use is held separately in `catalogue/interface`, described above; moving it into this message format is outstanding. The dictionary catalogue is not a translation catalogue. Keep spelling dictionaries, hyphenation data, interface translations and document-language settings as distinct resource types with separate validation and availability status.
 
 The draft contract is documented in [the translation catalogue contract](docs/TRANSLATION-CATALOGUE-CONTRACT.md). It covers source messages, common and product ownership, explicit overrides, review status, locale fallback, placeholder checks and CLDR-backed plural selection.
 
@@ -197,9 +206,11 @@ Current commands:
 ```bash
 npm test
 npm run check:catalogue
+npm run check:words
+npm run words:report
 ```
 
-These commands currently validate the implemented dictionary catalogue foundation. They do not yet prove that the translation catalogue, runtime, formatting, translator workflow or ten-product integrations are implemented. Add focused commands and regression tests as those capabilities are built.
+These commands validate the dictionary catalogue, the message resolver and the interface wording. They do not prove translation quality, regional formatting or product integration. Add focused commands and regression tests as those capabilities are built.
 
 ## Status and evidence
 

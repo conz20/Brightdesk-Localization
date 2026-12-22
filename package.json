@@ -9,6 +9,8 @@
   "scripts": {
     "test": "node --test test/*.test.js",
     "check:catalogue": "node scripts/verify-dictionary-catalogue.js",
+    "check:words": "node scripts/interface-words.js check",
+    "words:report": "node scripts/interface-words.js report",
     "check:resources": "node --test test/resource-downloader.test.js",
     "sign:resources": "node scripts/sign-resource-manifest.js",
     "build:dictionary-candidate": "node scripts/build-dictionary-candidate.js"
