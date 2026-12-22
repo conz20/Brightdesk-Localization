@@ -452,9 +452,8 @@ function readProductFiles(checkout) {
   };
 }
 
-/** Name every app language file whose content differs from this catalogue. */
-function compareProduct(catalogue, product, files) {
-  const expected = exportProduct(catalogue, product);
+/** Name every language file that differs between two sets of one app's files. */
+function differingFiles(expected, files) {
   const differences = [];
   for (const [group, folder] of [
     ['languages', 'languages'],
@@ -468,7 +467,22 @@ function compareProduct(catalogue, product, files) {
   return differences;
 }
 
+/** Name every app language file whose content differs from this catalogue. */
+function compareProduct(catalogue, product, files) {
+  return differingFiles(exportProduct(catalogue, product), files);
+}
+
+/**
+ * Work out which corrections made in this catalogue one app does not have yet.
+ * Wording the app changed since the last import is left as the app has it.
+ */
+function findCorrections(catalogue, product, base, current) {
+  const corrected = keepCorrections(catalogue, { [product]: base }, { [product]: current })[product];
+  return { corrected, files: differingFiles(corrected, current) };
+}
+
 module.exports = {
+  findCorrections,
   INTERFACE_PRODUCTS,
   combineProducts,
   keepCorrections,

@@ -9,6 +9,7 @@ const {
   INTERFACE_PRODUCTS,
   combineProducts,
   keepCorrections,
+  findCorrections,
   exportProduct,
   validateInterfaceWords,
   summarizeInterfaceWords,
@@ -173,6 +174,20 @@ test('a correction made here survives an import, and new app wording still arriv
   assert.equal(merged.decks.languages['de-DE'].translations['top.open'], 'Aufmachen');
   const again = combineProducts(merged, catalogue);
   assert.deepEqual(keepCorrections(again, latest, latest), merged);
+});
+
+test('corrections for one app name only the files they change', () => {
+  const catalogue = combineProducts(fixture());
+  const { pages } = fixture();
+  assert.deepEqual(findCorrections(catalogue, 'pages', pages, pages).files, []);
+
+  catalogue.locales['de-DE'].windowWords['Page {page}'] = 'Seite Nr. {page}';
+  const current = structuredClone(pages);
+  current.windowWords['de-DE'].Record = 'Eintrag';
+  const { corrected, files } = findCorrections(catalogue, 'pages', pages, current);
+  assert.deepEqual(files, ['src/window-words/de-DE.json']);
+  assert.deepEqual(corrected.windowWords['de-DE'], { Record: 'Eintrag', 'Page {page}': 'Seite Nr. {page}' });
+  assert.deepEqual(findCorrections(catalogue, 'pages', pages, corrected).files, []);
 });
 
 test('an import stops when the same wording changed here and in an app', () => {
