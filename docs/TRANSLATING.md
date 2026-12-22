@@ -1,0 +1,69 @@
+# Translating Brightdesk
+
+This guide is for anyone correcting or reviewing Brightdesk's wording. You do not need to be a programmer.
+
+## Where the words are
+
+Each language has one file in [`catalogue/interface/words`](../catalogue/interface/words), such as `fr-FR.json` for French. It has two parts:
+
+- `windowWords`: the English is on the left and the translation is on the right.
+- `keys`: a name is on the left, such as `ribbon.home`, and the translation is on the right. Look up the same name in `en-AU.json` to see the English.
+
+Some entries have two or more translations because apps use the word differently:
+
+```json
+"Record": { "shared": "Datensatz", "products": { "decks": "Aufnehmen" } }
+```
+
+Here Decks says "Aufnehmen" (record sound) and every other app says "Datensatz" (a row of data).
+
+[Interface language status](INTERFACE_LANGUAGE_STATUS.md) lists every language and the wording most worth checking.
+
+## Rules
+
+1. Change only the translation, never the English or the name on the left.
+2. Keep anything in curly brackets exactly as it is, such as `{count}`. You may move it within the sentence.
+3. Do not translate product names, such as Brightdesk.
+4. Translate from Brightdesk's own English. Do not copy another company's translated software.
+5. Translate what the word does in the app, not only its dictionary meaning.
+
+## Recording a review
+
+Mark a language as reviewed only when someone who speaks it well has read the whole file. Near the top of the file, change the status and add who reviewed it:
+
+```json
+"reviewStatus": "reviewed",
+"review": { "reviewer": "Name or GitHub username", "date": "2026-12-22" }
+```
+
+Machine checking does not count as a review. If the wording or its English later changes through an import, the language returns to `needs-review`.
+
+## Checking a change
+
+```bash
+npm run words:report
+npm test
+```
+
+The first command updates the status page. The second refuses empty, missing or damaged wording.
+
+## Sending words to an app
+
+```bash
+node scripts/interface-words.js export --product pages --output /path/to/brightdesk-pages/src
+```
+
+This rewrites that app's `languages` and `window-words` folders. Run the app's own tests afterwards.
+
+**Take care with `src/languages`.** Pages refuses an installed language file that differs from its own copy, so changing those files can affect people who already installed that language. Check how the app handles this before changing them. Files in `window-words` do not have this problem.
+
+## Bringing in changes made in the apps
+
+The apps still hold their own copies. Until they take their words from here, import again after an app's wording changes. Put up-to-date checkouts of the Suite and all ten apps in one folder, then run:
+
+```bash
+node scripts/interface-words.js check --apps /path/to/folder
+node scripts/interface-words.js import --apps /path/to/folder
+```
+
+`check` names every file that differs. `import` replaces the wording here with the wording in the apps, so export any corrections made here first.

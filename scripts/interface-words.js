@@ -1,0 +1,157 @@
+"use strict";
+
+const { execFileSync } = require("node:child_process");
+const fs = require("node:fs");
+const path = require("node:path");
+const { parseArgs } = require("node:util");
+const {
+  INTERFACE_PRODUCTS,
+  combineProducts,
+  exportProduct,
+  validateInterfaceWords,
+  renderStatusPage,
+  readCatalogue,
+  writeCatalogue,
+  writeJson,
+  readProductFiles,
+  compareProduct,
+} = require("../src/interface-words");
+
+const root = path.join(__dirname, "..");
+const catalogueDir = path.join(root, "catalogue", "interface");
+const statusPage = path.join(root, "docs", "INTERFACE_LANGUAGE_STATUS.md");
+const usage = `Usage:
+  node scripts/interface-words.js check [--apps <folder>]
+  node scripts/interface-words.js report
+  node scripts/interface-words.js import --apps <folder>
+  node scripts/interface-words.js export --product <name> --output <folder>
+
+The --apps folder holds a checkout of each app, named brightdesk-pages, brightdesk-suite and so on.`;
+
+function findCheckout(apps, product) {
+  const name = fs
+    .readdirSync(apps)
+    .find((item) => item.toLowerCase() === "brightdesk-" + product);
+  if (!name)
+    throw new Error(
+      "No checkout of brightdesk-" + product + " in " + apps + ".",
+    );
+  return path.join(apps, name);
+}
+
+function git(checkout, ...args) {
+  return execFileSync("git", ["-C", checkout, ...args], {
+    encoding: "utf8",
+  }).trim();
+}
+
+function importApps(apps) {
+  const products = {};
+  for (const product of INTERFACE_PRODUCTS) {
+    const checkout = findCheckout(apps, product);
+    if (
+      git(
+        checkout,
+        "status",
+        "--porcelain",
+        "--",
+        "src/languages",
+        "src/window-words",
+      )
+    ) {
+      throw new Error(
+        "brightdesk-" +
+          product +
+          " has uncommitted language changes, so its commit would be wrong.",
+      );
+    }
+    products[product] = {
+      revision: git(checkout, "rev-parse", "HEAD"),
+      ...readProductFiles(checkout),
+    };
+  }
+  const previous = fs.existsSync(path.join(catalogueDir, "index.json"))
+    ? readCatalogue(catalogueDir)
+    : undefined;
+  const catalogue = combineProducts(products, previous);
+  validateInterfaceWords(catalogue);
+  writeCatalogue(catalogueDir, catalogue);
+  fs.writeFileSync(statusPage, renderStatusPage(catalogue));
+  console.log(
+    "Imported " +
+      INTERFACE_PRODUCTS.length +
+      " apps in " +
+      catalogue.index.languages.length +
+      " languages.",
+  );
+}
+
+function check(apps) {
+  const catalogue = readCatalogue(catalogueDir);
+  validateInterfaceWords(catalogue);
+  console.log(
+    "Interface words are complete and undamaged in " +
+      catalogue.index.languages.length +
+      " languages.",
+  );
+  if (!apps) return;
+  for (const product of INTERFACE_PRODUCTS) {
+    const differences = compareProduct(
+      catalogue,
+      product,
+      readProductFiles(findCheckout(apps, product)),
+    );
+    console.log(
+      product +
+        ": " +
+        (differences.length
+          ? "different: " + differences.join(", ")
+          : "matches"),
+    );
+    if (differences.length) process.exitCode = 1;
+  }
+}
+
+function exportFiles(product, output) {
+  const catalogue = readCatalogue(catalogueDir);
+  validateInterfaceWords(catalogue);
+  const files = exportProduct(catalogue, product);
+  for (const [group, folder] of [
+    ["languages", "languages"],
+    ["windowWords", "window-words"],
+  ]) {
+    for (const [code, value] of Object.entries(files[group]))
+      writeJson(path.join(output, folder, code + ".json"), value);
+  }
+  console.log("Wrote the " + product + " language files to " + output + ".");
+}
+
+function report() {
+  const catalogue = readCatalogue(catalogueDir);
+  validateInterfaceWords(catalogue);
+  fs.writeFileSync(statusPage, renderStatusPage(catalogue));
+  console.log("Updated docs/INTERFACE_LANGUAGE_STATUS.md.");
+}
+
+try {
+  const {
+    positionals: [command],
+    values,
+  } = parseArgs({
+    allowPositionals: true,
+    options: {
+      apps: { type: "string" },
+      product: { type: "string" },
+      output: { type: "string" },
+    },
+  });
+  if (command === "check") check(values.apps);
+  else if (command === "report") report();
+  else if (command === "import" && values.apps) importApps(values.apps);
+  else if (command === "export" && values.product && values.output)
+    exportFiles(values.product, values.output);
+  else throw new Error(usage);
+} catch (error) {
+  console.error(error.message);
+  process.exitCode = 1;
+}
