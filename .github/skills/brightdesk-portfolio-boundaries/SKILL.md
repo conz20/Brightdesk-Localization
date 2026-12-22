@@ -22,7 +22,7 @@ The customer catalogue is fixed at exactly ten products:
 
 The Suite combines the ten products and is not an eleventh product. Do not introduce Outlook, OneDrive, Teams, or any other unapproved customer product.
 
-Repository roles are distinct: Brightdesk-AI is private internal engineering tooling; Brightdesk-Wiki is a separate Help website; Brightdesk-Resource-Delivery is shared infrastructure; Brightdesk-Services is experimental and optional; Brightdesk-Type-Preview is local and offline; Brightdesk-Printing and Brightdesk-Voice are supporting repositories; Brightdesk-Assets and Brightdesk-Fonts are supporting asset libraries; Brightdesk-Archives is recovery infrastructure. Do not reclassify these as customer products or mandatory runtime services.
+Repository roles are distinct: Brightdesk-AI is private internal engineering tooling; Brightdesk-Wiki is a separate Help website; Brightdesk-Resource-Delivery is shared infrastructure; Brightdesk-Services is experimental and optional; Brightdesk-Type-Preview is local and offline; Brightdesk-Printing and Brightdesk-Voice are supporting repositories; Brightdesk-Assets and Brightdesk-Fonts are supporting asset libraries. Do not reclassify these as customer products or mandatory runtime services.
 
 ## Customer commitments
 
