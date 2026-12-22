@@ -117,7 +117,7 @@
   ],
   "products": {
     "suite": {
-      "revision": "ead696da539e1ce1efa9c3bb686cb0a0e245f50c",
+      "revision": "b3a544a39b3bec99c035da4c1a303ec79af6ec86",
       "keys": [
         {
           "locales": [
@@ -751,7 +751,7 @@
       "windowWords": []
     },
     "pages": {
-      "revision": "aed4e18514cb234361bcf6f56b38ea5a10d4110e",
+      "revision": "94b020f34bfb62db54985441faf0a658b89b3e69",
       "keys": [
         {
           "locales": [
@@ -1673,13 +1673,40 @@
             "That was missed. Say it again.",
             "Drag the PDF into your new email",
             "Email opened",
-            "Email opened. It was too long, so only the start is in it"
+            "Email opened. It was too long, so only the start is in it",
+            "Ready",
+            "Ready, default printer",
+            "Printing now",
+            "Paused",
+            "Offline",
+            "Add a printer…",
+            "Opens the printer settings of this computer",
+            "Custom margins",
+            "Type your own margins",
+            "Top",
+            "Bottom",
+            "This printer prints in black and white only",
+            "This printer prints on one side only",
+            "The margins leave no room on the paper.",
+            "The printer settings could not be opened.",
+            "Print scaling",
+            "No scaling",
+            "Print at the actual size",
+            "Fit sheet on one page",
+            "Shrink it to one page",
+            "Fit all columns on one page",
+            "Shrink it to one page wide",
+            "This file is damaged or is not a document Pages can read. It was not opened, and your current document has not changed.",
+            "This file is too large for Pages to open. Your current document has not changed.",
+            "This file could not be found. It may have been moved, renamed or deleted.",
+            "This file is being used by another program, or you do not have permission to use it. Close the other program, or choose another place, and try again.",
+            "There is not enough space left on this disk to save the file. Make some room, or choose another place, and try again."
           ]
         }
       ]
     },
     "sheets": {
-      "revision": "b9a5e75b863b626b83a8f19b8bd224708576df9d",
+      "revision": "4c6114e2af3f976cc01bbbcfcf3fc38590e2538f",
       "keys": [
         {
           "locales": [
@@ -2765,7 +2792,7 @@
       ]
     },
     "decks": {
-      "revision": "3496c2a11224a35077afef4374080e2411a3316a",
+      "revision": "6316d0f76eb4d9debb315d6e9cd60c3b7995c5d2",
       "keys": [
         {
           "locales": [
@@ -3849,7 +3876,7 @@
       ]
     },
     "notes": {
-      "revision": "f93f2892ef13fbb8c34749aa832f6b45c37bffde",
+      "revision": "b2a547bcf52e01f46c09781c434516fc8e6ec906",
       "keys": [
         {
           "locales": [
@@ -4950,6 +4977,7 @@
             "PDF document",
             "Templates",
             "More templates",
+            "Start new",
             "Search for templates",
             "What is inside",
             "Personal",
@@ -5362,7 +5390,7 @@
       ]
     },
     "database": {
-      "revision": "78b91967994debf1c1101ac7de6e600c81135ec4",
+      "revision": "588373f60a0f56b969f79e09adb3aeffebadcfa8",
       "keys": [
         {
           "locales": [
@@ -6329,7 +6357,7 @@
       ]
     },
     "forms": {
-      "revision": "cff1cf6d4fa99c18eef6143e5ea02bdcafa6e190",
+      "revision": "92770324f676f4af73a464d28789b9f23311d7b9",
       "keys": [
         {
           "locales": [
@@ -7171,13 +7199,76 @@
             "Fit all columns on one page",
             "Shrink it to one page wide",
             "Form from a Word file",
-            "Save chart as a picture"
+            "Save chart as a picture",
+            "How likely they are to recommend you, from 0 to 10",
+            "Stars for the service",
+            "What they liked, and room for ideas",
+            "Name and how to reach them",
+            "Morning, afternoon or the whole day",
+            "Food and other needs",
+            "Yes, no or maybe",
+            "How many people come along",
+            "What everyone brings",
+            "Four questions with points and right answers",
+            "A time limit of 10 minutes",
+            "Points at the end",
+            "Agree or disagree with four statements",
+            "Stars for how happy people are",
+            "Put things in order of importance",
+            "Three statements about the course",
+            "Stars for the teaching",
+            "Too easy, just right or too difficult",
+            "Item, size and number",
+            "Name and address",
+            "The day it is needed",
+            "First and last name",
+            "Phone, email and address",
+            "How people like to be reached",
+            "Exits, extinguishers and the first aid box",
+            "Space for up to five photos",
+            "What has to be done",
+            "One vote for each person",
+            "Days in order of preference",
+            "Job application",
+            "Ask everyone who applies the same questions, so that you can compare them fairly.",
+            "Contact details and experience",
+            "When they can start and work",
+            "A place for a resume",
+            "Leave request",
+            "One clear way to ask for a holiday or a day off, with dates and who takes over.",
+            "Kind of leave",
+            "First and last day",
+            "Who does the work meanwhile",
+            "Help request",
+            "Let people report a problem with a computer, a machine or a room, with a photo.",
+            "What is wrong and where",
+            "How urgent it is",
+            "Space for photos",
+            "Volunteer sign-up",
+            "Find helpers for a school, a club or a festival, and see who can do what.",
+            "Days and times",
+            "What people like to do",
+            "Someone to call in an emergency",
+            "Event feedback",
+            "Ask your guests right after an event, while they still remember it.",
+            "Stars for the whole day",
+            "Ideas for next time",
+            "Equipment booking",
+            "Let people in a studio, a club or a team book the things they share.",
+            "What to book",
+            "Day, time and how long",
+            "The rules in one line",
+            "Market research",
+            "Ask people about a product before you make it: what they use now, what annoys them and what a better one is worth.",
+            "What people use today",
+            "What a fair price is",
+            "Start from nothing"
           ]
         }
       ]
     },
     "lists": {
-      "revision": "fd7ea6eee7dfe7e48ab75cab16be83b9b96bfab9",
+      "revision": "87c6ba86903bcae8abcd1abac5301fe8f47a34d9",
       "keys": [
         {
           "locales": [
@@ -7834,13 +7925,70 @@
             "The file was not brought in",
             "Show larger",
             "New list from a file",
-            "Double-click to add an item"
+            "Double-click to add an item",
+            "A board by progress and a view by person",
+            "Late work turns red, finished work green",
+            "A reminder one day before",
+            "A board from New to Fixed",
+            "Open problems in a view of their own",
+            "Critical problems turn red",
+            "Worth and Buy more are worked out for you",
+            "A view of what to buy",
+            "A view with pictures",
+            "Who has it and when it is due back",
+            "What is available now",
+            "Colours for late and for being repaired",
+            "A view by kind and a view with cards",
+            "A reminder on birthdays",
+            "A view by day and a calendar",
+            "Rooms, speakers and seats",
+            "Today stands out",
+            "Steps from before the first day to the first month",
+            "What is still to do",
+            "Finished steps turn green",
+            "A board by stage and a calendar of interviews",
+            "Scores of 8 and more turn green",
+            "A reminder before each interview",
+            "A board by stage and a calendar",
+            "Late drafts turn red",
+            "A reminder two days before",
+            "Days away and total cost are worked out for you",
+            "A calendar and a view by approval",
+            "Colours for approved and turned down",
+            "The amount with tax is worked out for you",
+            "Late bills turn red",
+            "What to pay, by date",
+            "The score and the level are worked out for you",
+            "The worst risks come first",
+            "Red from 15 points, amber from 6",
+            "Recipes",
+            "Keep the dishes you like in one list, and find something for tonight in a moment.",
+            "A view by meal and a view with pictures",
+            "A view with the quickest dishes first",
+            "Dishes with five stars turn green",
+            "Gift ideas",
+            "Write down ideas for presents all year, and never miss a birthday.",
+            "A board from idea to wrapped",
+            "A calendar of birthdays",
+            "A reminder ten days before",
+            "Visitors",
+            "Know who is in the building today, whom they are visiting and who still has a badge.",
+            "Who has a badge",
+            "Visitors of today stand out",
+            "Shared equipment",
+            "For a studio, a club or a team that owns things together: where each thing is, who looks after it and how to book it.",
+            "Who looks after each thing",
+            "How to book it",
+            "What needs attention stands out",
+            "Start your first list",
+            "Create a list for projects, stock, contacts or anything you need to track.",
+            "Start from a file"
           ]
         }
       ]
     },
     "planner": {
-      "revision": "6d8f2192bdef43a7e94a5d8ad74388a3e0c450f2",
+      "revision": "85ad87e99ba5a094366c1aefa5d948da63a01c5c",
       "keys": [
         {
           "locales": [
@@ -8492,7 +8640,7 @@
       ]
     },
     "to-do": {
-      "revision": "0442cfe9c2accbf4af08694baa8cc3812bfab43b",
+      "revision": "7644c9b8cac60c9ba7c95d596e944e8c08bd2741",
       "keys": [
         {
           "locales": [
@@ -9211,7 +9359,7 @@
       ]
     },
     "workspace": {
-      "revision": "0f382f91a135b4baec3bab6059c58968b9ac67c5",
+      "revision": "f897a1f7e5dc9237871797e8f25dd624544ef922",
       "keys": [
         {
           "locales": [

@@ -15,22 +15,22 @@ The automatic checks prove that nothing is missing, empty or damaged compared wi
 
 | Language | Code | Menu entries | Window words | Same as English | Review |
 | --- | --- | ---: | ---: | ---: | --- |
-| Arabic | ar-SA | 153 | 2878 | 1 | Needs review |
-| German (Germany) | de-DE | 487 | 2878 | 48 | Needs review |
+| Arabic | ar-SA | 153 | 3000 | 1 | Needs review |
+| German (Germany) | de-DE | 487 | 3000 | 48 | Needs review |
 | English (Australia) | en-AU | 506 | Source | – | Source language |
-| Spanish (Spain) | es-ES | 487 | 2878 | 21 | Needs review |
-| French (France) | fr-FR | 487 | 2878 | 73 | Needs review |
-| Hindi | hi-IN | 153 | 2878 | 1 | Needs review |
-| Indonesian | id-ID | 153 | 2878 | 41 | Needs review |
-| Italian | it-IT | 153 | 2878 | 27 | Needs review |
-| Japanese | ja-JP | 153 | 2878 | 1 | Needs review |
-| Korean | ko-KR | 153 | 2878 | 0 | Needs review |
-| Portuguese (Brazil) | pt-BR | 153 | 2878 | 31 | Needs review |
-| Russian | ru-RU | 153 | 2878 | 0 | Needs review |
-| Turkish | tr-TR | 153 | 2878 | 9 | Needs review |
-| Vietnamese | vi-VN | 153 | 2878 | 7 | Needs review |
-| Chinese (Simplified) | zh-CN | 153 | 2878 | 0 | Needs review |
-| Chinese (Traditional) | zh-TW | 153 | 2878 | 0 | Needs review |
+| Spanish (Spain) | es-ES | 487 | 3000 | 21 | Needs review |
+| French (France) | fr-FR | 487 | 3000 | 73 | Needs review |
+| Hindi | hi-IN | 153 | 3000 | 1 | Needs review |
+| Indonesian | id-ID | 153 | 3000 | 41 | Needs review |
+| Italian | it-IT | 153 | 3000 | 27 | Needs review |
+| Japanese | ja-JP | 153 | 3000 | 1 | Needs review |
+| Korean | ko-KR | 153 | 3000 | 0 | Needs review |
+| Portuguese (Brazil) | pt-BR | 153 | 3000 | 31 | Needs review |
+| Russian | ru-RU | 153 | 3000 | 0 | Needs review |
+| Turkish | tr-TR | 153 | 3000 | 9 | Needs review |
+| Vietnamese | vi-VN | 153 | 3000 | 7 | Needs review |
+| Chinese (Simplified) | zh-CN | 153 | 3000 | 0 | Needs review |
+| Chinese (Traditional) | zh-TW | 153 | 3000 | 0 | Needs review |
 
 ## English wording that differs between apps
 
@@ -107,14 +107,14 @@ A difference can be right: "Record" is a database row in Database and a recordin
 
 | App | Commit |
 | --- | --- |
-| suite | `ead696da539e1ce1efa9c3bb686cb0a0e245f50c` |
-| pages | `aed4e18514cb234361bcf6f56b38ea5a10d4110e` |
-| sheets | `b9a5e75b863b626b83a8f19b8bd224708576df9d` |
-| decks | `3496c2a11224a35077afef4374080e2411a3316a` |
-| notes | `f93f2892ef13fbb8c34749aa832f6b45c37bffde` |
-| database | `78b91967994debf1c1101ac7de6e600c81135ec4` |
-| forms | `cff1cf6d4fa99c18eef6143e5ea02bdcafa6e190` |
-| lists | `fd7ea6eee7dfe7e48ab75cab16be83b9b96bfab9` |
-| planner | `6d8f2192bdef43a7e94a5d8ad74388a3e0c450f2` |
-| to-do | `0442cfe9c2accbf4af08694baa8cc3812bfab43b` |
-| workspace | `0f382f91a135b4baec3bab6059c58968b9ac67c5` |
+| suite | `b3a544a39b3bec99c035da4c1a303ec79af6ec86` |
+| pages | `94b020f34bfb62db54985441faf0a658b89b3e69` |
+| sheets | `4c6114e2af3f976cc01bbbcfcf3fc38590e2538f` |
+| decks | `6316d0f76eb4d9debb315d6e9cd60c3b7995c5d2` |
+| notes | `b2a547bcf52e01f46c09781c434516fc8e6ec906` |
+| database | `588373f60a0f56b969f79e09adb3aeffebadcfa8` |
+| forms | `92770324f676f4af73a464d28789b9f23311d7b9` |
+| lists | `87c6ba86903bcae8abcd1abac5301fe8f47a34d9` |
+| planner | `85ad87e99ba5a094366c1aefa5d948da63a01c5c` |
+| to-do | `7644c9b8cac60c9ba7c95d596e944e8c08bd2741` |
+| workspace | `f897a1f7e5dc9237871797e8f25dd624544ef922` |
