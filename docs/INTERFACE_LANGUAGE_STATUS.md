@@ -44,28 +44,28 @@ Some differences are deliberate, because the Suite does a different job from the
 | `apps.slidesDescription` | Build and present a set of slides. | Build, design and present slide decks. (suite) |
 | `apps.slidesSubtitle` | Presentations | Presentations and slides (suite) |
 | `common.updateActionFailed` | The update action could not be completed. | Could not download the update: (lists) |
-| `common.updateChecking` | Checking for Brightdesk and app updates… | Checking for Brightdesk updates… (sheets, decks, notes, database, forms)<br>Checking for Brightdesk Lists updates… (lists) |
+| `common.updateChecking` | Checking for Brightdesk updates… | Checking for Brightdesk and app updates… (suite, pages)<br>Checking for Brightdesk Lists updates… (lists) |
 | `common.updateDownloadStarting` | Starting download… | Downloading update… (lists) |
 | `common.updateInstall` | Install update | Restart to install (lists) |
 | `language.allInstalled` | All language packs in this catalogue are installed. | All languages are installed. (suite) |
-| `language.backToApps` | Back to apps | Back to products (sheets, decks, notes, database, forms) |
+| `language.backToApps` | Back to products | Back to apps (suite, pages) |
 | `language.description` | Install language packs to change Brightdesk’s menus and tools. Choose a separate proofing language for spelling in your documents. | Choose the language of the Suite. Choose a separate proofing language for spelling in your documents. (suite) |
 | `language.packInstalled` | Language pack installed. | Language installed. (suite) |
 | `language.proofingUnavailable` | This language pack is installed, but a matching spelling dictionary is not available in this build. The editor language tag will still be set. | There is no spelling dictionary for this language in this version yet. (suite) |
 | `manager.chooseDesc` | Select the tools you want in your workspace. You can change this selection later. | Choose the applications you want available on this computer. You can change this selection later. (suite) |
-| `manager.chooseTitle` | Choose the apps you need | Choose the products you need (sheets, decks, notes, database, forms) |
-| `manager.eyebrow` | BRIGHTDESK APP CENTRE | MY APPS (suite)<br>BRIGHTDESK PRODUCT CENTRE (sheets, decks, notes, database, forms) |
+| `manager.chooseTitle` | Choose the products you need | Choose the apps you need (suite, pages) |
+| `manager.eyebrow` | BRIGHTDESK PRODUCT CENTRE | MY APPS (suite)<br>BRIGHTDESK APP CENTRE (pages) |
 | `manager.inWorkspace` | In your workspace | In your Suite (suite) |
-| `manager.includeApp` | Include this app | Include this product (sheets, decks, notes, database, forms) |
+| `manager.includeApp` | Include this product | Include this app (suite, pages) |
 | `manager.install` | Install | Add to Suite (suite) |
-| `manager.installSelected` | Install selected apps | Add selected apps (suite)<br>Add selected products (sheets, decks, notes, database, forms) |
+| `manager.installSelected` | Add selected products | Add selected apps (suite)<br>Install selected apps (pages) |
 | `manager.manageDesc` | Add or remove tools from your Brightdesk workspace. Your files remain saved on this device. | Manage the applications available on this computer. Your files remain saved on this device. (suite) |
-| `manager.manageTitle` | Manage your apps | Manage your products (sheets, decks, notes, database, forms) |
+| `manager.manageTitle` | Manage your products | Manage your apps (suite, pages) |
 | `manager.notInstalled` | Not installed | Available to add (suite) |
-| `manager.note` | App modules are included in the Brightdesk installer, so setup works offline. Choosing an app activates it in your workspace; removing it hides the app but keeps its documents safe. | All application files are included with Brightdesk, so setup works offline. Making an application available does not require an online account. Removing a product from Brightdesk does not delete its documents from this computer. (suite)<br>All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe. (sheets, decks, notes, database, forms) |
+| `manager.note` | All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe. | All application files are included with Brightdesk, so setup works offline. Making an application available does not require an online account. Removing a product from Brightdesk does not delete its documents from this computer. (suite)<br>App modules are included in the Brightdesk installer, so setup works offline. Choosing an app activates it in your workspace; removing it hides the app but keeps its documents safe. (pages) |
 | `manager.remove` | Remove | Remove from Suite (suite) |
-| `sidebar.getApps` | Get apps | Get products (sheets, decks, notes, database, forms) |
-| `sidebar.yourApps` | YOUR APPS | SWITCH PRODUCT (suite)<br>YOUR PRODUCTS (sheets, decks, notes, database, forms) |
+| `sidebar.getApps` | Get products | Get apps (suite, pages) |
+| `sidebar.yourApps` | YOUR PRODUCTS | SWITCH PRODUCT (suite)<br>YOUR APPS (pages) |
 
 ## Window words translated differently between apps
 
@@ -107,14 +107,14 @@ A difference can be right: "Record" is a database row in Database and a recordin
 
 | App | Commit |
 | --- | --- |
-| suite | `b3a544a39b3bec99c035da4c1a303ec79af6ec86` |
-| pages | `94b020f34bfb62db54985441faf0a658b89b3e69` |
-| sheets | `4c6114e2af3f976cc01bbbcfcf3fc38590e2538f` |
-| decks | `6316d0f76eb4d9debb315d6e9cd60c3b7995c5d2` |
-| notes | `b2a547bcf52e01f46c09781c434516fc8e6ec906` |
-| database | `588373f60a0f56b969f79e09adb3aeffebadcfa8` |
-| forms | `92770324f676f4af73a464d28789b9f23311d7b9` |
-| lists | `87c6ba86903bcae8abcd1abac5301fe8f47a34d9` |
-| planner | `85ad87e99ba5a094366c1aefa5d948da63a01c5c` |
-| to-do | `7644c9b8cac60c9ba7c95d596e944e8c08bd2741` |
-| workspace | `f897a1f7e5dc9237871797e8f25dd624544ef922` |
+| suite | `8dbaee07aa8f3f6df2e490c4563848be112ab5da` |
+| pages | `8470462a29b74ba10985a812fc8a59658404f021` |
+| sheets | `ae123c5979b5597bda374d96a3ca1f6e55c62e99` |
+| decks | `bd88c4637a5f5c5744d52c8046e6ff70d6c9a043` |
+| notes | `576d15fad59e4385c61e62702a949c7c33d666b3` |
+| database | `38eacd8514a746dc8f694bbad72205196455ac91` |
+| forms | `3148bf0114a614e10f2e4845375d99c17270aa6c` |
+| lists | `3ea3c73a67f1f76cc51c1caf4fd146845a14b30b` |
+| planner | `6e3e860c97468996f0642094be5846b52f2ff33a` |
+| to-do | `026cb9c1a2722f85a29489c5557fea00df13bb9a` |
+| workspace | `87b09cbd215ae182111c0fab6f77060b2cc13332` |

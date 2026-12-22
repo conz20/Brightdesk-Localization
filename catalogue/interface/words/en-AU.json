@@ -160,13 +160,10 @@
       }
     },
     "common.updateChecking": {
-      "shared": "Checking for Brightdesk and app updates…",
+      "shared": "Checking for Brightdesk updates…",
       "products": {
-        "sheets": "Checking for Brightdesk updates…",
-        "decks": "Checking for Brightdesk updates…",
-        "notes": "Checking for Brightdesk updates…",
-        "database": "Checking for Brightdesk updates…",
-        "forms": "Checking for Brightdesk updates…",
+        "suite": "Checking for Brightdesk and app updates…",
+        "pages": "Checking for Brightdesk and app updates…",
         "lists": "Checking for Brightdesk Lists updates…"
       }
     },
@@ -232,13 +229,10 @@
     },
     "language.availableTitle": "Available language packs",
     "language.backToApps": {
-      "shared": "Back to apps",
+      "shared": "Back to products",
       "products": {
-        "sheets": "Back to products",
-        "decks": "Back to products",
-        "notes": "Back to products",
-        "database": "Back to products",
-        "forms": "Back to products"
+        "suite": "Back to apps",
+        "pages": "Back to apps"
       }
     },
     "language.default": "Default",
@@ -289,25 +283,18 @@
       }
     },
     "manager.chooseTitle": {
-      "shared": "Choose the apps you need",
+      "shared": "Choose the products you need",
       "products": {
-        "sheets": "Choose the products you need",
-        "decks": "Choose the products you need",
-        "notes": "Choose the products you need",
-        "database": "Choose the products you need",
-        "forms": "Choose the products you need"
+        "suite": "Choose the apps you need",
+        "pages": "Choose the apps you need"
       }
     },
     "manager.done": "Done",
     "manager.eyebrow": {
-      "shared": "BRIGHTDESK APP CENTRE",
+      "shared": "BRIGHTDESK PRODUCT CENTRE",
       "products": {
         "suite": "MY APPS",
-        "sheets": "BRIGHTDESK PRODUCT CENTRE",
-        "decks": "BRIGHTDESK PRODUCT CENTRE",
-        "notes": "BRIGHTDESK PRODUCT CENTRE",
-        "database": "BRIGHTDESK PRODUCT CENTRE",
-        "forms": "BRIGHTDESK PRODUCT CENTRE"
+        "pages": "BRIGHTDESK APP CENTRE"
       }
     },
     "manager.inWorkspace": {
@@ -317,13 +304,10 @@
       }
     },
     "manager.includeApp": {
-      "shared": "Include this app",
+      "shared": "Include this product",
       "products": {
-        "sheets": "Include this product",
-        "decks": "Include this product",
-        "notes": "Include this product",
-        "database": "Include this product",
-        "forms": "Include this product"
+        "suite": "Include this app",
+        "pages": "Include this app"
       }
     },
     "manager.install": {
@@ -333,14 +317,10 @@
       }
     },
     "manager.installSelected": {
-      "shared": "Install selected apps",
+      "shared": "Add selected products",
       "products": {
         "suite": "Add selected apps",
-        "sheets": "Add selected products",
-        "decks": "Add selected products",
-        "notes": "Add selected products",
-        "database": "Add selected products",
-        "forms": "Add selected products"
+        "pages": "Install selected apps"
       }
     },
     "manager.manageDesc": {
@@ -350,13 +330,10 @@
       }
     },
     "manager.manageTitle": {
-      "shared": "Manage your apps",
+      "shared": "Manage your products",
       "products": {
-        "sheets": "Manage your products",
-        "decks": "Manage your products",
-        "notes": "Manage your products",
-        "database": "Manage your products",
-        "forms": "Manage your products"
+        "suite": "Manage your apps",
+        "pages": "Manage your apps"
       }
     },
     "manager.notInstalled": {
@@ -366,14 +343,10 @@
       }
     },
     "manager.note": {
-      "shared": "App modules are included in the Brightdesk installer, so setup works offline. Choosing an app activates it in your workspace; removing it hides the app but keeps its documents safe.",
+      "shared": "All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe.",
       "products": {
         "suite": "All application files are included with Brightdesk, so setup works offline. Making an application available does not require an online account. Removing a product from Brightdesk does not delete its documents from this computer.",
-        "sheets": "All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe.",
-        "decks": "All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe.",
-        "notes": "All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe.",
-        "database": "All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe.",
-        "forms": "All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe."
+        "pages": "App modules are included in the Brightdesk installer, so setup works offline. Choosing an app activates it in your workspace; removing it hides the app but keeps its documents safe."
       }
     },
     "manager.remove": {
@@ -633,13 +606,10 @@
     "sidebar.filesDescription": "Open and save files on this device",
     "sidebar.freeIndependent": "✦ Free and independent",
     "sidebar.getApps": {
-      "shared": "Get apps",
+      "shared": "Get products",
       "products": {
-        "sheets": "Get products",
-        "decks": "Get products",
-        "notes": "Get products",
-        "database": "Get products",
-        "forms": "Get products"
+        "suite": "Get apps",
+        "pages": "Get apps"
       }
     },
     "sidebar.home": "Home",
@@ -653,14 +623,10 @@
     "sidebar.voice": "Voice",
     "sidebar.workspace": "YOUR WORKSPACE",
     "sidebar.yourApps": {
-      "shared": "YOUR APPS",
+      "shared": "YOUR PRODUCTS",
       "products": {
         "suite": "SWITCH PRODUCT",
-        "sheets": "YOUR PRODUCTS",
-        "decks": "YOUR PRODUCTS",
-        "notes": "YOUR PRODUCTS",
-        "database": "YOUR PRODUCTS",
-        "forms": "YOUR PRODUCTS"
+        "pages": "YOUR APPS"
       }
     },
     "slides.addSlide": "Add slide",
