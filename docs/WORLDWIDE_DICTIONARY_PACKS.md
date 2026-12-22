@@ -26,6 +26,7 @@ These are required behaviours for the architecture. They are not a claim that th
 - The source repository's dictionary files total approximately 300 MB before compression. Some individual entries are unusually large, so putting every dictionary into every Suite and product installer would inflate all eleven customer installers unnecessarily.
 - The current Suite dictionary metadata marks the source entries **nspell-subset-review-required**. Engine compatibility is not established merely because a source folder exists.
 - The four current general UI translation JSON files in the Suite are interface-language packs, not spelling dictionaries. They must not be counted as dictionary coverage.
+- The licence file of each of the 92 entries was read on 23 December 2026. [What the licence files say](licence-reviews/README.md) lists the ones that disagree with the catalogue, have no licence statement or need their sources traced. It clears nothing for distribution.
 
 ## Additional source discovery candidates
 
