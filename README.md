@@ -33,7 +33,7 @@ It is not an eleventh customer application.
 - [Interface language status](docs/INTERFACE_LANGUAGE_STATUS.md) shows each language, its review status and the wording most worth checking.
 - [Translating Brightdesk](docs/TRANSLATING.md) explains how to correct, review, import and export wording.
 
-The export recreates each product's language files exactly. Automated checks refuse missing, empty or damaged wording; they cannot judge whether a translation reads well.
+The export recreates each product's language files exactly. Automated checks refuse missing, empty or damaged wording; they cannot judge whether a translation reads well. A daily workflow brings in wording changes from the products and keeps corrections made here.
 
 ## Current implementation
 

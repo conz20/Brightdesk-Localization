@@ -1,12 +1,13 @@
-"use strict";
+'use strict';
 
-const { execFileSync } = require("node:child_process");
-const fs = require("node:fs");
-const path = require("node:path");
-const { parseArgs } = require("node:util");
+const { execFileSync } = require('node:child_process');
+const fs = require('node:fs');
+const path = require('node:path');
+const { parseArgs } = require('node:util');
 const {
   INTERFACE_PRODUCTS,
   combineProducts,
+  keepCorrections,
   exportProduct,
   validateInterfaceWords,
   renderStatusPage,
@@ -14,12 +15,12 @@ const {
   writeCatalogue,
   writeJson,
   readProductFiles,
-  compareProduct,
-} = require("../src/interface-words");
+  compareProduct
+} = require('../src/interface-words');
 
-const root = path.join(__dirname, "..");
-const catalogueDir = path.join(root, "catalogue", "interface");
-const statusPage = path.join(root, "docs", "INTERFACE_LANGUAGE_STATUS.md");
+const root = path.join(__dirname, '..');
+const catalogueDir = path.join(root, 'catalogue', 'interface');
+const statusPage = path.join(root, 'docs', 'INTERFACE_LANGUAGE_STATUS.md');
 const usage = `Usage:
   node scripts/interface-words.js check [--apps <folder>]
   node scripts/interface-words.js report
@@ -29,85 +30,71 @@ const usage = `Usage:
 The --apps folder holds a checkout of each app, named brightdesk-pages, brightdesk-suite and so on.`;
 
 function findCheckout(apps, product) {
-  const name = fs
-    .readdirSync(apps)
-    .find((item) => item.toLowerCase() === "brightdesk-" + product);
-  if (!name)
-    throw new Error(
-      "No checkout of brightdesk-" + product + " in " + apps + ".",
-    );
+  const name = fs.readdirSync(apps).find(item => item.toLowerCase() === 'brightdesk-' + product);
+  if (!name) throw new Error('No checkout of brightdesk-' + product + ' in ' + apps + '.');
   return path.join(apps, name);
 }
 
 function git(checkout, ...args) {
-  return execFileSync("git", ["-C", checkout, ...args], {
-    encoding: "utf8",
+  return execFileSync('git', ['-C', checkout, ...args], {
+    encoding: 'utf8',
+    maxBuffer: 64 * 1024 * 1024,
+    stdio: ['ignore', 'pipe', 'pipe']
   }).trim();
 }
 
+/** Read an app's language files as they were at one commit. */
+function readProductFilesAt(checkout, revision) {
+  try {
+    git(checkout, 'cat-file', '-e', revision + '^{commit}');
+  } catch {
+    git(checkout, 'fetch', '--quiet', '--depth=1', 'origin', revision);
+  }
+  const read = folder =>
+    Object.fromEntries(
+      git(checkout, 'ls-tree', '--name-only', revision, folder + '/')
+        .split('\n')
+        .filter(name => name.endsWith('.json'))
+        .map(name => [path.basename(name, '.json'), JSON.parse(git(checkout, 'show', revision + ':' + name))])
+    );
+  return { languages: read('src/languages'), windowWords: read('src/window-words') };
+}
+
 function importApps(apps) {
-  const products = {};
+  let products = {};
   for (const product of INTERFACE_PRODUCTS) {
     const checkout = findCheckout(apps, product);
-    if (
-      git(
-        checkout,
-        "status",
-        "--porcelain",
-        "--",
-        "src/languages",
-        "src/window-words",
-      )
-    ) {
-      throw new Error(
-        "brightdesk-" +
-          product +
-          " has uncommitted language changes, so its commit would be wrong.",
-      );
+    if (git(checkout, 'status', '--porcelain', '--', 'src/languages', 'src/window-words')) {
+      throw new Error('brightdesk-' + product + ' has uncommitted language changes, so its commit would be wrong.');
     }
     products[product] = {
-      revision: git(checkout, "rev-parse", "HEAD"),
-      ...readProductFiles(checkout),
+      revision: git(checkout, 'rev-parse', 'HEAD'),
+      ...readProductFiles(checkout)
     };
   }
-  const previous = fs.existsSync(path.join(catalogueDir, "index.json"))
-    ? readCatalogue(catalogueDir)
-    : undefined;
+  const previous = fs.existsSync(path.join(catalogueDir, 'index.json')) ? readCatalogue(catalogueDir) : undefined;
+  if (previous) {
+    const base = {};
+    for (const [product, { revision }] of Object.entries(previous.index.products)) {
+      base[product] = readProductFilesAt(findCheckout(apps, product), revision);
+    }
+    products = keepCorrections(previous, base, products);
+  }
   const catalogue = combineProducts(products, previous);
   validateInterfaceWords(catalogue);
   writeCatalogue(catalogueDir, catalogue);
   fs.writeFileSync(statusPage, renderStatusPage(catalogue));
-  console.log(
-    "Imported " +
-      INTERFACE_PRODUCTS.length +
-      " apps in " +
-      catalogue.index.languages.length +
-      " languages.",
-  );
+  console.log('Imported ' + INTERFACE_PRODUCTS.length + ' apps in ' + catalogue.index.languages.length + ' languages.');
 }
 
 function check(apps) {
   const catalogue = readCatalogue(catalogueDir);
   validateInterfaceWords(catalogue);
-  console.log(
-    "Interface words are complete and undamaged in " +
-      catalogue.index.languages.length +
-      " languages.",
-  );
+  console.log('Interface words are complete and undamaged in ' + catalogue.index.languages.length + ' languages.');
   if (!apps) return;
   for (const product of INTERFACE_PRODUCTS) {
-    const differences = compareProduct(
-      catalogue,
-      product,
-      readProductFiles(findCheckout(apps, product)),
-    );
-    console.log(
-      product +
-        ": " +
-        (differences.length
-          ? "different: " + differences.join(", ")
-          : "matches"),
-    );
+    const differences = compareProduct(catalogue, product, readProductFiles(findCheckout(apps, product)));
+    console.log(product + ': ' + (differences.length ? 'different: ' + differences.join(', ') : 'matches'));
     if (differences.length) process.exitCode = 1;
   }
 }
@@ -117,39 +104,38 @@ function exportFiles(product, output) {
   validateInterfaceWords(catalogue);
   const files = exportProduct(catalogue, product);
   for (const [group, folder] of [
-    ["languages", "languages"],
-    ["windowWords", "window-words"],
+    ['languages', 'languages'],
+    ['windowWords', 'window-words']
   ]) {
     for (const [code, value] of Object.entries(files[group]))
-      writeJson(path.join(output, folder, code + ".json"), value);
+      writeJson(path.join(output, folder, code + '.json'), value);
   }
-  console.log("Wrote the " + product + " language files to " + output + ".");
+  console.log('Wrote the ' + product + ' language files to ' + output + '.');
 }
 
 function report() {
   const catalogue = readCatalogue(catalogueDir);
   validateInterfaceWords(catalogue);
   fs.writeFileSync(statusPage, renderStatusPage(catalogue));
-  console.log("Updated docs/INTERFACE_LANGUAGE_STATUS.md.");
+  console.log('Updated docs/INTERFACE_LANGUAGE_STATUS.md.');
 }
 
 try {
   const {
     positionals: [command],
-    values,
+    values
   } = parseArgs({
     allowPositionals: true,
     options: {
-      apps: { type: "string" },
-      product: { type: "string" },
-      output: { type: "string" },
-    },
+      apps: { type: 'string' },
+      product: { type: 'string' },
+      output: { type: 'string' }
+    }
   });
-  if (command === "check") check(values.apps);
-  else if (command === "report") report();
-  else if (command === "import" && values.apps) importApps(values.apps);
-  else if (command === "export" && values.product && values.output)
-    exportFiles(values.product, values.output);
+  if (command === 'check') check(values.apps);
+  else if (command === 'report') report();
+  else if (command === 'import' && values.apps) importApps(values.apps);
+  else if (command === 'export' && values.product && values.output) exportFiles(values.product, values.output);
   else throw new Error(usage);
 } catch (error) {
   console.error(error.message);
