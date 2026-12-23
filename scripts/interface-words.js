@@ -115,7 +115,7 @@ function exportFiles(product, output) {
   console.log('Wrote the ' + product + ' language files to ' + output + '.');
 }
 
-/** Write corrections made here into one app's window words, and leave everything else in the app alone. */
+/** Write corrections made here into one app's menus and window words, and leave everything else in the app alone. */
 function applyCorrections(product, app) {
   const catalogue = readCatalogue(catalogueDir);
   validateInterfaceWords(catalogue);
@@ -130,13 +130,10 @@ function applyCorrections(product, app) {
     readProductFilesAt(app, entry.revision),
     readProductFiles(app)
   );
-  const isWindowWords = file => file.startsWith('src/window-words/');
-  for (const file of files.filter(isWindowWords)) {
-    writeJson(path.join(app, file), corrected.windowWords[path.basename(file, '.json')]);
+  for (const file of files) {
+    const group = file.startsWith('src/window-words/') ? corrected.windowWords : corrected.languages;
+    writeJson(path.join(app, file), group[path.basename(file, '.json')]);
     console.log('Corrected ' + file);
-  }
-  for (const file of files.filter(name => !isWindowWords(name))) {
-    console.log('Not changed, because people may already have this file installed: ' + file);
   }
   if (!files.length) console.log(product + ' already has every correction.');
 }

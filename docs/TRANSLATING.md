@@ -59,11 +59,11 @@ The first command updates the status page. The second refuses empty, missing or 
 node scripts/interface-words.js apply --product pages --app /path/to/brightdesk-pages
 ```
 
-This writes the corrections made here into that app's `window-words` folder and leaves the app's newer wording alone. Run the app's own tests afterwards, then open a pull request in the app. In Brightdesk Pages, `npm run words:update` does this step.
+This writes the corrections made here into that app's `languages` (menus) and `window-words` folders and leaves the app's newer wording alone. Run the app's own tests afterwards, then open a pull request in the app. In Brightdesk Pages, `npm run words:update` does this step.
 
 `export --product pages --output <folder>` writes a full copy of an app's wording to another folder, for checking.
 
-**Take care with `src/languages`.** Pages refuses an installed language file that differs from its own copy, so changing those files can affect people who already installed that language. `apply` never changes them; it names them instead. Files in `window-words` do not have this problem.
+Changing a menu file is safe for people who already installed that language. After an update, the Suite and all ten apps replace an installed copy that differs from their own (`src/language-pack-store.js` in each).
 
 ## Bringing in changes made in the apps
 
