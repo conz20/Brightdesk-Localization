@@ -117,7 +117,7 @@
   ],
   "products": {
     "suite": {
-      "revision": "8dbaee07aa8f3f6df2e490c4563848be112ab5da",
+      "revision": "cd16fbbc9e324c81a295a0c18d666018ea8bd97d",
       "keys": [
         {
           "locales": [
@@ -751,7 +751,7 @@
       "windowWords": []
     },
     "pages": {
-      "revision": "192c4929122db0c14f61e4cb9f9c68775c07006d",
+      "revision": "835a467f1f721c215f11e6ec4200d0361cf2a070",
       "keys": [
         {
           "locales": [
@@ -1901,7 +1901,7 @@
       ]
     },
     "sheets": {
-      "revision": "afaf645938e113e5d07649e11333f926ef8f4c8a",
+      "revision": "f513ebb7252c5b71b07dca54208583b165408124",
       "keys": [
         {
           "locales": [
@@ -3129,7 +3129,7 @@
       ]
     },
     "decks": {
-      "revision": "bb53d220de89b5df8d11935f5f71c390be6c6510",
+      "revision": "aae8b8aa65104b0f5b22d67438ad3046c477578c",
       "keys": [
         {
           "locales": [
@@ -4328,7 +4328,7 @@
       ]
     },
     "notes": {
-      "revision": "14e6748517f44ac0051e2f9f10f3e5ce4c38e093",
+      "revision": "fcadff024994527322fdd3de7c59cf05a818b3b7",
       "keys": [
         {
           "locales": [
@@ -5938,7 +5938,7 @@
       ]
     },
     "database": {
-      "revision": "72933fc109484ea20a20a84cf415c4f9f5a2cf46",
+      "revision": "9353a535284203e1e2e493137f3cbd61fab1b6ce",
       "keys": [
         {
           "locales": [
@@ -6974,7 +6974,7 @@
       ]
     },
     "forms": {
-      "revision": "eb283c993e94c1e7d218322de5ac5486c5afff8d",
+      "revision": "19a704fb9d81a7a907805764dd74da62fa672a93",
       "keys": [
         {
           "locales": [
@@ -7879,13 +7879,21 @@
             "Ask people about a product before you make it: what they use now, what annoys them and what a better one is worth.",
             "What people use today",
             "What a fair price is",
-            "Start from nothing"
+            "Start from nothing",
+            "Save responses as CSV…",
+            "Everything you need to know about someone who applies",
+            "Ask for time off, with dates and a reason",
+            "What is broken, where, and how urgent it is",
+            "Who can help, when, and with what",
+            "How your guests liked the day",
+            "Who needs what, on which day and for how long",
+            "What people buy, why, and what they would pay"
           ]
         }
       ]
     },
     "lists": {
-      "revision": "fa641941ac80a2763d2de0ce3e4ac2fc7634d77a",
+      "revision": "00bb48e03f01a5b130dc342219863b91d2f5e5aa",
       "keys": [
         {
           "locales": [
@@ -8599,13 +8607,18 @@
             "What needs attention stands out",
             "Start your first list",
             "Create a list for projects, stock, contacts or anything you need to track.",
-            "Start from a file"
+            "Start from a file",
+            "Save this list as CSV…",
+            "Dishes you want to cook again, with time, people and stars.",
+            "What to give, to whom and by when.",
+            "Who visits, whom they see, and when they come and go.",
+            "What you own together, where it is and who looks after it."
           ]
         }
       ]
     },
     "planner": {
-      "revision": "36bf8c430a1c6290148ffd325ea538eecf81611e",
+      "revision": "faf288573526d6f5fb3e3ba2407460557e9b9151",
       "keys": [
         {
           "locales": [
@@ -9328,7 +9341,7 @@
       ]
     },
     "to-do": {
-      "revision": "9c895dffb1cccf9a63e4ac19e5094bb6613d9205",
+      "revision": "c11374f75576bb5fd15640aa89ebe73f827061ee",
       "keys": [
         {
           "locales": [
@@ -10102,7 +10115,7 @@
       ]
     },
     "workspace": {
-      "revision": "5a3b99146ecbf19c6af3e26d6909b4401d3b31ed",
+      "revision": "0a922249b5e691688f8595db9e762940cb2d9bde",
       "keys": [
         {
           "locales": [
