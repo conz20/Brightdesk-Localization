@@ -15,22 +15,22 @@ The automatic checks prove that nothing is missing, empty or damaged compared wi
 
 | Language | Code | Menu entries | Window words | Same as English | Review |
 | --- | --- | ---: | ---: | ---: | --- |
-| Arabic | ar-SA | 153 | 3000 | 1 | Needs review |
-| German (Germany) | de-DE | 487 | 3000 | 48 | Needs review |
+| Arabic | ar-SA | 153 | 3759 | 1 | Needs review |
+| German (Germany) | de-DE | 487 | 3759 | 51 | Needs review |
 | English (Australia) | en-AU | 506 | Source | – | Source language |
-| Spanish (Spain) | es-ES | 487 | 3000 | 21 | Needs review |
-| French (France) | fr-FR | 487 | 3000 | 73 | Needs review |
-| Hindi | hi-IN | 153 | 3000 | 1 | Needs review |
-| Indonesian | id-ID | 153 | 3000 | 41 | Needs review |
-| Italian | it-IT | 153 | 3000 | 27 | Needs review |
-| Japanese | ja-JP | 153 | 3000 | 1 | Needs review |
-| Korean | ko-KR | 153 | 3000 | 0 | Needs review |
-| Portuguese (Brazil) | pt-BR | 153 | 3000 | 31 | Needs review |
-| Russian | ru-RU | 153 | 3000 | 0 | Needs review |
-| Turkish | tr-TR | 153 | 3000 | 9 | Needs review |
-| Vietnamese | vi-VN | 153 | 3000 | 7 | Needs review |
-| Chinese (Simplified) | zh-CN | 153 | 3000 | 0 | Needs review |
-| Chinese (Traditional) | zh-TW | 153 | 3000 | 0 | Needs review |
+| Spanish (Spain) | es-ES | 487 | 3759 | 21 | Needs review |
+| French (France) | fr-FR | 487 | 3759 | 76 | Needs review |
+| Hindi | hi-IN | 153 | 3759 | 1 | Needs review |
+| Indonesian | id-ID | 153 | 3759 | 43 | Needs review |
+| Italian | it-IT | 153 | 3759 | 30 | Needs review |
+| Japanese | ja-JP | 153 | 3759 | 1 | Needs review |
+| Korean | ko-KR | 153 | 3759 | 0 | Needs review |
+| Portuguese (Brazil) | pt-BR | 153 | 3759 | 35 | Needs review |
+| Russian | ru-RU | 153 | 3759 | 0 | Needs review |
+| Turkish | tr-TR | 153 | 3759 | 9 | Needs review |
+| Vietnamese | vi-VN | 153 | 3759 | 7 | Needs review |
+| Chinese (Simplified) | zh-CN | 153 | 3759 | 0 | Needs review |
+| Chinese (Traditional) | zh-TW | 153 | 3759 | 0 | Needs review |
 
 ## English wording that differs between apps
 
@@ -44,28 +44,28 @@ Some differences are deliberate, because the Suite does a different job from the
 | `apps.slidesDescription` | Build and present a set of slides. | Build, design and present slide decks. (suite) |
 | `apps.slidesSubtitle` | Presentations | Presentations and slides (suite) |
 | `common.updateActionFailed` | The update action could not be completed. | Could not download the update: (lists) |
-| `common.updateChecking` | Checking for Brightdesk updates… | Checking for Brightdesk and app updates… (suite, pages)<br>Checking for Brightdesk Lists updates… (lists) |
+| `common.updateChecking` | Checking for Brightdesk updates… | Checking for Brightdesk and app updates… (suite)<br>Checking for Brightdesk Lists updates… (lists) |
 | `common.updateDownloadStarting` | Starting download… | Downloading update… (lists) |
 | `common.updateInstall` | Install update | Restart to install (lists) |
 | `language.allInstalled` | All language packs in this catalogue are installed. | All languages are installed. (suite) |
-| `language.backToApps` | Back to products | Back to apps (suite, pages) |
+| `language.backToApps` | Back to products | Back to apps (suite) |
 | `language.description` | Install language packs to change Brightdesk’s menus and tools. Choose a separate proofing language for spelling in your documents. | Choose the language of the Suite. Choose a separate proofing language for spelling in your documents. (suite) |
 | `language.packInstalled` | Language pack installed. | Language installed. (suite) |
 | `language.proofingUnavailable` | This language pack is installed, but a matching spelling dictionary is not available in this build. The editor language tag will still be set. | There is no spelling dictionary for this language in this version yet. (suite) |
 | `manager.chooseDesc` | Select the tools you want in your workspace. You can change this selection later. | Choose the applications you want available on this computer. You can change this selection later. (suite) |
-| `manager.chooseTitle` | Choose the products you need | Choose the apps you need (suite, pages) |
-| `manager.eyebrow` | BRIGHTDESK PRODUCT CENTRE | MY APPS (suite)<br>BRIGHTDESK APP CENTRE (pages) |
+| `manager.chooseTitle` | Choose the products you need | Choose the apps you need (suite) |
+| `manager.eyebrow` | BRIGHTDESK PRODUCT CENTRE | MY APPS (suite) |
 | `manager.inWorkspace` | In your workspace | In your Suite (suite) |
-| `manager.includeApp` | Include this product | Include this app (suite, pages) |
+| `manager.includeApp` | Include this product | Include this app (suite) |
 | `manager.install` | Install | Add to Suite (suite) |
-| `manager.installSelected` | Add selected products | Add selected apps (suite)<br>Install selected apps (pages) |
+| `manager.installSelected` | Add selected products | Add selected apps (suite) |
 | `manager.manageDesc` | Add or remove tools from your Brightdesk workspace. Your files remain saved on this device. | Manage the applications available on this computer. Your files remain saved on this device. (suite) |
-| `manager.manageTitle` | Manage your products | Manage your apps (suite, pages) |
+| `manager.manageTitle` | Manage your products | Manage your apps (suite) |
 | `manager.notInstalled` | Not installed | Available to add (suite) |
-| `manager.note` | All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe. | All application files are included with Brightdesk, so setup works offline. Making an application available does not require an online account. Removing a product from Brightdesk does not delete its documents from this computer. (suite)<br>App modules are included in the Brightdesk installer, so setup works offline. Choosing an app activates it in your workspace; removing it hides the app but keeps its documents safe. (pages) |
+| `manager.note` | All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe. | All application files are included with Brightdesk, so setup works offline. Making an application available does not require an online account. Removing a product from Brightdesk does not delete its documents from this computer. (suite) |
 | `manager.remove` | Remove | Remove from Suite (suite) |
-| `sidebar.getApps` | Get products | Get apps (suite, pages) |
-| `sidebar.yourApps` | YOUR PRODUCTS | SWITCH PRODUCT (suite)<br>YOUR APPS (pages) |
+| `sidebar.getApps` | Get products | Get apps (suite) |
+| `sidebar.yourApps` | YOUR PRODUCTS | SWITCH PRODUCT (suite) |
 
 ## Window words translated differently between apps
 
@@ -108,13 +108,13 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | App | Commit |
 | --- | --- |
 | suite | `8dbaee07aa8f3f6df2e490c4563848be112ab5da` |
-| pages | `8470462a29b74ba10985a812fc8a59658404f021` |
-| sheets | `ae123c5979b5597bda374d96a3ca1f6e55c62e99` |
-| decks | `bd88c4637a5f5c5744d52c8046e6ff70d6c9a043` |
-| notes | `576d15fad59e4385c61e62702a949c7c33d666b3` |
-| database | `38eacd8514a746dc8f694bbad72205196455ac91` |
-| forms | `3148bf0114a614e10f2e4845375d99c17270aa6c` |
-| lists | `3ea3c73a67f1f76cc51c1caf4fd146845a14b30b` |
-| planner | `6e3e860c97468996f0642094be5846b52f2ff33a` |
-| to-do | `026cb9c1a2722f85a29489c5557fea00df13bb9a` |
-| workspace | `87b09cbd215ae182111c0fab6f77060b2cc13332` |
+| pages | `192c4929122db0c14f61e4cb9f9c68775c07006d` |
+| sheets | `afaf645938e113e5d07649e11333f926ef8f4c8a` |
+| decks | `bb53d220de89b5df8d11935f5f71c390be6c6510` |
+| notes | `14e6748517f44ac0051e2f9f10f3e5ce4c38e093` |
+| database | `72933fc109484ea20a20a84cf415c4f9f5a2cf46` |
+| forms | `eb283c993e94c1e7d218322de5ac5486c5afff8d` |
+| lists | `fa641941ac80a2763d2de0ce3e4ac2fc7634d77a` |
+| planner | `36bf8c430a1c6290148ffd325ea538eecf81611e` |
+| to-do | `9c895dffb1cccf9a63e4ac19e5094bb6613d9205` |
+| workspace | `5a3b99146ecbf19c6af3e26d6909b4401d3b31ed` |

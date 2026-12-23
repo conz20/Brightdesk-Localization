@@ -163,7 +163,6 @@
       "shared": "Checking for Brightdesk updates…",
       "products": {
         "suite": "Checking for Brightdesk and app updates…",
-        "pages": "Checking for Brightdesk and app updates…",
         "lists": "Checking for Brightdesk Lists updates…"
       }
     },
@@ -231,8 +230,7 @@
     "language.backToApps": {
       "shared": "Back to products",
       "products": {
-        "suite": "Back to apps",
-        "pages": "Back to apps"
+        "suite": "Back to apps"
       }
     },
     "language.default": "Default",
@@ -285,16 +283,14 @@
     "manager.chooseTitle": {
       "shared": "Choose the products you need",
       "products": {
-        "suite": "Choose the apps you need",
-        "pages": "Choose the apps you need"
+        "suite": "Choose the apps you need"
       }
     },
     "manager.done": "Done",
     "manager.eyebrow": {
       "shared": "BRIGHTDESK PRODUCT CENTRE",
       "products": {
-        "suite": "MY APPS",
-        "pages": "BRIGHTDESK APP CENTRE"
+        "suite": "MY APPS"
       }
     },
     "manager.inWorkspace": {
@@ -306,8 +302,7 @@
     "manager.includeApp": {
       "shared": "Include this product",
       "products": {
-        "suite": "Include this app",
-        "pages": "Include this app"
+        "suite": "Include this app"
       }
     },
     "manager.install": {
@@ -319,8 +314,7 @@
     "manager.installSelected": {
       "shared": "Add selected products",
       "products": {
-        "suite": "Add selected apps",
-        "pages": "Install selected apps"
+        "suite": "Add selected apps"
       }
     },
     "manager.manageDesc": {
@@ -332,8 +326,7 @@
     "manager.manageTitle": {
       "shared": "Manage your products",
       "products": {
-        "suite": "Manage your apps",
-        "pages": "Manage your apps"
+        "suite": "Manage your apps"
       }
     },
     "manager.notInstalled": {
@@ -345,8 +338,7 @@
     "manager.note": {
       "shared": "All product features are included in the Brightdesk installer, so setup works offline. Adding a product makes it available in your workspace; removing it hides the product but keeps its documents safe.",
       "products": {
-        "suite": "All application files are included with Brightdesk, so setup works offline. Making an application available does not require an online account. Removing a product from Brightdesk does not delete its documents from this computer.",
-        "pages": "App modules are included in the Brightdesk installer, so setup works offline. Choosing an app activates it in your workspace; removing it hides the app but keeps its documents safe."
+        "suite": "All application files are included with Brightdesk, so setup works offline. Making an application available does not require an online account. Removing a product from Brightdesk does not delete its documents from this computer."
       }
     },
     "manager.remove": {
@@ -608,8 +600,7 @@
     "sidebar.getApps": {
       "shared": "Get products",
       "products": {
-        "suite": "Get apps",
-        "pages": "Get apps"
+        "suite": "Get apps"
       }
     },
     "sidebar.home": "Home",
@@ -625,8 +616,7 @@
     "sidebar.yourApps": {
       "shared": "YOUR PRODUCTS",
       "products": {
-        "suite": "SWITCH PRODUCT",
-        "pages": "YOUR APPS"
+        "suite": "SWITCH PRODUCT"
       }
     },
     "slides.addSlide": "Add slide",
