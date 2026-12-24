@@ -15,22 +15,22 @@ The automatic checks prove that nothing is missing, empty or damaged compared wi
 
 | Language | Code | Menu entries | Window words | Same as English | Review |
 | --- | --- | ---: | ---: | ---: | --- |
-| Arabic | ar-SA | 153 | 3772 | 1 | Needs review |
-| German (Germany) | de-DE | 487 | 3772 | 51 | Needs review |
+| Arabic | ar-SA | 153 | 4402 | 2 | Needs review |
+| German (Germany) | de-DE | 487 | 4402 | 66 | Needs review |
 | English (Australia) | en-AU | 506 | Source | – | Source language |
-| Spanish (Spain) | es-ES | 487 | 3772 | 21 | Needs review |
-| French (France) | fr-FR | 487 | 3772 | 76 | Needs review |
-| Hindi | hi-IN | 153 | 3772 | 1 | Needs review |
-| Indonesian | id-ID | 153 | 3772 | 43 | Needs review |
-| Italian | it-IT | 153 | 3772 | 30 | Needs review |
-| Japanese | ja-JP | 153 | 3772 | 1 | Needs review |
-| Korean | ko-KR | 153 | 3772 | 0 | Needs review |
-| Portuguese (Brazil) | pt-BR | 153 | 3772 | 35 | Needs review |
-| Russian | ru-RU | 153 | 3772 | 0 | Needs review |
-| Turkish | tr-TR | 153 | 3772 | 9 | Needs review |
-| Vietnamese | vi-VN | 153 | 3772 | 7 | Needs review |
-| Chinese (Simplified) | zh-CN | 153 | 3772 | 0 | Needs review |
-| Chinese (Traditional) | zh-TW | 153 | 3772 | 0 | Needs review |
+| Spanish (Spain) | es-ES | 487 | 4402 | 25 | Needs review |
+| French (France) | fr-FR | 487 | 4402 | 100 | Needs review |
+| Hindi | hi-IN | 153 | 4402 | 2 | Needs review |
+| Indonesian | id-ID | 153 | 4402 | 57 | Needs review |
+| Italian | it-IT | 153 | 4402 | 35 | Needs review |
+| Japanese | ja-JP | 153 | 4402 | 2 | Needs review |
+| Korean | ko-KR | 153 | 4402 | 1 | Needs review |
+| Portuguese (Brazil) | pt-BR | 153 | 4402 | 46 | Needs review |
+| Russian | ru-RU | 153 | 4402 | 1 | Needs review |
+| Turkish | tr-TR | 153 | 4402 | 12 | Needs review |
+| Vietnamese | vi-VN | 153 | 4402 | 9 | Needs review |
+| Chinese (Simplified) | zh-CN | 153 | 4402 | 1 | Needs review |
+| Chinese (Traditional) | zh-TW | 153 | 4402 | 1 | Needs review |
 
 ## English wording that differs between apps
 
@@ -74,33 +74,80 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | English | Languages |
 | --- | --- |
 | Accessibility | hi-IN, ru-RU |
+| All | ko-KR, pt-BR |
 | Bullets | id-ID |
+| Change the icon | fr-FR, vi-VN |
+| Charts | ar-SA, id-ID |
 | Choose the colour | ar-SA, de-DE |
+| Circle | vi-VN |
+| Clear | de-DE |
+| Data | ar-SA |
+| Database | ar-SA, id-ID |
+| Decision | ja-JP, ko-KR, zh-CN, zh-TW |
 | Decrease indent | ko-KR |
+| Diamond | hi-IN |
+| Display and spelling languages | es-ES, ja-JP, ko-KR, ru-RU, tr-TR, zh-CN, zh-TW |
+| Done | hi-IN, tr-TR, zh-CN, zh-TW |
 | Email text | ar-SA, de-DE, es-ES, fr-FR, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | Equation | ru-RU |
+| Eraser | hi-IN |
 | Every day | de-DE, es-ES, fr-FR, id-ID, pt-BR, zh-CN, zh-TW |
 | File with a password | de-DE, zh-CN, zh-TW |
 | Filter | de-DE, es-ES, it-IT, pt-BR, tr-TR, vi-VN |
+| Fit | de-DE, ja-JP, ru-RU, vi-VN, zh-CN, zh-TW |
+| Food | ar-SA, fr-FR, tr-TR |
+| Funnel | ar-SA, ko-KR |
 | Glow | it-IT |
+| Health | ar-SA |
+| Heart | zh-CN, zh-TW |
 | Increase indent | ko-KR |
+| Indigo | ja-JP, ko-KR, tr-TR |
 | Keyboard shortcuts | de-DE, it-IT, ko-KR, zh-CN |
+| Kind | fr-FR, ru-RU |
 | Line | ar-SA, fr-FR, ja-JP, ko-KR, ru-RU, vi-VN, zh-CN, zh-TW |
+| Lock | ko-KR, ru-RU |
+| Looks for a newer version | zh-CN, zh-TW |
+| Marker | ar-SA, es-ES, fr-FR, it-IT, pt-BR, tr-TR, vi-VN |
+| Media | ar-SA, it-IT, vi-VN |
+| Merge | de-DE, hi-IN, id-ID, ja-JP, ru-RU |
+| Moderate margins | ar-SA, de-DE, ko-KR, vi-VN, zh-TW |
+| More than 5,000 free icons that work offline | ar-SA, fr-FR, hi-IN, id-ID, ko-KR, ru-RU, tr-TR, vi-VN |
 | Move down | id-ID, ja-JP, vi-VN |
 | Move up | id-ID, ja-JP, vi-VN |
+| Narrow margins | de-DE |
 | New page | es-ES |
+| Normal margins | de-DE, ko-KR |
+| Note | ja-JP, ko-KR, ru-RU, zh-CN, zh-TW |
 | Numbering | ar-SA, it-IT |
 | Outline | ar-SA, pt-BR, tr-TR, vi-VN |
 | Page {page} of {pages} | ar-SA, hi-IN, ko-KR |
+| Pen | hi-IN, zh-CN |
 | Preview | pt-BR, ru-RU |
 | Ready | ko-KR |
 | Record | ar-SA, de-DE, es-ES, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, tr-TR, vi-VN, zh-CN, zh-TW |
+| Rectangle | ja-JP |
 | Rename | ar-SA |
 | Restore | fr-FR, ja-JP, zh-CN |
+| Ribbon commands | de-DE, hi-IN, vi-VN |
+| Save a PDF, then drag it into the message | de-DE, es-ES, fr-FR, id-ID, it-IT, ja-JP, ko-KR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
+| Saving | de-DE |
 | Shadow | vi-VN |
+| Show {name} list | ar-SA, de-DE, es-ES, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
+| Sort | pt-BR |
+| Source | ja-JP, ko-KR, zh-CN |
 | Speak and Brightdesk types it, on this computer and without the internet | ar-SA, de-DE, hi-IN, id-ID, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | Spell check | ar-SA, de-DE, es-ES, fr-FR, id-ID, it-IT, pt-BR, ru-RU, vi-VN |
+| Sport | ar-SA, hi-IN, ko-KR |
+| Start up | de-DE, es-ES, hi-IN, id-ID, ja-JP, ko-KR, vi-VN |
 | Strikethrough | hi-IN |
+| Sum | ar-SA, ja-JP, ko-KR |
+| Sun | ar-SA, ja-JP, ko-KR, zh-CN, zh-TW |
+| Sunrise | ar-SA, fr-FR, ko-KR |
+| The words go into the message | ar-SA, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
+| Timeline | ar-SA, es-ES, zh-CN, zh-TW |
+| Wide margins | de-DE |
+| Words | ar-SA, de-DE, es-ES, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
+| Your own email program opens with a new message. You choose who it goes to and press Send. | ar-SA, de-DE, es-ES, fr-FR, hi-IN, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | {count} pages | ar-SA, de-DE, es-ES, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, tr-TR, vi-VN, zh-CN, zh-TW |
 
 ## Where the wording came from
@@ -108,13 +155,13 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | App | Commit |
 | --- | --- |
 | suite | `cd16fbbc9e324c81a295a0c18d666018ea8bd97d` |
-| pages | `835a467f1f721c215f11e6ec4200d0361cf2a070` |
-| sheets | `f513ebb7252c5b71b07dca54208583b165408124` |
-| decks | `aae8b8aa65104b0f5b22d67438ad3046c477578c` |
-| notes | `fcadff024994527322fdd3de7c59cf05a818b3b7` |
-| database | `9353a535284203e1e2e493137f3cbd61fab1b6ce` |
-| forms | `19a704fb9d81a7a907805764dd74da62fa672a93` |
-| lists | `00bb48e03f01a5b130dc342219863b91d2f5e5aa` |
-| planner | `faf288573526d6f5fb3e3ba2407460557e9b9151` |
-| to-do | `c11374f75576bb5fd15640aa89ebe73f827061ee` |
-| workspace | `0a922249b5e691688f8595db9e762940cb2d9bde` |
+| pages | `1dd16edac511a8a01905dbf985f99abfdce09629` |
+| sheets | `b911c3d55cf9d12669b5daac658621b3b7b9d80a` |
+| decks | `1012c818afd4bd84e282e3bc44993dfd47280b9c` |
+| notes | `1226e290e1f1448b286c28a65ef9fc6083e62934` |
+| database | `4b77ad0268a3238047ed4b0656ece5c98cb0ed1f` |
+| forms | `3a931b9ece56dbcb9dd15dd9808135197a3d19d4` |
+| lists | `73b893125218f900dde710251301e7476f87f870` |
+| planner | `29c7930e1411ced3ffc06ae5e520937e2c5f5340` |
+| to-do | `e9927496578ce819cd6b98b173b552649402ac4f` |
+| workspace | `a982eb3cfbc7c797f1e2cbf6f9e7d85d22bcde31` |
