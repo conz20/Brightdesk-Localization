@@ -7,7 +7,7 @@ For the portfolio-level division of responsibility around local media, backgroun
 
 Shared translations, language resources, spelling dictionaries and regional formatting for the ten approved Brightdesk products.
 
-> **Reviewed: 22 December 2026.** The interface wording that the Suite and all ten products use, in 16 languages, is held in `catalogue/interface`. None of the 15 translations has a recorded review by a speaker of the language, and the products still use their own copies. The 92-entry dictionary metadata catalogue and signed resource-download foundation are on `main`. The private English (Australia) candidate-archive builder was merged in PR #7 on 12 November 2026; the archive remains candidate-only and non-installable. No distributable dictionary pack, approved production signing key, public resource release or ten-product product integration is verified. The shared translation-catalogue schema, source-only English common catalogue and offline resolver were merged to `main` in PR #8 on 14 November 2026. That separate shared-message catalogue now has unreviewed translations in the same 15 languages. The resolver keeps showing English until a speaker marks them reviewed, and no product uses it yet.
+> **Reviewed: 22 December 2026.** The interface wording that the Suite and all ten products use is held in `catalogue/interface`, in 34 languages for the ten products and 16 for the Suite's own screens. None of the 33 translations has a recorded review by a speaker of the language, and the products still use their own copies. The 92-entry dictionary metadata catalogue and signed resource-download foundation are on `main`. The private English (Australia) candidate-archive builder was merged in PR #7 on 12 November 2026; the archive remains candidate-only and non-installable. No distributable dictionary pack, approved production signing key, public resource release or ten-product product integration is verified. The shared translation-catalogue schema, source-only English common catalogue and offline resolver were merged to `main` in PR #8 on 14 November 2026. That separate shared-message catalogue now has unreviewed translations in the same 33 languages. The resolver keeps showing English until a speaker marks them reviewed, and no product uses it yet.
 
 ## Scope
 
@@ -26,7 +26,7 @@ This repository is shared engineering infrastructure for exactly these ten custo
 
 It is not an eleventh customer application.
 
-## Interface wording in 16 languages
+## Interface wording in 34 languages
 
 - `catalogue/interface/words` has one file per language, combining the wording of the Suite and the ten products. Wording that differs between products is kept.
 - `catalogue/interface/index.json` records which product uses each entry and the exact commit it came from.
