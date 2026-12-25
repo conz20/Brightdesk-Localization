@@ -3,16 +3,80 @@
   "locale": "he-IL",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "הסתר מ\"החלפת מוצר\"",
+    "action.install": "התקנה",
+    "action.open": "פתיחה",
+    "action.show": "הצג ב\"החלפת מוצר\"",
+    "action.uninstall": "הסרת התקנה",
+    "action.update": "עדכון",
+    "appearance.dark": "כהה",
+    "appearance.description": "בחרו את מראה החבילה. הדבר אינו משנה את היישומים או המסמכים שלכם.",
+    "appearance.light": "בהיר",
+    "appearance.system": "התאמה למחשב שלי",
+    "appearance.title": "מראה",
+    "apps.databaseDescription": "צרו טבלאות מקומיות, הגדירו שדות, נהלו רשומות וייצאו נתונים.",
+    "apps.databaseSubtitle": "טבלאות ומסדי נתונים",
+    "apps.formsDescription": "צרו טפסים, סקרים ובחנים ואספו תגובות באופן מקומי.",
+    "apps.formsSubtitle": "טפסים, סקרים ובחנים",
+    "apps.listsDescription": "עקבו אחר פרויקטים, מלאי, אנשי קשר ורשומות מותאמות אישית.",
+    "apps.listsSubtitle": "רשימות מובנות ומעקב",
+    "apps.loopDescription": "רכזו פתקים, רשימות תיוג וחומרי פרויקט בסביבת עבודה מקומית אחת.",
+    "apps.loopSubtitle": "סביבות עבודה לפרויקטים",
     "apps.notes": "הערות",
-    "apps.notesDescription": "רושמים תזכורות, רשימות ומחשבות מהיומיום.",
-    "apps.notesSubtitle": "הערות ורעיונות מהירים",
+    "apps.notesDescription": {
+      "shared": "רושמים תזכורות, רשימות ומחשבות מהיומיום.",
+      "products": {
+        "suite": "רשמו פתקים, דפים, מקטעים, רשימות ורעיונות."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "הערות ורעיונות מהירים",
+      "products": {
+        "suite": "פתקים ומחברות"
+      }
+    },
     "apps.pages": "עמודים",
     "apps.pagesDescription": "יוצרים מכתבים, דוחות ומסמכים מעוצבים.",
     "apps.pagesSubtitle": "מסמכים וכתיבה",
-    "apps.sheetsDescription": "עבודה עם טבלאות, חישובים ונוסחאות נפוצות.",
+    "apps.plannerDescription": "ארגנו משימות לפי תוכניות, קבוצות, עדיפויות ותצוגות התקדמות.",
+    "apps.plannerSubtitle": "תוכניות ומשימות",
+    "apps.sheetsDescription": {
+      "shared": "עבודה עם טבלאות, חישובים ונוסחאות נפוצות.",
+      "products": {
+        "suite": "עבדו עם טבלאות, חישובים, נוסחאות ונתונים."
+      }
+    },
     "apps.sheetsSubtitle": "גיליונות אלקטרוניים ונתונים",
-    "apps.slidesDescription": "בונים ומציגים ערכת שקופיות.",
-    "apps.slidesSubtitle": "מצגות",
+    "apps.slidesDescription": {
+      "shared": "בונים ומציגים ערכת שקופיות.",
+      "products": {
+        "suite": "בנו, עצבו והציגו מצגות שקופיות."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "מצגות",
+      "products": {
+        "suite": "מצגות ושקופיות"
+      }
+    },
+    "apps.todoDescription": "נהלו משימות אישיות, תאריכי יעד ועדיפויות יומיות.",
+    "apps.todoSubtitle": "משימות אישיות",
+    "bell.autoDescription": "החבילה מורידה את העדכונים שלה, מודיעה לכם כשעדכון מוכן ומתקינה אותו כשאתם סוגרים את החבילה. היישומים האחרים שלכם תמיד שואלים אתכם קודם.",
+    "bell.automatic": "אוטומטי",
+    "bell.check": "בדוק עדכונים עכשיו",
+    "bell.checking": "בודק עדכונים…",
+    "bell.clear": "נקה הכול",
+    "bell.empty": "אין עדיין התראות.",
+    "bell.failed": "לא ניתן היה לבדוק חלק מהעדכונים. בדקו את חיבור האינטרנט ונסו שוב.",
+    "bell.manual": "ידני",
+    "bell.manualDescription": "נודיע לכם כשעדכון מוכן. דבר לא ישתנה עד שתבחרו \"עדכן\".",
+    "bell.none": "אין עדכונים חדשים.",
+    "bell.title": "התראות",
+    "bell.updates": "עדכונים",
+    "card.more": "אפשרויות נוספות עבור {name}",
+    "card.newer": "{version} זמינה",
+    "card.version": "גרסה {version}",
+    "card.working": "עובד…",
     "common.alignLeft": "יישור לשמאל",
     "common.alignRight": "יישור לימין",
     "common.bold": "מודגש",
@@ -43,25 +107,81 @@
     "common.zoom": "זום",
     "common.zoomIn": "הגדלת התצוגה",
     "common.zoomOut": "הקטנת התצוגה",
-    "language.allInstalled": "כל חבילות השפה בקטלוג זה מותקנות.",
+    "dictionary.available": "מילוני איות מתוכננים",
+    "dictionary.count": "מוצגים {shown} מתוך {total}. חפשו כדי למצוא עוד.",
+    "dictionary.installed": "מילוני איות מותקנים",
+    "dictionary.intro": "אלה השפות המתוכננות לבדיקת איות. עדיין לא ניתן להוריד אותן.",
+    "dictionary.later": "בקרוב",
+    "dictionary.licence": "רישיון: {licence}",
+    "dictionary.noMatch": "אין מילונים התואמים לחיפוש זה.",
+    "dictionary.protected": "המילונים מוגנים: לא ניתן לערוך, להחליף או להסיר את המילים, הרישיונות, פרטי המקור והקרדיטים של המחברים שלהם.",
+    "dictionary.search": "חיפוש שפה",
+    "dictionary.title": "מילוני איות",
+    "files.empty": "אין כאן עדיין דבר. כשתשנו משהו ביישום Brightdesk, הוא יופיע כאן.",
+    "files.justNow": "הרגע",
+    "files.missing": "לא ניתן למצוא את \"{title}\". ייתכן שנמחק ב-{name}.",
+    "files.notInstalled": "{name} אינו מותקן",
+    "files.recentDescription": "מה ששיניתם לאחרונה מופיע למעלה. לחצו עליו כדי לפתוח את היישום שלו.",
+    "files.recentTitle": "עבודה אחרונה",
+    "footer.independent": "תוכנה עצמאית · ללא קשר ל-Microsoft",
+    "home.productsDescription": "עשרה כלים ממוקדים, המחוברים בחוויית Brightdesk אחת.",
+    "home.productsTitle": "המוצרים שלך",
+    "home.title": "היישומים שלך",
+    "installed.description": "היישומים שבהם אתם משתמשים כעת מופיעים ראשונים. כדי להוסיף יישום נוסף, עברו לדף הבית.",
+    "installed.none": "עדיין לא הותקנו יישומי Brightdesk במחשב זה.",
+    "installed.note": "כל יישום הוא תוכנה נפרדת עם מתקין, קבצים ועדכונים משלה. החבילה פותחת, מעדכנת ומסירה אותם. הסרת יישום שומרת על המסמכים שלכם.",
+    "installed.seeAll": "הצג את כל היישומים",
+    "installed.title": "היישומים המותקנים שלך",
+    "language.allInstalled": {
+      "shared": "כל חבילות השפה בקטלוג זה מותקנות.",
+      "products": {
+        "suite": "כל השפות מותקנות."
+      }
+    },
     "language.availableTitle": "חבילות שפה זמינות",
-    "language.backToApps": "חזרה למוצרים",
-    "language.description": "התקינו חבילות שפה כדי לשנות את התפריטים והכלים של Brightdesk. אפשר לבחור שפת הגהה נפרדת לבדיקת האיות במסמכים.",
+    "language.backToApps": {
+      "shared": "חזרה למוצרים",
+      "products": {
+        "suite": "חזרה ליישומים"
+      }
+    },
+    "language.defaultProtected": "ברירת מחדל · מוגן",
+    "language.description": {
+      "shared": "התקינו חבילות שפה כדי לשנות את התפריטים והכלים של Brightdesk. אפשר לבחור שפת הגהה נפרדת לבדיקת האיות במסמכים.",
+      "products": {
+        "suite": "בחרו את שפת החבילה. בחרו שפת הגהה נפרדת לבדיקת האיות במסמכים שלכם."
+      }
+    },
     "language.displayDescription": "משנה את השפה של התפריטים, הלחצנים והכלים של Brightdesk. השינויים חלים מיד.",
     "language.displayTitle": "שפת תצוגה",
     "language.install": "התקנה",
     "language.installed": "מותקן",
     "language.installedTitle": "חבילות שפה מותקנות",
-    "language.packInstalled": "חבילת השפה הותקנה.",
+    "language.packInstalled": {
+      "shared": "חבילת השפה הותקנה.",
+      "products": {
+        "suite": "השפה הותקנה."
+      }
+    },
     "language.proofingDescription": "קביעת השפה לבדיקת איות בזמן הכתיבה. הגדרה זו נפרדת משפת התצוגה.",
     "language.proofingNative": "macOS משתמש בשפות האיות שהוגדרו בהגדרות macOS.",
     "language.proofingSupported": "מילון האיות שנבחר נתמך בגרסת Brightdesk זו.",
     "language.proofingTitle": "שפת ההגהה",
-    "language.proofingUnavailable": "חבילת שפה זו מותקנת, אך בגרסה זו אין מילון איות מתאים. תג השפה של העורך עדיין יוגדר.",
+    "language.proofingUnavailable": {
+      "shared": "חבילת שפה זו מותקנת, אך בגרסה זו אין מילון איות מתאים. תג השפה של העורך עדיין יוגדר.",
+      "products": {
+        "suite": "בגרסה זו עדיין אין מילון איות לשפה זו."
+      }
+    },
+    "language.protected": "מותקן · מוגן",
     "language.restartNotNeeded": "אין צורך בהפעלה מחדש. שפת התצוגה מתחלפת מיד.",
     "language.selectDisplay": "בחירת שפת תצוגה",
     "language.selectProofing": "בחירת שפת הגהה",
     "language.title": "הגדרות שפה",
+    "manager.done": "בוצע",
+    "result.latest": "גרסה {version} היא העדכנית ביותר.",
+    "result.opened": "גרסה {version} פתוחה בדפדפן שלכם. הורידו אותה והפעילו את המתקין.",
+    "result.unreleased": "{name} עדיין לא שוחרר, ולכן אין מה להוריד.",
     "ribbon.design": "עיצוב",
     "ribbon.help": "עזרה",
     "ribbon.home": "בית",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "דיוורים",
     "ribbon.review": "סקירה",
     "ribbon.view": "תצוגה",
+    "settings.title": "הגדרות",
+    "sidebar.applications": "יישומים",
     "sidebar.checkUpdates": "בדיקת עדכונים",
+    "sidebar.files": "קבצים",
+    "sidebar.home": "בית",
     "sidebar.languages": "שפות",
-    "top.savedOnDevice": "נשמר במכשיר זה"
+    "sidebar.voice": "קול",
+    "sidebar.workspace": "סביבת העבודה שלך",
+    "status.checking": "בודק…",
+    "status.installed": "מותקן",
+    "status.missing": "לא מותקן",
+    "status.running": "בשימוש",
+    "top.savedOnDevice": "נשמר במכשיר זה",
+    "uninstall.cancel": "ביטול",
+    "uninstall.detail": "התוכנה הוסרה. הקבצים והמסמכים שלכם נשארים במחשב זה.",
+    "uninstall.question": "להסיר את {name} ממחשב זה?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "נמצא הבדל אחד. אפשר לקבל או לדחות אותו בלשונית סקירה",

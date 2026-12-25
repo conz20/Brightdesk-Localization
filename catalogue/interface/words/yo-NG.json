@@ -3,16 +3,80 @@
   "locale": "yo-NG",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Fi pamọ́ kúrò nínú Yí ọjà padà",
+    "action.install": "Fi sórí ẹ̀rọ",
+    "action.open": "Ṣí",
+    "action.show": "Fi hàn nínú Yí ọjà padà",
+    "action.uninstall": "Yọ kúrò lórí ẹ̀rọ",
+    "action.update": "Ṣàtúnṣe",
+    "appearance.dark": "Dúdú",
+    "appearance.description": "Ẹ yan bí Suite ṣe máa rí. Èyí kò yí àwọn áàpù tàbí ìwé yín padà.",
+    "appearance.light": "Mímọ́lẹ̀",
+    "appearance.system": "Bá kọ̀ǹpútà mi mu",
+    "appearance.title": "Ìrísí",
+    "apps.databaseDescription": "Ẹ ṣẹ̀dá àwọn tábìlì àdúgbò, ṣàlàyé àwọn pápá, ṣàkóso àwọn àkọsílẹ̀ kí ẹ sì kó dátà jáde.",
+    "apps.databaseSubtitle": "Àwọn tábìlì àti ibi ìpamọ́ dátà",
+    "apps.formsDescription": "Ẹ ṣẹ̀dá fọ́ọ̀mù, ìwádìí àti ìdánwò kékeré, kí ẹ sì gba àwọn ìdáhùn sórí kọ̀ǹpútà yín.",
+    "apps.formsSubtitle": "Fọ́ọ̀mù, ìwádìí àti ìdánwò kékeré",
+    "apps.listsDescription": "Ẹ tọpinpin àwọn iṣẹ́ àkànṣe, ọjà ìpamọ́, àwọn olùbásọ̀rọ̀ àti àkọsílẹ̀ àdáni.",
+    "apps.listsSubtitle": "Àwọn àtòkọ tí a ṣètò àti ìtọpinpin",
+    "apps.loopDescription": "Ẹ kó àwọn àkọsílẹ̀, àtòkọ àyẹ̀wò àti ohun èlò iṣẹ́ àkànṣe pọ̀ sí ibi iṣẹ́ àdúgbò kan ṣoṣo.",
+    "apps.loopSubtitle": "Àwọn ibi iṣẹ́ àkànṣe",
     "apps.notes": "Àwọn àkọsílẹ̀",
-    "apps.notesDescription": "Ṣàkọsílẹ̀ àwọn ìránnilétí, àkójọ àti èrò ojoojúmọ́.",
-    "apps.notesSubtitle": "Àkọsílẹ̀ kíákíá àti èrò",
+    "apps.notesDescription": {
+      "shared": "Ṣàkọsílẹ̀ àwọn ìránnilétí, àkójọ àti èrò ojoojúmọ́.",
+      "products": {
+        "suite": "Ẹ kọ àwọn àkọsílẹ̀, ojú-ìwé, apá, àtòkọ àti èrò sílẹ̀."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Àkọsílẹ̀ kíákíá àti èrò",
+      "products": {
+        "suite": "Àwọn àkọsílẹ̀ àti ìwé àkọsílẹ̀"
+      }
+    },
     "apps.pages": "Àwọn ojú-ewé",
     "apps.pagesDescription": "Ṣẹ̀dá lẹ́tà, ìròyìn àti àkọsílẹ̀ tí a ṣètò.",
     "apps.pagesSubtitle": "Àkọsílẹ̀ àti ìkọ̀wé",
-    "apps.sheetsDescription": "Ṣiṣẹ́ pẹ̀lú tábìlì, ìṣirò àti àwọn àgbékalẹ̀ tó wọ́pọ̀.",
+    "apps.plannerDescription": "Ẹ ṣètò àwọn iṣẹ́ sí àwọn ètò, ẹgbẹ́, ohun pàtàkì àti ìwòye ìlọsíwájú.",
+    "apps.plannerSubtitle": "Àwọn ètò àti iṣẹ́",
+    "apps.sheetsDescription": {
+      "shared": "Ṣiṣẹ́ pẹ̀lú tábìlì, ìṣirò àti àwọn àgbékalẹ̀ tó wọ́pọ̀.",
+      "products": {
+        "suite": "Ẹ ṣiṣẹ́ pẹ̀lú àwọn tábìlì, ìṣirò, fọ́múlà àti dátà."
+      }
+    },
     "apps.sheetsSubtitle": "Àwọn ìwé ìṣirò àti dátà",
-    "apps.slidesDescription": "Kọ́ àkópọ̀ síláìdì kí o sì gbé e kalẹ̀.",
-    "apps.slidesSubtitle": "Àwọn ìgbékalẹ̀",
+    "apps.slidesDescription": {
+      "shared": "Kọ́ àkópọ̀ síláìdì kí o sì gbé e kalẹ̀.",
+      "products": {
+        "suite": "Ẹ kọ́, ṣe àpẹẹrẹ, kí ẹ sì gbé àwọn ìgbéjáde sílàìdì kalẹ̀."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Àwọn ìgbékalẹ̀",
+      "products": {
+        "suite": "Àwọn ìgbéjáde àti sílàìdì"
+      }
+    },
+    "apps.todoDescription": "Ẹ ṣàkóso àwọn iṣẹ́ ti ara ẹni, ọjọ́ ìparí àti àwọn ohun pàtàkì ojoojúmọ́.",
+    "apps.todoSubtitle": "Àwọn iṣẹ́ ti ara ẹni",
+    "bell.autoDescription": "Suite máa ń gba àwọn àfikún tuntun tirẹ̀, ó máa ń sọ fún yín nígbà tí ọ̀kan bá ti ṣetán, ó sì máa ń fi sórí ẹ̀rọ nígbà tí ẹ bá ti Suite. Àwọn áàpù yín mìíràn máa ń kọ́kọ́ bi yín léèrè nígbà gbogbo.",
+    "bell.automatic": "Aládàáṣe",
+    "bell.check": "Ṣàyẹ̀wò fún àwọn àfikún tuntun báyìí",
+    "bell.checking": "A ń wá àwọn ìmúdójúìwọ̀n…",
+    "bell.clear": "Pa gbogbo rẹ̀ rẹ́",
+    "bell.empty": "Kò sí ìfitónilétí kankan síbẹ̀.",
+    "bell.failed": "A kò lè ṣàyẹ̀wò àwọn àfikún tuntun kan. Ẹ ṣàyẹ̀wò ìsopọ̀ íńtánẹ́ẹ̀tì yín kí ẹ sì tún gbìyànjú.",
+    "bell.manual": "Pẹ̀lú ọwọ́",
+    "bell.manualDescription": "A máa ń sọ fún yín nígbà tí àfikún tuntun bá ṣetán. Kò sí ohun tí yóò yípadà títí ẹ ó fi yan Ṣe àfikún tuntun.",
+    "bell.none": "Kò sí àfikún tuntun kankan.",
+    "bell.title": "Àwọn ìfitónilétí",
+    "bell.updates": "Àwọn àfikún tuntun",
+    "card.more": "Àwọn àṣàyàn míì fún {name}",
+    "card.newer": "{version} ti wà",
+    "card.version": "Ẹ̀yà {version}",
+    "card.working": "Ó ń ṣiṣẹ́…",
     "common.alignLeft": "Tò sí òsì",
     "common.alignRight": "Tò sí ọ̀tún",
     "common.bold": "Kíkì",
@@ -43,25 +107,81 @@
     "common.zoom": "Ìsúnmọ́",
     "common.zoomIn": "Fà súnmọ́",
     "common.zoomOut": "Sún jìnnà",
-    "language.allInstalled": "A ti fi gbogbo àkópọ̀ èdè inú kátálọ́ọ̀gì yìí sórí ẹ̀rọ.",
+    "dictionary.available": "Àwọn ìwé atúmọ̀ sípẹ́lì tí a ń gbèrò",
+    "dictionary.count": "Ó ń fi {shown} hàn nínú {total}. Ẹ ṣe ìwádìí láti rí púpọ̀ sí i.",
+    "dictionary.installed": "Àwọn ìwé atúmọ̀ sípẹ́lì tí a ti fi sórí ẹ̀rọ",
+    "dictionary.intro": "Ìwọ̀nyí ni àwọn èdè tí a ń gbèrò fún sípẹ́lì. A kò lè gbà wọ́n sílẹ̀ síbẹ̀.",
+    "dictionary.later": "Ó ń bọ̀ lẹ́yìn",
+    "dictionary.licence": "Ìwé àṣẹ: {licence}",
+    "dictionary.noMatch": "Kò sí ìwé atúmọ̀ èdè tí ó bá ìwádìí yẹn mu.",
+    "dictionary.protected": "Àwọn ìwé atúmọ̀ èdè wà ní ààbò: a kò lè ṣàtúnṣe, rọ́pò tàbí yọ àwọn ọ̀rọ̀ wọn, ìwé àṣẹ wọn, àlàyé orísun wọn àti orúkọ àwọn òǹkọ̀wé wọn kúrò.",
+    "dictionary.search": "Wá èdè kan",
+    "dictionary.title": "Àwọn ìwé atúmọ̀ sípẹ́lì",
+    "files.empty": "Kò sí nǹkan kan níbí síbẹ̀. Nígbà tí ẹ bá yí nǹkan padà nínú áàpù Brightdesk, yóò hàn níbí.",
+    "files.justNow": "Ní báyìí-báyìí",
+    "files.missing": "A kò rí “{title}”. Ó lè jẹ́ pé a ti pa á rẹ́ nínú {name}.",
+    "files.notInstalled": "A kò tíì fi {name} sórí ẹ̀rọ",
+    "files.recentDescription": "Ohun tí ẹ yí padà kẹ́yìn wà lókè. Ẹ tẹ̀ ẹ́ láti ṣí áàpù rẹ̀.",
+    "files.recentTitle": "Iṣẹ́ àìpẹ́ yìí",
+    "footer.independent": "Sọ́fítíwọ̀ olómìnira · Kò ní àjọṣe pẹ̀lú Microsoft",
+    "home.productsDescription": "Irinṣẹ́ mẹ́wàá tí ó dojúkọ iṣẹ́ wọn, tí ìrírí Brightdesk kan so pọ̀.",
+    "home.productsTitle": "Àwọn ọjà yín",
+    "home.title": "Àwọn áàpù yín",
+    "installed.description": "Àwọn áàpù tí ẹ ń lò báyìí ló máa ń kọ́kọ́ hàn. Láti ṣàfikún áàpù mìíràn, ẹ lọ sí Ilé.",
+    "installed.none": "Kò sí áàpù Brightdesk kankan lórí kọ̀ǹpútà yìí síbẹ̀.",
+    "installed.note": "Áàpù kọ̀ọ̀kan jẹ́ ètò ọ̀tọ̀ tí ó ní olùfisórí, fáìlì àti àfikún tuntun tirẹ̀. Suite ló ń ṣí wọn, ń ṣe àfikún tuntun fún wọn, tí ó sì ń yọ wọ́n kúrò. Yíyọ áàpù kúrò kò pa àwọn ìwé yín rẹ́.",
+    "installed.seeAll": "Wo gbogbo áàpù",
+    "installed.title": "Àwọn áàpù yín tí a ti fi sórí ẹ̀rọ",
+    "language.allInstalled": {
+      "shared": "A ti fi gbogbo àkópọ̀ èdè inú kátálọ́ọ̀gì yìí sórí ẹ̀rọ.",
+      "products": {
+        "suite": "Gbogbo èdè ni a ti fi sórí ẹ̀rọ."
+      }
+    },
     "language.availableTitle": "Àwọn àkópọ̀ èdè tó wà",
-    "language.backToApps": "Padà sí àwọn ọjà",
-    "language.description": "Fi àwọn àpò èdè sórí ẹ̀rọ láti yí àwọn àkójọ àṣàyàn àti irinṣẹ́ Brightdesk padà. Yan èdè ìṣàtúnṣe ọ̀tọ̀ fún àkọtọ́ nínú àwọn ìwé rẹ.",
+    "language.backToApps": {
+      "shared": "Padà sí àwọn ọjà",
+      "products": {
+        "suite": "Padà sí àwọn áàpù"
+      }
+    },
+    "language.defaultProtected": "Àtilẹ̀wá · ní ààbò",
+    "language.description": {
+      "shared": "Fi àwọn àpò èdè sórí ẹ̀rọ láti yí àwọn àkójọ àṣàyàn àti irinṣẹ́ Brightdesk padà. Yan èdè ìṣàtúnṣe ọ̀tọ̀ fún àkọtọ́ nínú àwọn ìwé rẹ.",
+      "products": {
+        "suite": "Ẹ yan èdè Suite. Ẹ yan èdè àtúnyẹ̀wò mìíràn fún sípẹ́lì nínú àwọn ìwé yín."
+      }
+    },
     "language.displayDescription": "Ó ń yí èdè tí a lò fún àwọn mẹ́nù, bọ́tìnì àti irinṣẹ́ Brightdesk padà. Àyípadà ń ṣiṣẹ́ lẹ́sẹ̀kẹsẹ̀.",
     "language.displayTitle": "Èdè ìfihàn",
     "language.install": "Fi sórí ẹ̀rọ",
     "language.installed": "Ti wà lórí ẹ̀rọ",
     "language.installedTitle": "Àwọn àpò èdè tó wà lórí ẹ̀rọ",
-    "language.packInstalled": "A ti fi àpò èdè sórí ẹ̀rọ.",
+    "language.packInstalled": {
+      "shared": "A ti fi àpò èdè sórí ẹ̀rọ.",
+      "products": {
+        "suite": "A ti fi èdè náà sórí ẹ̀rọ."
+      }
+    },
     "language.proofingDescription": "Ó ṣètò èdè tí a ó lò fún àyẹ̀wò àkọtọ́ bí o ti ń kọ̀wé. Ètò yìí yàtọ̀ sí èdè ìfihàn.",
     "language.proofingNative": "macOS ń lo àwọn èdè àkọtọ́ tí a ṣètò nínú ètò macOS.",
     "language.proofingSupported": "Ẹ̀yà Brightdesk yìí ṣàtìlẹ́yìn fún ìwé atúmọ̀ àkọtọ́ tí a yàn.",
     "language.proofingTitle": "Èdè ìṣàtúnṣe",
-    "language.proofingUnavailable": "A ti fi àpò èdè yìí sórí ẹ̀rọ, ṣùgbọ́n ìwé atúmọ̀ àkọtọ́ tó bá a mu kò sí nínú ẹ̀yà yìí. A ó ṣì ṣètò àmì èdè olóòtú.",
+    "language.proofingUnavailable": {
+      "shared": "A ti fi àpò èdè yìí sórí ẹ̀rọ, ṣùgbọ́n ìwé atúmọ̀ àkọtọ́ tó bá a mu kò sí nínú ẹ̀yà yìí. A ó ṣì ṣètò àmì èdè olóòtú.",
+      "products": {
+        "suite": "Kò sí ìwé atúmọ̀ sípẹ́lì fún èdè yìí nínú ẹ̀yà yìí síbẹ̀."
+      }
+    },
+    "language.protected": "Ti fi sórí ẹ̀rọ · ní ààbò",
     "language.restartNotNeeded": "Kò nílò àtúnbẹ̀rẹ̀. Èdè ìfihàn yóò yípadà lójú ẹsẹ̀.",
     "language.selectDisplay": "Yan èdè ìfihàn",
     "language.selectProofing": "Yan èdè àyẹ̀wò ọ̀rọ̀",
     "language.title": "Ètò èdè",
+    "manager.done": "Ti ṣe tán",
+    "result.latest": "Ẹ̀yà {version} ni èyí tó jẹ́ tuntun jù.",
+    "result.opened": "Ẹ̀yà {version} ti ṣí sílẹ̀ nínú aṣàwákiri yín. Ẹ gbà á sílẹ̀ kí ẹ sì ṣí olùfisórí.",
+    "result.unreleased": "A kò tíì gbé {name} jáde síbẹ̀, nítorí náà kò sí nǹkan láti gbà sílẹ̀.",
     "ribbon.design": "Ìṣètò ìrísí",
     "ribbon.help": "Ìrànwọ́",
     "ribbon.home": "Ilé",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Àwọn ìfiránṣẹ́ lẹ́tà",
     "ribbon.review": "Àtúnyẹ̀wò",
     "ribbon.view": "Ìwò",
+    "settings.title": "Ètò",
+    "sidebar.applications": "Àwọn áàpù",
     "sidebar.checkUpdates": "Wá ìmúdójúìwọ̀n",
+    "sidebar.files": "Àwọn fáìlì",
+    "sidebar.home": "Ilé",
     "sidebar.languages": "Àwọn èdè",
-    "top.savedOnDevice": "A ti fi pamọ́ sórí ẹ̀rọ yìí"
+    "sidebar.voice": "Ohùn",
+    "sidebar.workspace": "IBI IṢẸ́ RẸ",
+    "status.checking": "Ó ń ṣàyẹ̀wò…",
+    "status.installed": "Ti wà lórí ẹ̀rọ",
+    "status.missing": "Kò sí lórí ẹ̀rọ",
+    "status.running": "Wà ní lílò",
+    "top.savedOnDevice": "A ti fi pamọ́ sórí ẹ̀rọ yìí",
+    "uninstall.cancel": "Fagilé",
+    "uninstall.detail": "A ti yọ ètò náà kúrò. Àwọn fáìlì àti ìwé yín wà lórí kọ̀ǹpútà yìí síbẹ̀.",
+    "uninstall.question": "Ṣé kí a yọ {name} kúrò lórí kọ̀ǹpútà yìí?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "A rí ìyàtọ̀ 1. Gbà á tàbí kọ̀ ọ́ nínú táàbù Àtúnyẹ̀wò",

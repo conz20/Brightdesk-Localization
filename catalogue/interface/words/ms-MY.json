@@ -3,16 +3,80 @@
   "locale": "ms-MY",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Sembunyikan daripada Tukar produk",
+    "action.install": "Pasang",
+    "action.open": "Buka",
+    "action.show": "Tunjukkan dalam Tukar produk",
+    "action.uninstall": "Nyahpasang",
+    "action.update": "Kemas kini",
+    "appearance.dark": "Gelap",
+    "appearance.description": "Pilih rupa Suite. Ini tidak mengubah aplikasi atau dokumen anda.",
+    "appearance.light": "Cerah",
+    "appearance.system": "Ikut komputer saya",
+    "appearance.title": "Rupa",
+    "apps.databaseDescription": "Cipta jadual setempat, tetapkan medan, urus rekod dan eksport data.",
+    "apps.databaseSubtitle": "Jadual dan pangkalan data",
+    "apps.formsDescription": "Cipta borang, tinjauan dan kuiz, serta kumpulkan respons secara setempat.",
+    "apps.formsSubtitle": "Borang, tinjauan dan kuiz",
+    "apps.listsDescription": "Jejaki projek, inventori, kenalan dan rekod tersuai.",
+    "apps.listsSubtitle": "Senarai berstruktur dan penjejakan",
+    "apps.loopDescription": "Himpunkan nota, senarai semak dan bahan projek dalam satu ruang kerja setempat.",
+    "apps.loopSubtitle": "Ruang kerja projek",
     "apps.notes": "Nota",
-    "apps.notesDescription": "Catat peringatan, senarai dan fikiran harian.",
-    "apps.notesSubtitle": "Nota dan idea pantas",
+    "apps.notesDescription": {
+      "shared": "Catat peringatan, senarai dan fikiran harian.",
+      "products": {
+        "suite": "Catat nota, halaman, bahagian, senarai dan idea."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Nota dan idea pantas",
+      "products": {
+        "suite": "Nota dan buku nota"
+      }
+    },
     "apps.pages": "Halaman",
     "apps.pagesDescription": "Cipta surat, laporan dan dokumen berformat.",
     "apps.pagesSubtitle": "Dokumen dan penulisan",
-    "apps.sheetsDescription": "Bekerja dengan jadual, pengiraan dan formula biasa.",
+    "apps.plannerDescription": "Susun tugas mengikut pelan, kumpulan, keutamaan dan paparan kemajuan.",
+    "apps.plannerSubtitle": "Pelan dan tugas",
+    "apps.sheetsDescription": {
+      "shared": "Bekerja dengan jadual, pengiraan dan formula biasa.",
+      "products": {
+        "suite": "Bekerja dengan jadual, pengiraan, formula dan data."
+      }
+    },
     "apps.sheetsSubtitle": "Hamparan dan data",
-    "apps.slidesDescription": "Bina dan bentangkan set slaid.",
-    "apps.slidesSubtitle": "Persembahan",
+    "apps.slidesDescription": {
+      "shared": "Bina dan bentangkan set slaid.",
+      "products": {
+        "suite": "Bina, reka dan bentangkan set slaid."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Persembahan",
+      "products": {
+        "suite": "Persembahan dan slaid"
+      }
+    },
+    "apps.todoDescription": "Urus tugas peribadi, tarikh akhir dan keutamaan harian.",
+    "apps.todoSubtitle": "Tugas peribadi",
+    "bell.autoDescription": "Suite mendapatkan kemas kininya sendiri, memberitahu anda apabila kemas kini sedia, dan memasangnya apabila anda menutup Suite. Aplikasi anda yang lain sentiasa bertanya kepada anda dahulu.",
+    "bell.automatic": "Automatik",
+    "bell.check": "Semak kemas kini sekarang",
+    "bell.checking": "Menyemak kemas kini…",
+    "bell.clear": "Kosongkan semua",
+    "bell.empty": "Belum ada pemberitahuan.",
+    "bell.failed": "Sesetengah kemas kini tidak dapat disemak. Semak sambungan internet anda dan cuba lagi.",
+    "bell.manual": "Manual",
+    "bell.manualDescription": "Kami memberitahu anda apabila kemas kini sedia. Tiada apa-apa yang berubah sehingga anda memilih Kemas kini.",
+    "bell.none": "Tiada kemas kini baharu.",
+    "bell.title": "Pemberitahuan",
+    "bell.updates": "Kemas kini",
+    "card.more": "Lagi pilihan untuk {name}",
+    "card.newer": "{version} tersedia",
+    "card.version": "Versi {version}",
+    "card.working": "Sedang berjalan…",
     "common.alignLeft": "Jajar kiri",
     "common.alignRight": "Jajar kanan",
     "common.bold": "Tebal",
@@ -43,25 +107,81 @@
     "common.zoom": "Zum",
     "common.zoomIn": "Zum masuk",
     "common.zoomOut": "Zum keluar",
-    "language.allInstalled": "Semua pek bahasa dalam katalog ini telah dipasang.",
+    "dictionary.available": "Kamus ejaan yang dirancang",
+    "dictionary.count": "Menunjukkan {shown} daripada {total}. Buat carian untuk mencari lagi.",
+    "dictionary.installed": "Kamus ejaan yang dipasang",
+    "dictionary.intro": "Ini ialah bahasa yang dirancang untuk semakan ejaan. Bahasa ini belum boleh dimuat turun.",
+    "dictionary.later": "Akan datang",
+    "dictionary.licence": "Lesen: {licence}",
+    "dictionary.noMatch": "Tiada kamus yang sepadan dengan carian itu.",
+    "dictionary.protected": "Kamus dilindungi: perkataan, lesen, butiran sumber dan kredit pengarangnya tidak boleh diedit, diganti atau dialih keluar.",
+    "dictionary.search": "Cari bahasa",
+    "dictionary.title": "Kamus ejaan",
+    "files.empty": "Belum ada apa-apa di sini. Apabila anda mengubah sesuatu dalam aplikasi Brightdesk, ia akan dipaparkan di sini.",
+    "files.justNow": "Sebentar tadi",
+    "files.missing": "“{title}” tidak dapat ditemui. Ia mungkin telah dipadamkan dalam {name}.",
+    "files.notInstalled": "{name} tidak dipasang",
+    "files.recentDescription": "Perkara yang terakhir anda ubah berada di atas. Klik padanya untuk membukanya dalam aplikasinya.",
+    "files.recentTitle": "Kerja terkini",
+    "footer.independent": "Perisian bebas · Tidak bergabung dengan Microsoft",
+    "home.productsDescription": "Sepuluh alat khusus, dihubungkan oleh satu pengalaman Brightdesk.",
+    "home.productsTitle": "Produk anda",
+    "home.title": "Aplikasi anda",
+    "installed.description": "Aplikasi yang sedang anda gunakan dipaparkan dahulu. Untuk menambah aplikasi lain, pergi ke Laman Utama.",
+    "installed.none": "Belum ada aplikasi Brightdesk yang dipasang pada komputer ini.",
+    "installed.note": "Setiap aplikasi ialah program berasingan dengan pemasang, fail dan kemas kininya sendiri. Suite membuka, mengemas kini dan menyahpasangnya. Menyahpasang aplikasi tidak memadamkan dokumen anda.",
+    "installed.seeAll": "Lihat semua aplikasi",
+    "installed.title": "Aplikasi yang anda pasang",
+    "language.allInstalled": {
+      "shared": "Semua pek bahasa dalam katalog ini telah dipasang.",
+      "products": {
+        "suite": "Semua bahasa telah dipasang."
+      }
+    },
     "language.availableTitle": "Pek bahasa tersedia",
-    "language.backToApps": "Kembali ke produk",
-    "language.description": "Pasang pek bahasa untuk menukar menu dan alat Brightdesk. Pilih bahasa pruf berasingan untuk ejaan dalam dokumen anda.",
+    "language.backToApps": {
+      "shared": "Kembali ke produk",
+      "products": {
+        "suite": "Kembali ke aplikasi"
+      }
+    },
+    "language.defaultProtected": "Lalai · dilindungi",
+    "language.description": {
+      "shared": "Pasang pek bahasa untuk menukar menu dan alat Brightdesk. Pilih bahasa pruf berasingan untuk ejaan dalam dokumen anda.",
+      "products": {
+        "suite": "Pilih bahasa Suite. Pilih bahasa penyemakan yang berasingan untuk ejaan dalam dokumen anda."
+      }
+    },
     "language.displayDescription": "Menukar bahasa yang digunakan untuk menu, butang dan alat Brightdesk. Perubahan berkuat kuasa serta-merta.",
     "language.displayTitle": "Bahasa paparan",
     "language.install": "Pasang",
     "language.installed": "Dipasang",
     "language.installedTitle": "Pek bahasa yang dipasang",
-    "language.packInstalled": "Pek bahasa dipasang.",
+    "language.packInstalled": {
+      "shared": "Pek bahasa dipasang.",
+      "products": {
+        "suite": "Bahasa telah dipasang."
+      }
+    },
     "language.proofingDescription": "Menetapkan bahasa yang digunakan untuk semakan ejaan semasa anda menulis. Tetapan ini berasingan daripada bahasa paparan.",
     "language.proofingNative": "macOS menggunakan bahasa ejaan yang dikonfigurasikan dalam tetapan macOS.",
     "language.proofingSupported": "Kamus ejaan yang dipilih disokong oleh binaan Brightdesk ini.",
     "language.proofingTitle": "Bahasa pruf",
-    "language.proofingUnavailable": "Pek bahasa ini telah dipasang, tetapi kamus ejaan yang sepadan tidak tersedia dalam binaan ini. Teg bahasa editor tetap akan ditetapkan.",
+    "language.proofingUnavailable": {
+      "shared": "Pek bahasa ini telah dipasang, tetapi kamus ejaan yang sepadan tidak tersedia dalam binaan ini. Teg bahasa editor tetap akan ditetapkan.",
+      "products": {
+        "suite": "Belum ada kamus ejaan untuk bahasa ini dalam versi ini."
+      }
+    },
+    "language.protected": "Dipasang · dilindungi",
     "language.restartNotNeeded": "Tidak perlu mula semula. Bahasa paparan berubah serta-merta.",
     "language.selectDisplay": "Pilih bahasa paparan",
     "language.selectProofing": "Pilih bahasa semakan",
     "language.title": "Tetapan bahasa",
+    "manager.done": "Selesai",
+    "result.latest": "Versi {version} ialah yang terkini.",
+    "result.opened": "Versi {version} dibuka dalam pelayar anda. Muat turun dan jalankan pemasang.",
+    "result.unreleased": "{name} belum dikeluarkan, jadi tiada apa-apa untuk dimuat turun.",
     "ribbon.design": "Reka bentuk",
     "ribbon.help": "Bantuan",
     "ribbon.home": "Utama",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Surat pukal",
     "ribbon.review": "Semakan",
     "ribbon.view": "Paparan",
+    "settings.title": "Tetapan",
+    "sidebar.applications": "Aplikasi",
     "sidebar.checkUpdates": "Semak kemas kini",
+    "sidebar.files": "Fail",
+    "sidebar.home": "Utama",
     "sidebar.languages": "Bahasa",
-    "top.savedOnDevice": "Disimpan pada peranti ini"
+    "sidebar.voice": "Suara",
+    "sidebar.workspace": "RUANG KERJA ANDA",
+    "status.checking": "Menyemak…",
+    "status.installed": "Dipasang",
+    "status.missing": "Tidak dipasang",
+    "status.running": "Sedang digunakan",
+    "top.savedOnDevice": "Disimpan pada peranti ini",
+    "uninstall.cancel": "Batal",
+    "uninstall.detail": "Program telah dialih keluar. Fail dan dokumen anda kekal pada komputer ini.",
+    "uninstall.question": "Nyahpasang {name} daripada komputer ini?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "1 perbezaan ditemui. Terima atau tolak dalam tab Semakan",

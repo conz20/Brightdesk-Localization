@@ -243,20 +243,38 @@
   ],
   "products": {
     "suite": {
-      "revision": "cd16fbbc9e324c81a295a0c18d666018ea8bd97d",
+      "revision": "c5cb58a9bfdec1d233a3e26cb56270fd1235891b",
       "keys": [
         {
           "locales": [
+            "am-ET",
             "ar-SA",
+            "bn-BD",
+            "cs-CZ",
+            "el-GR",
+            "fa-IR",
+            "fil-PH",
+            "ha-NG",
+            "he-IL",
             "hi-IN",
             "id-ID",
             "it-IT",
             "ja-JP",
             "ko-KR",
+            "ms-MY",
+            "nl-NL",
+            "pl-PL",
             "pt-BR",
             "ru-RU",
+            "sv-SE",
+            "sw-KE",
+            "ta-IN",
+            "th-TH",
             "tr-TR",
+            "uk-UA",
+            "ur-PK",
             "vi-VN",
+            "yo-NG",
             "zh-CN",
             "zh-TW"
           ],
@@ -5608,7 +5626,7 @@
       ]
     },
     "decks": {
-      "revision": "18a9c008ae14167ec0eb31bb9dd279cd6c50a86e",
+      "revision": "5cb2c434ba7145c16bf2d6d937c8a1abd6bf8e35",
       "keys": [
         {
           "locales": [
@@ -15476,7 +15494,7 @@
       ]
     },
     "to-do": {
-      "revision": "7b6515c41cc2ef3440a07ef7020745cb72925115",
+      "revision": "7cf245698b7facfa062667bec9317e8e6a482757",
       "keys": [
         {
           "locales": [
@@ -16456,7 +16474,7 @@
       ]
     },
     "workspace": {
-      "revision": "c4d2adb4bcdf1a2fd6fda649a34ed1ed3bc26f91",
+      "revision": "f287d4f4ac0c92356840b517e430b8b0b4580cce",
       "keys": [
         {
           "locales": [

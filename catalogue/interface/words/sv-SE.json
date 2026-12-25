@@ -3,16 +3,80 @@
   "locale": "sv-SE",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Dölj i Byt produkt",
+    "action.install": "Installera",
+    "action.open": "Öppna",
+    "action.show": "Visa i Byt produkt",
+    "action.uninstall": "Avinstallera",
+    "action.update": "Uppdatera",
+    "appearance.dark": "Mörkt",
+    "appearance.description": "Välj hur Suite ser ut. Det ändrar inte dina appar eller dokument.",
+    "appearance.light": "Ljus",
+    "appearance.system": "Följ datorns inställning",
+    "appearance.title": "Utseende",
+    "apps.databaseDescription": "Skapa lokala tabeller, definiera fält, hantera poster och exportera data.",
+    "apps.databaseSubtitle": "Tabeller och databaser",
+    "apps.formsDescription": "Skapa formulär, enkäter och frågesporter och samla in svar lokalt.",
+    "apps.formsSubtitle": "Formulär, enkäter och frågesporter",
+    "apps.listsDescription": "Följ projekt, inventarier, kontakter och anpassade poster.",
+    "apps.listsSubtitle": "Strukturerade listor och uppföljning",
+    "apps.loopDescription": "Samla anteckningar, checklistor och projektmaterial i en lokal arbetsyta.",
+    "apps.loopSubtitle": "Projektarbetsytor",
     "apps.notes": "Anteckningar",
-    "apps.notesDescription": "Fånga påminnelser, listor och vardagliga tankar.",
-    "apps.notesSubtitle": "Snabba anteckningar och idéer",
+    "apps.notesDescription": {
+      "shared": "Fånga påminnelser, listor och vardagliga tankar.",
+      "products": {
+        "suite": "Skriv ned anteckningar, sidor, avsnitt, listor och idéer."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Snabba anteckningar och idéer",
+      "products": {
+        "suite": "Anteckningar och anteckningsböcker"
+      }
+    },
     "apps.pages": "Sidor",
     "apps.pagesDescription": "Skapa brev, rapporter och formaterade dokument.",
     "apps.pagesSubtitle": "Dokument och skrivande",
-    "apps.sheetsDescription": "Arbeta med tabeller, beräkningar och vanliga formler.",
+    "apps.plannerDescription": "Ordna uppgifter i planer, grupper, prioriteringar och förloppsvyer.",
+    "apps.plannerSubtitle": "Planer och uppgifter",
+    "apps.sheetsDescription": {
+      "shared": "Arbeta med tabeller, beräkningar och vanliga formler.",
+      "products": {
+        "suite": "Arbeta med tabeller, beräkningar, formler och data."
+      }
+    },
     "apps.sheetsSubtitle": "Kalkylblad och data",
-    "apps.slidesDescription": "Skapa och presentera en uppsättning bilder.",
-    "apps.slidesSubtitle": "Presentationer",
+    "apps.slidesDescription": {
+      "shared": "Skapa och presentera en uppsättning bilder.",
+      "products": {
+        "suite": "Skapa, utforma och visa bildspel."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Presentationer",
+      "products": {
+        "suite": "Presentationer och bilder"
+      }
+    },
+    "apps.todoDescription": "Hantera personliga uppgifter, förfallodatum och dagliga prioriteringar.",
+    "apps.todoSubtitle": "Personliga uppgifter",
+    "bell.autoDescription": "Suite hämtar sina egna uppdateringar, meddelar dig när en är klar och installerar den när du stänger Suite. Dina andra appar frågar dig alltid först.",
+    "bell.automatic": "Automatiskt",
+    "bell.check": "Sök efter uppdateringar nu",
+    "bell.checking": "Söker efter uppdateringar…",
+    "bell.clear": "Rensa alla",
+    "bell.empty": "Inga aviseringar än.",
+    "bell.failed": "Vissa uppdateringar kunde inte kontrolleras. Kontrollera internetanslutningen och försök igen.",
+    "bell.manual": "Manuell",
+    "bell.manualDescription": "Vi meddelar dig när en uppdatering är klar. Inget ändras förrän du väljer Uppdatera.",
+    "bell.none": "Det finns inga nya uppdateringar.",
+    "bell.title": "Aviseringar",
+    "bell.updates": "Uppdateringar",
+    "card.more": "Fler alternativ för {name}",
+    "card.newer": "{version} är tillgänglig",
+    "card.version": "Version {version}",
+    "card.working": "Arbetar…",
     "common.alignLeft": "Vänsterjustera",
     "common.alignRight": "Högerjustera",
     "common.bold": "Fet",
@@ -43,25 +107,81 @@
     "common.zoom": "Zooma",
     "common.zoomIn": "Zooma in",
     "common.zoomOut": "Zooma ut",
-    "language.allInstalled": "Alla språkpaket i den här katalogen är installerade.",
+    "dictionary.available": "Planerade stavningsordlistor",
+    "dictionary.count": "Visar {shown} av {total}. Sök för att hitta fler.",
+    "dictionary.installed": "Installerade stavningsordlistor",
+    "dictionary.intro": "Det här är de språk som planeras för stavning. De kan inte laddas ned än.",
+    "dictionary.later": "Kommer senare",
+    "dictionary.licence": "Licens: {licence}",
+    "dictionary.noMatch": "Inga ordlistor matchar sökningen.",
+    "dictionary.protected": "Ordlistorna är skyddade: deras ord, licenser, källuppgifter och upphovsmän kan inte redigeras, ersättas eller tas bort.",
+    "dictionary.search": "Hitta ett språk",
+    "dictionary.title": "Stavningsordlistor",
+    "files.empty": "Här finns inget än. När du ändrar något i en Brightdesk-app visas det här.",
+    "files.justNow": "Nyss",
+    "files.missing": "”{title}” hittades inte. Den kan ha tagits bort i {name}.",
+    "files.notInstalled": "{name} är inte installerad",
+    "files.recentDescription": "Det du ändrade senast visas överst. Klicka på det för att öppna dess app.",
+    "files.recentTitle": "Senaste arbete",
+    "footer.independent": "Oberoende programvara · Inte anknuten till Microsoft",
+    "home.productsDescription": "Tio fokuserade verktyg, sammanknutna i en Brightdesk-upplevelse.",
+    "home.productsTitle": "Dina produkter",
+    "home.title": "Dina appar",
+    "installed.description": "Appar som du använder nu visas först. Gå till Start om du vill lägga till en annan app.",
+    "installed.none": "Inga Brightdesk-appar är installerade på den här datorn än.",
+    "installed.note": "Varje app är ett separat program med egen installerare, egna filer och uppdateringar. Suite öppnar, uppdaterar och avinstallerar dem. Dina dokument finns kvar när du avinstallerar en app.",
+    "installed.seeAll": "Visa alla appar",
+    "installed.title": "Dina installerade appar",
+    "language.allInstalled": {
+      "shared": "Alla språkpaket i den här katalogen är installerade.",
+      "products": {
+        "suite": "Alla språk är installerade."
+      }
+    },
     "language.availableTitle": "Tillgängliga språkpaket",
-    "language.backToApps": "Tillbaka till produkterna",
-    "language.description": "Installera språkpaket för att byta språk i Brightdesks menyer och verktyg. Välj ett separat språkkontrollspråk för stavningen i dina dokument.",
+    "language.backToApps": {
+      "shared": "Tillbaka till produkterna",
+      "products": {
+        "suite": "Tillbaka till appar"
+      }
+    },
+    "language.defaultProtected": "Standard · skyddad",
+    "language.description": {
+      "shared": "Installera språkpaket för att byta språk i Brightdesks menyer och verktyg. Välj ett separat språkkontrollspråk för stavningen i dina dokument.",
+      "products": {
+        "suite": "Välj språk för Suite. Välj ett separat korrekturspråk för stavning i dina dokument."
+      }
+    },
     "language.displayDescription": "Ändrar språket i Brightdesks menyer, knappar och verktyg. Ändringarna gäller direkt.",
     "language.displayTitle": "Visningsspråk",
     "language.install": "Installera",
     "language.installed": "Installerad",
     "language.installedTitle": "Installerade språkpaket",
-    "language.packInstalled": "Språkpaketet installerades.",
+    "language.packInstalled": {
+      "shared": "Språkpaketet installerades.",
+      "products": {
+        "suite": "Språket har installerats."
+      }
+    },
     "language.proofingDescription": "Anger språket för stavningskontrollen när du skriver. Inställningen är fristående från visningsspråket.",
     "language.proofingNative": "macOS använder de stavningsspråk som är konfigurerade i macOS-inställningarna.",
     "language.proofingSupported": "Den valda stavningsordlistan stöds av den här Brightdesk-versionen.",
     "language.proofingTitle": "Språkkontrollspråk",
-    "language.proofingUnavailable": "Språkpaketet är installerat, men en matchande stavningsordlista finns inte i den här versionen. Redigerarens språktagg ställs ändå in.",
+    "language.proofingUnavailable": {
+      "shared": "Språkpaketet är installerat, men en matchande stavningsordlista finns inte i den här versionen. Redigerarens språktagg ställs ändå in.",
+      "products": {
+        "suite": "Det finns ingen stavningsordlista för det här språket i den här versionen än."
+      }
+    },
+    "language.protected": "Installerad · skyddad",
     "language.restartNotNeeded": "Ingen omstart behövs. Visningsspråket ändras direkt.",
     "language.selectDisplay": "Välj visningsspråk",
     "language.selectProofing": "Välj språk för språkkontroll",
     "language.title": "Språkinställningar",
+    "manager.done": "Klar",
+    "result.latest": "Version {version} är den senaste.",
+    "result.opened": "Version {version} är öppen i webbläsaren. Ladda ned den och kör installeraren.",
+    "result.unreleased": "{name} har inte släppts än, så det finns inget att ladda ned.",
     "ribbon.design": "Design",
     "ribbon.help": "Hjälp",
     "ribbon.home": "Start",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Utskick",
     "ribbon.review": "Granska",
     "ribbon.view": "Visa",
+    "settings.title": "Inställningar",
+    "sidebar.applications": "Appar",
     "sidebar.checkUpdates": "Sök efter uppdateringar",
+    "sidebar.files": "Filer",
+    "sidebar.home": "Start",
     "sidebar.languages": "Språk",
-    "top.savedOnDevice": "Sparad på den här enheten"
+    "sidebar.voice": "Röst",
+    "sidebar.workspace": "DIN ARBETSYTA",
+    "status.checking": "Kontrollerar…",
+    "status.installed": "Installerad",
+    "status.missing": "Inte installerad",
+    "status.running": "Används",
+    "top.savedOnDevice": "Sparad på den här enheten",
+    "uninstall.cancel": "Avbryt",
+    "uninstall.detail": "Programmet har tagits bort. Dina filer och dokument finns kvar på den här datorn.",
+    "uninstall.question": "Vill du avinstallera {name} från den här datorn?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "1 skillnad hittades. Acceptera eller avvisa den på fliken Granska",

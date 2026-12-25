@@ -3,16 +3,80 @@
   "locale": "th-TH",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "ซ่อนจาก “สลับผลิตภัณฑ์”",
+    "action.install": "ติดตั้ง",
+    "action.open": "เปิด",
+    "action.show": "แสดงใน “สลับผลิตภัณฑ์”",
+    "action.uninstall": "ถอนการติดตั้ง",
+    "action.update": "อัปเดต",
+    "appearance.dark": "เข้ม",
+    "appearance.description": "เลือกลักษณะที่ปรากฏของ Suite การตั้งค่านี้ไม่เปลี่ยนแปลงแอปหรือเอกสารของคุณ",
+    "appearance.light": "สว่าง",
+    "appearance.system": "ตามคอมพิวเตอร์ของฉัน",
+    "appearance.title": "ลักษณะที่ปรากฏ",
+    "apps.databaseDescription": "สร้างตารางบนเครื่อง กำหนดฟิลด์ จัดการระเบียน และส่งออกข้อมูล",
+    "apps.databaseSubtitle": "ตารางและฐานข้อมูล",
+    "apps.formsDescription": "สร้างฟอร์ม แบบสำรวจ และแบบทดสอบ แล้วรวบรวมคำตอบไว้บนเครื่องของคุณ",
+    "apps.formsSubtitle": "ฟอร์ม แบบสำรวจ และแบบทดสอบ",
+    "apps.listsDescription": "ติดตามโครงการ สินค้าคงคลัง ผู้ติดต่อ และระเบียนที่กำหนดเอง",
+    "apps.listsSubtitle": "รายการแบบมีโครงสร้างและการติดตาม",
+    "apps.loopDescription": "รวบรวมบันทึก รายการตรวจสอบ และเอกสารโครงการไว้ในพื้นที่ทำงานเดียวบนเครื่องของคุณ",
+    "apps.loopSubtitle": "พื้นที่ทำงานโครงการ",
     "apps.notes": "บันทึกย่อ",
-    "apps.notesDescription": "จดการเตือน รายการ และความคิดในแต่ละวัน",
-    "apps.notesSubtitle": "บันทึกด่วนและไอเดีย",
+    "apps.notesDescription": {
+      "shared": "จดการเตือน รายการ และความคิดในแต่ละวัน",
+      "products": {
+        "suite": "จดบันทึก หน้า ส่วน รายการ และไอเดีย"
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "บันทึกด่วนและไอเดีย",
+      "products": {
+        "suite": "บันทึกและสมุดบันทึก"
+      }
+    },
     "apps.pages": "หน้า",
     "apps.pagesDescription": "สร้างจดหมาย รายงาน และเอกสารที่จัดรูปแบบ",
     "apps.pagesSubtitle": "เอกสารและการเขียน",
-    "apps.sheetsDescription": "ทำงานกับตาราง การคำนวณ และสูตรที่ใช้บ่อย",
+    "apps.plannerDescription": "จัดระเบียบงานเป็นแผน กลุ่มงาน ลำดับความสำคัญ และมุมมองความคืบหน้า",
+    "apps.plannerSubtitle": "แผนและงาน",
+    "apps.sheetsDescription": {
+      "shared": "ทำงานกับตาราง การคำนวณ และสูตรที่ใช้บ่อย",
+      "products": {
+        "suite": "ทำงานกับตาราง การคำนวณ สูตร และข้อมูล"
+      }
+    },
     "apps.sheetsSubtitle": "สเปรดชีตและข้อมูล",
-    "apps.slidesDescription": "สร้างและนำเสนอชุดสไลด์",
-    "apps.slidesSubtitle": "งานนำเสนอ",
+    "apps.slidesDescription": {
+      "shared": "สร้างและนำเสนอชุดสไลด์",
+      "products": {
+        "suite": "สร้าง ออกแบบ และนำเสนอสไลด์"
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "งานนำเสนอ",
+      "products": {
+        "suite": "งานนำเสนอและสไลด์"
+      }
+    },
+    "apps.todoDescription": "จัดการงานส่วนตัว วันครบกำหนด และลำดับความสำคัญประจำวัน",
+    "apps.todoSubtitle": "งานส่วนตัว",
+    "bell.autoDescription": "Suite จะรับการอัปเดตของตนเอง แจ้งให้คุณทราบเมื่อการอัปเดตพร้อม และติดตั้งเมื่อคุณปิด Suite แอปอื่นๆ ของคุณจะถามคุณก่อนเสมอ",
+    "bell.automatic": "อัตโนมัติ",
+    "bell.check": "ตรวจหาการอัปเดตตอนนี้",
+    "bell.checking": "กำลังตรวจหาอัปเดต…",
+    "bell.clear": "ล้างทั้งหมด",
+    "bell.empty": "ยังไม่มีการแจ้งเตือน",
+    "bell.failed": "ไม่สามารถตรวจสอบการอัปเดตบางรายการได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง",
+    "bell.manual": "ด้วยตนเอง",
+    "bell.manualDescription": "เราจะแจ้งให้คุณทราบเมื่อการอัปเดตพร้อม จะไม่มีอะไรเปลี่ยนแปลงจนกว่าคุณจะเลือก “อัปเดต”",
+    "bell.none": "ไม่มีการอัปเดตใหม่",
+    "bell.title": "การแจ้งเตือน",
+    "bell.updates": "การอัปเดต",
+    "card.more": "ตัวเลือกเพิ่มเติมสำหรับ {name}",
+    "card.newer": "{version} พร้อมใช้งานแล้ว",
+    "card.version": "เวอร์ชัน {version}",
+    "card.working": "กำลังดำเนินการ…",
     "common.alignLeft": "จัดชิดซ้าย",
     "common.alignRight": "จัดชิดขวา",
     "common.bold": "ตัวหนา",
@@ -43,25 +107,81 @@
     "common.zoom": "ซูม",
     "common.zoomIn": "ซูมเข้า",
     "common.zoomOut": "ซูมออก",
-    "language.allInstalled": "ติดตั้งชุดภาษาในแค็ตตาล็อกนี้ครบทั้งหมดแล้ว",
+    "dictionary.available": "พจนานุกรมการสะกดคำที่วางแผนไว้",
+    "dictionary.count": "แสดง {shown} จาก {total} ค้นหาเพื่อดูเพิ่มเติม",
+    "dictionary.installed": "พจนานุกรมการสะกดคำที่ติดตั้งแล้ว",
+    "dictionary.intro": "ภาษาเหล่านี้มีแผนจะรองรับการตรวจการสะกดคำ แต่ยังไม่สามารถดาวน์โหลดได้",
+    "dictionary.later": "จะมีในภายหลัง",
+    "dictionary.licence": "สัญญาอนุญาต: {licence}",
+    "dictionary.noMatch": "ไม่มีพจนานุกรมที่ตรงกับการค้นหานี้",
+    "dictionary.protected": "พจนานุกรมได้รับการป้องกัน: คำ สัญญาอนุญาต รายละเอียดแหล่งที่มา และเครดิตผู้จัดทำไม่สามารถแก้ไข แทนที่ หรือลบได้",
+    "dictionary.search": "ค้นหาภาษา",
+    "dictionary.title": "พจนานุกรมการสะกดคำ",
+    "files.empty": "ยังไม่มีอะไรที่นี่ เมื่อคุณเปลี่ยนแปลงสิ่งใดในแอป Brightdesk สิ่งนั้นจะแสดงที่นี่",
+    "files.justNow": "เมื่อสักครู่",
+    "files.missing": "ไม่พบ “{title}” อาจถูกลบไปแล้วใน {name}",
+    "files.notInstalled": "ยังไม่ได้ติดตั้ง {name}",
+    "files.recentDescription": "สิ่งที่คุณเปลี่ยนแปลงล่าสุดอยู่ด้านบน คลิกเพื่อเปิดในแอปของสิ่งนั้น",
+    "files.recentTitle": "งานล่าสุด",
+    "footer.independent": "ซอฟต์แวร์อิสระ · ไม่มีส่วนเกี่ยวข้องกับ Microsoft",
+    "home.productsDescription": "เครื่องมือเฉพาะทาง 10 รายการ เชื่อมต่อกันด้วยประสบการณ์ Brightdesk หนึ่งเดียว",
+    "home.productsTitle": "ผลิตภัณฑ์ของคุณ",
+    "home.title": "แอปของคุณ",
+    "installed.description": "แอปที่คุณกำลังใช้อยู่จะแสดงก่อน หากต้องการเพิ่มแอปอื่น ให้ไปที่หน้าแรก",
+    "installed.none": "ยังไม่มีแอป Brightdesk ติดตั้งบนคอมพิวเตอร์เครื่องนี้",
+    "installed.note": "แต่ละแอปเป็นโปรแกรมแยกกันที่มีตัวติดตั้ง ไฟล์ และการอัปเดตของตนเอง Suite ใช้เปิด อัปเดต และถอนการติดตั้งแอปเหล่านั้น การถอนการติดตั้งแอปจะไม่ลบเอกสารของคุณ",
+    "installed.seeAll": "ดูแอปทั้งหมด",
+    "installed.title": "แอปที่ติดตั้งของคุณ",
+    "language.allInstalled": {
+      "shared": "ติดตั้งชุดภาษาในแค็ตตาล็อกนี้ครบทั้งหมดแล้ว",
+      "products": {
+        "suite": "ติดตั้งทุกภาษาแล้ว"
+      }
+    },
     "language.availableTitle": "ชุดภาษาที่มีให้",
-    "language.backToApps": "กลับไปที่ผลิตภัณฑ์",
-    "language.description": "ติดตั้งชุดภาษาเพื่อเปลี่ยนภาษาของเมนูและเครื่องมือของ Brightdesk เลือกภาษาสำหรับตรวจสอบการสะกดในเอกสารได้แยกต่างหาก",
+    "language.backToApps": {
+      "shared": "กลับไปที่ผลิตภัณฑ์",
+      "products": {
+        "suite": "กลับไปที่แอป"
+      }
+    },
+    "language.defaultProtected": "ค่าเริ่มต้น · ได้รับการป้องกัน",
+    "language.description": {
+      "shared": "ติดตั้งชุดภาษาเพื่อเปลี่ยนภาษาของเมนูและเครื่องมือของ Brightdesk เลือกภาษาสำหรับตรวจสอบการสะกดในเอกสารได้แยกต่างหาก",
+      "products": {
+        "suite": "เลือกภาษาของ Suite และเลือกภาษาพิสูจน์อักษรแยกต่างหากสำหรับการสะกดคำในเอกสารของคุณ"
+      }
+    },
     "language.displayDescription": "เปลี่ยนภาษาที่ใช้ในเมนู ปุ่ม และเครื่องมือของ Brightdesk การเปลี่ยนแปลงมีผลทันที",
     "language.displayTitle": "ภาษาที่ใช้แสดง",
     "language.install": "ติดตั้ง",
     "language.installed": "ติดตั้งแล้ว",
     "language.installedTitle": "ชุดภาษาที่ติดตั้งแล้ว",
-    "language.packInstalled": "ติดตั้งชุดภาษาแล้ว",
+    "language.packInstalled": {
+      "shared": "ติดตั้งชุดภาษาแล้ว",
+      "products": {
+        "suite": "ติดตั้งภาษาแล้ว"
+      }
+    },
     "language.proofingDescription": "กำหนดภาษาที่ใช้ตรวจการสะกดขณะเขียน การตั้งค่านี้แยกจากภาษาที่แสดง",
     "language.proofingNative": "macOS ใช้ภาษาสำหรับตรวจการสะกดตามที่กำหนดในการตั้งค่า macOS",
     "language.proofingSupported": "Brightdesk รุ่นบิลด์นี้รองรับพจนานุกรมการสะกดที่เลือก",
     "language.proofingTitle": "ภาษาสำหรับพิสูจน์อักษร",
-    "language.proofingUnavailable": "ติดตั้งชุดภาษานี้แล้ว แต่บิลด์นี้ไม่มีพจนานุกรมการสะกดที่ตรงกัน ระบบยังคงตั้งแท็กภาษาของตัวแก้ไขให้",
+    "language.proofingUnavailable": {
+      "shared": "ติดตั้งชุดภาษานี้แล้ว แต่บิลด์นี้ไม่มีพจนานุกรมการสะกดที่ตรงกัน ระบบยังคงตั้งแท็กภาษาของตัวแก้ไขให้",
+      "products": {
+        "suite": "เวอร์ชันนี้ยังไม่มีพจนานุกรมการสะกดคำสำหรับภาษานี้"
+      }
+    },
+    "language.protected": "ติดตั้งแล้ว · ได้รับการป้องกัน",
     "language.restartNotNeeded": "ไม่ต้องเริ่มโปรแกรมใหม่ ภาษาที่แสดงจะเปลี่ยนทันที",
     "language.selectDisplay": "เลือกภาษาที่ใช้แสดง",
     "language.selectProofing": "เลือกภาษาตรวจทาน",
     "language.title": "การตั้งค่าภาษา",
+    "manager.done": "เสร็จสิ้น",
+    "result.latest": "เวอร์ชัน {version} เป็นเวอร์ชันล่าสุด",
+    "result.opened": "เปิดเวอร์ชัน {version} ในเบราว์เซอร์ของคุณแล้ว ดาวน์โหลดแล้วเรียกใช้ตัวติดตั้ง",
+    "result.unreleased": "{name} ยังไม่เปิดตัว จึงยังไม่มีอะไรให้ดาวน์โหลด",
     "ribbon.design": "ออกแบบ",
     "ribbon.help": "วิธีใช้",
     "ribbon.home": "หน้าแรก",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "การส่งจดหมาย",
     "ribbon.review": "ตรวจทาน",
     "ribbon.view": "มุมมอง",
+    "settings.title": "การตั้งค่า",
+    "sidebar.applications": "แอป",
     "sidebar.checkUpdates": "ตรวจหาอัปเดต",
+    "sidebar.files": "ไฟล์",
+    "sidebar.home": "หน้าแรก",
     "sidebar.languages": "ภาษา",
-    "top.savedOnDevice": "บันทึกไว้บนอุปกรณ์นี้แล้ว"
+    "sidebar.voice": "เสียง",
+    "sidebar.workspace": "พื้นที่ทำงานของคุณ",
+    "status.checking": "กำลังตรวจสอบ…",
+    "status.installed": "ติดตั้งแล้ว",
+    "status.missing": "ยังไม่ได้ติดตั้ง",
+    "status.running": "กำลังใช้งาน",
+    "top.savedOnDevice": "บันทึกไว้บนอุปกรณ์นี้แล้ว",
+    "uninstall.cancel": "ยกเลิก",
+    "uninstall.detail": "นำโปรแกรมออกแล้ว ไฟล์และเอกสารของคุณยังคงอยู่บนคอมพิวเตอร์เครื่องนี้",
+    "uninstall.question": "ถอนการติดตั้ง {name} จากคอมพิวเตอร์เครื่องนี้หรือไม่"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "พบความแตกต่าง 1 รายการ ยอมรับหรือปฏิเสธได้ในแท็บรีวิว",

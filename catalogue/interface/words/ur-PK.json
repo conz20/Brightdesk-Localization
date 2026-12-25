@@ -3,16 +3,80 @@
   "locale": "ur-PK",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "”پروڈکٹ تبدیل کریں“ سے چھپائیں",
+    "action.install": "انسٹال کریں",
+    "action.open": "کھولیں",
+    "action.show": "”پروڈکٹ تبدیل کریں“ میں دکھائیں",
+    "action.uninstall": "اَن انسٹال کریں",
+    "action.update": "اپ ڈیٹ کریں",
+    "appearance.dark": "گہرا",
+    "appearance.description": "منتخب کریں کہ Suite کیسا دکھائی دے۔ اس سے آپ کی ایپس یا دستاویزات تبدیل نہیں ہوتیں۔",
+    "appearance.light": "ہلکا",
+    "appearance.system": "میرے کمپیوٹر کے مطابق",
+    "appearance.title": "ظاہری انداز",
+    "apps.databaseDescription": "مقامی ٹیبل بنائیں، فیلڈز متعین کریں، ریکارڈز کا نظم کریں اور ڈیٹا ایکسپورٹ کریں۔",
+    "apps.databaseSubtitle": "ٹیبلز اور ڈیٹا بیس",
+    "apps.formsDescription": "فارم، سروے اور کوئز بنائیں اور جوابات مقامی طور پر جمع کریں۔",
+    "apps.formsSubtitle": "فارم، سروے اور کوئز",
+    "apps.listsDescription": "پروجیکٹس، انوینٹری، روابط اور حسب ضرورت ریکارڈز کو ٹریک کریں۔",
+    "apps.listsSubtitle": "منظم فہرستیں اور ٹریکنگ",
+    "apps.loopDescription": "نوٹس، چیک لسٹیں اور پروجیکٹ کا مواد ایک مقامی ورک اسپیس میں یکجا کریں۔",
+    "apps.loopSubtitle": "پروجیکٹ ورک اسپیسز",
     "apps.notes": "نوٹس",
-    "apps.notesDescription": "یاد دہانیاں، فہرستیں اور روزمرہ خیالات محفوظ کریں۔",
-    "apps.notesSubtitle": "فوری نوٹس اور خیالات",
+    "apps.notesDescription": {
+      "shared": "یاد دہانیاں، فہرستیں اور روزمرہ خیالات محفوظ کریں۔",
+      "products": {
+        "suite": "نوٹس، صفحات، حصے، فہرستیں اور خیالات محفوظ کریں۔"
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "فوری نوٹس اور خیالات",
+      "products": {
+        "suite": "نوٹس اور نوٹ بکس"
+      }
+    },
     "apps.pages": "صفحات",
     "apps.pagesDescription": "خطوط، رپورٹس اور فارمیٹ شدہ دستاویزات بنائیں۔",
     "apps.pagesSubtitle": "دستاویزات اور تحریر",
-    "apps.sheetsDescription": "ٹیبلز، حساب کتاب اور عام فارمولوں کے ساتھ کام کریں۔",
+    "apps.plannerDescription": "کاموں کو منصوبوں، گروپس، ترجیحات اور پیش رفت کے منظر میں ترتیب دیں۔",
+    "apps.plannerSubtitle": "منصوبے اور کام",
+    "apps.sheetsDescription": {
+      "shared": "ٹیبلز، حساب کتاب اور عام فارمولوں کے ساتھ کام کریں۔",
+      "products": {
+        "suite": "ٹیبلز، حسابات، فارمولوں اور ڈیٹا کے ساتھ کام کریں۔"
+      }
+    },
     "apps.sheetsSubtitle": "اسپریڈ شیٹس اور ڈیٹا",
-    "apps.slidesDescription": "سلائیڈز کا سیٹ بنائیں اور پیش کریں۔",
-    "apps.slidesSubtitle": "پریزنٹیشنز",
+    "apps.slidesDescription": {
+      "shared": "سلائیڈز کا سیٹ بنائیں اور پیش کریں۔",
+      "products": {
+        "suite": "سلائیڈ ڈیک بنائیں، ڈیزائن کریں اور پیش کریں۔"
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "پریزنٹیشنز",
+      "products": {
+        "suite": "پریزنٹیشنز اور سلائیڈز"
+      }
+    },
+    "apps.todoDescription": "ذاتی کاموں، مقررہ تاریخوں اور روزانہ کی ترجیحات کا نظم کریں۔",
+    "apps.todoSubtitle": "ذاتی کام",
+    "bell.autoDescription": "Suite اپنی اپ ڈیٹس خود حاصل کرتا ہے، اپ ڈیٹ تیار ہونے پر آپ کو بتاتا ہے، اور Suite بند کرنے پر اسے انسٹال کرتا ہے۔ آپ کی دوسری ایپس ہمیشہ پہلے آپ سے پوچھتی ہیں۔",
+    "bell.automatic": "خودکار",
+    "bell.check": "ابھی اپ ڈیٹس چیک کریں",
+    "bell.checking": "اپ ڈیٹس تلاش کی جا رہی ہیں…",
+    "bell.clear": "سب صاف کریں",
+    "bell.empty": "ابھی تک کوئی اطلاع نہیں۔",
+    "bell.failed": "کچھ اپ ڈیٹس چیک نہیں ہو سکیں۔ اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔",
+    "bell.manual": "دستی",
+    "bell.manualDescription": "اپ ڈیٹ تیار ہونے پر ہم آپ کو بتاتے ہیں۔ جب تک آپ ”اپ ڈیٹ کریں“ منتخب نہ کریں، کچھ تبدیل نہیں ہوتا۔",
+    "bell.none": "کوئی نئی اپ ڈیٹ نہیں ہے۔",
+    "bell.title": "اطلاعات",
+    "bell.updates": "اپ ڈیٹس",
+    "card.more": "{name} کے لیے مزید اختیارات",
+    "card.newer": "{version} دستیاب ہے",
+    "card.version": "ورژن {version}",
+    "card.working": "کام جاری ہے…",
     "common.alignLeft": "بائیں سیدھ",
     "common.alignRight": "دائیں سیدھ",
     "common.bold": "بولڈ",
@@ -43,25 +107,81 @@
     "common.zoom": "زوم",
     "common.zoomIn": "زوم اِن",
     "common.zoomOut": "زوم آؤٹ",
-    "language.allInstalled": "اس فہرست کے تمام لینگویج پیک انسٹال ہیں۔",
+    "dictionary.available": "منصوبہ بند ہجے کی لغات",
+    "dictionary.count": "{total} میں سے {shown} دکھائے جا رہے ہیں۔ مزید کے لیے تلاش کریں۔",
+    "dictionary.installed": "انسٹال شدہ ہجے کی لغات",
+    "dictionary.intro": "یہ وہ زبانیں ہیں جن کی ہجے کی جانچ کا منصوبہ ہے۔ انہیں ابھی ڈاؤن لوڈ نہیں کیا جا سکتا۔",
+    "dictionary.later": "بعد میں آ رہا ہے",
+    "dictionary.licence": "لائسنس: {licence}",
+    "dictionary.noMatch": "اس تلاش سے کوئی لغت مطابقت نہیں رکھتی۔",
+    "dictionary.protected": "لغات محفوظ ہیں: ان کے الفاظ، لائسنس، ماخذ کی تفصیلات اور مصنفین کے حوالہ جات میں ترمیم، تبدیلی یا انہیں ہٹایا نہیں جا سکتا۔",
+    "dictionary.search": "زبان تلاش کریں",
+    "dictionary.title": "ہجے کی لغات",
+    "files.empty": "یہاں ابھی کچھ نہیں ہے۔ جب آپ کسی Brightdesk ایپ میں کچھ تبدیل کریں گے تو وہ یہاں ظاہر ہو گا۔",
+    "files.justNow": "ابھی ابھی",
+    "files.missing": "”{title}“ نہیں ملا۔ ہو سکتا ہے اسے {name} میں حذف کر دیا گیا ہو۔",
+    "files.notInstalled": "{name} انسٹال نہیں ہے",
+    "files.recentDescription": "آپ نے آخر میں جو تبدیل کیا وہ سب سے اوپر ہے۔ اسے اس کی ایپ میں کھولنے کے لیے کلک کریں۔",
+    "files.recentTitle": "حالیہ کام",
+    "footer.independent": "آزاد سافٹ ویئر · Microsoft سے وابستہ نہیں",
+    "home.productsDescription": "دس مخصوص ٹولز، ایک Brightdesk تجربے سے جڑے ہوئے۔",
+    "home.productsTitle": "آپ کی پروڈکٹس",
+    "home.title": "آپ کی ایپس",
+    "installed.description": "جو ایپس آپ اس وقت استعمال کر رہے ہیں وہ پہلے دکھائی جاتی ہیں۔ کوئی اور ایپ شامل کرنے کے لیے ہوم پر جائیں۔",
+    "installed.none": "اس کمپیوٹر پر ابھی تک کوئی Brightdesk ایپ انسٹال نہیں ہے۔",
+    "installed.note": "ہر ایپ ایک الگ پروگرام ہے جس کا اپنا انسٹالر، فائلیں اور اپ ڈیٹس ہیں۔ Suite انہیں کھولتا، اپ ڈیٹ کرتا اور ان انسٹال کرتا ہے۔ کسی ایپ کو ان انسٹال کرنے سے آپ کی دستاویزات برقرار رہتی ہیں۔",
+    "installed.seeAll": "تمام ایپس دیکھیں",
+    "installed.title": "آپ کی انسٹال شدہ ایپس",
+    "language.allInstalled": {
+      "shared": "اس فہرست کے تمام لینگویج پیک انسٹال ہیں۔",
+      "products": {
+        "suite": "تمام زبانیں انسٹال ہو گئی ہیں۔"
+      }
+    },
     "language.availableTitle": "دستیاب لینگویج پیکس",
-    "language.backToApps": "مصنوعات پر واپس",
-    "language.description": "Brightdesk کے مینو اور ٹولز کی زبان بدلنے کے لیے زبان کے پیک انسٹال کریں۔ اپنی دستاویزات میں املا کے لیے پروف ریڈنگ کی الگ زبان منتخب کریں۔",
+    "language.backToApps": {
+      "shared": "مصنوعات پر واپس",
+      "products": {
+        "suite": "ایپس پر واپس جائیں"
+      }
+    },
+    "language.defaultProtected": "ڈیفالٹ · محفوظ",
+    "language.description": {
+      "shared": "Brightdesk کے مینو اور ٹولز کی زبان بدلنے کے لیے زبان کے پیک انسٹال کریں۔ اپنی دستاویزات میں املا کے لیے پروف ریڈنگ کی الگ زبان منتخب کریں۔",
+      "products": {
+        "suite": "Suite کی زبان منتخب کریں۔ اپنی دستاویزات میں ہجے کے لیے الگ پروفنگ زبان منتخب کریں۔"
+      }
+    },
     "language.displayDescription": "Brightdesk کے مینو، بٹنوں اور ٹولز کی زبان تبدیل کرتا ہے۔ تبدیلیاں فوراً لاگو ہوتی ہیں۔",
     "language.displayTitle": "ڈسپلے زبان",
     "language.install": "انسٹال کریں",
     "language.installed": "انسٹال شدہ",
     "language.installedTitle": "زبان کے انسٹال شدہ پیک",
-    "language.packInstalled": "زبان کا پیک انسٹال ہو گیا۔",
+    "language.packInstalled": {
+      "shared": "زبان کا پیک انسٹال ہو گیا۔",
+      "products": {
+        "suite": "زبان انسٹال ہو گئی۔"
+      }
+    },
     "language.proofingDescription": "لکھتے وقت ہجوں کی جانچ کے لیے استعمال ہونے والی زبان مقرر کرتا ہے۔ یہ ترتیب ڈسپلے کی زبان سے الگ ہے۔",
     "language.proofingNative": "macOS وہی ہجوں کی زبانیں استعمال کرتا ہے جو macOS کی ترتیبات میں مقرر ہیں۔",
     "language.proofingSupported": "منتخب کردہ ہجوں کی لغت Brightdesk کے اس بلڈ میں معاونت یافتہ ہے۔",
     "language.proofingTitle": "پروف ریڈنگ کی زبان",
-    "language.proofingUnavailable": "یہ زبان پیک انسٹال ہے، لیکن اس بلڈ میں اس سے مطابقت رکھنے والی ہجوں کی لغت دستیاب نہیں۔ ایڈیٹر کی زبان کا ٹیگ پھر بھی مقرر کر دیا جائے گا۔",
+    "language.proofingUnavailable": {
+      "shared": "یہ زبان پیک انسٹال ہے، لیکن اس بلڈ میں اس سے مطابقت رکھنے والی ہجوں کی لغت دستیاب نہیں۔ ایڈیٹر کی زبان کا ٹیگ پھر بھی مقرر کر دیا جائے گا۔",
+      "products": {
+        "suite": "اس ورژن میں ابھی اس زبان کے لیے ہجے کی کوئی لغت نہیں ہے۔"
+      }
+    },
+    "language.protected": "انسٹال شدہ · محفوظ",
     "language.restartNotNeeded": "دوبارہ شروع کرنے کی ضرورت نہیں۔ دکھانے کی زبان فوراً بدل جاتی ہے۔",
     "language.selectDisplay": "ڈسپلے کی زبان منتخب کریں",
     "language.selectProofing": "پروف ریڈنگ کی زبان منتخب کریں",
     "language.title": "زبان کی ترتیبات",
+    "manager.done": "ہو گیا",
+    "result.latest": "ورژن {version} تازہ ترین ہے۔",
+    "result.opened": "ورژن {version} آپ کے براؤزر میں کھلا ہے۔ اسے ڈاؤن لوڈ کریں اور انسٹالر چلائیں۔",
+    "result.unreleased": "{name} ابھی جاری نہیں ہوا، اس لیے ڈاؤن لوڈ کرنے کے لیے کچھ نہیں ہے۔",
     "ribbon.design": "ڈیزائن",
     "ribbon.help": "مدد",
     "ribbon.home": "ہوم",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "میلنگز",
     "ribbon.review": "جائزہ",
     "ribbon.view": "منظر",
+    "settings.title": "ترتیبات",
+    "sidebar.applications": "ایپس",
     "sidebar.checkUpdates": "اپ ڈیٹس تلاش کریں",
+    "sidebar.files": "فائلیں",
+    "sidebar.home": "ہوم",
     "sidebar.languages": "زبانیں",
-    "top.savedOnDevice": "اس ڈیوائس پر محفوظ"
+    "sidebar.voice": "آواز",
+    "sidebar.workspace": "آپ کی ورک اسپیس",
+    "status.checking": "چیک کیا جا رہا ہے…",
+    "status.installed": "انسٹال شدہ",
+    "status.missing": "انسٹال نہیں",
+    "status.running": "زیرِ استعمال",
+    "top.savedOnDevice": "اس ڈیوائس پر محفوظ",
+    "uninstall.cancel": "منسوخ کریں",
+    "uninstall.detail": "پروگرام ہٹا دیا گیا ہے۔ آپ کی فائلیں اور دستاویزات اسی کمپیوٹر پر رہیں گی۔",
+    "uninstall.question": "اس کمپیوٹر سے {name} ان انسٹال کریں؟"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "1 فرق ملا۔ اسے نظرثانی ٹیب میں قبول یا مسترد کریں",

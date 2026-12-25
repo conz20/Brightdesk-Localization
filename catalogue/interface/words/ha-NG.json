@@ -3,16 +3,80 @@
   "locale": "ha-NG",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Ɓoye daga Canza kaya",
+    "action.install": "Girka",
+    "action.open": "Buɗe",
+    "action.show": "Nuna a Canza kaya",
+    "action.uninstall": "Cire shiri",
+    "action.update": "Sabunta",
+    "appearance.dark": "Duhu",
+    "appearance.description": "Zaɓi yadda Suite take. Wannan ba ya canza manhajojinku ko takardunku.",
+    "appearance.light": "Haske",
+    "appearance.system": "Bi kwamfutata",
+    "appearance.title": "Kamanni",
+    "apps.databaseDescription": "Ƙirƙiri teburori na gida, ayyana filaye, sarrafa bayanai kuma fitar da bayanai.",
+    "apps.databaseSubtitle": "Teburori da rumbunan bayanai",
+    "apps.formsDescription": "Ƙirƙiri fom, bincike da ƙananan jarrabawa, kuma tattara amsoshi a kwamfutarku.",
+    "apps.formsSubtitle": "Fom, bincike da ƙananan jarrabawa",
+    "apps.listsDescription": "Bi diddigin ayyuka, kayan ajiya, lambobin sadarwa da bayanai na musamman.",
+    "apps.listsSubtitle": "Jeri masu tsari da bin diddigi",
+    "apps.loopDescription": "Haɗa bayanan kula, jerin dubawa da kayan aiki na aiki wuri ɗaya a cikin wurin aiki na gida.",
+    "apps.loopSubtitle": "Wuraren aiki na ayyuka",
     "apps.notes": "Bayanai",
-    "apps.notesDescription": "Rubuta tunatarwa, jeri da tunaninka na yau da kullum.",
-    "apps.notesSubtitle": "Bayanai da shawarwari na sauri",
+    "apps.notesDescription": {
+      "shared": "Rubuta tunatarwa, jeri da tunaninka na yau da kullum.",
+      "products": {
+        "suite": "Rubuta bayanan kula, shafuka, sassa, jeri da ra'ayoyi."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Bayanai da shawarwari na sauri",
+      "products": {
+        "suite": "Bayanan kula da littattafan rubutu"
+      }
+    },
     "apps.pages": "Shafuka",
     "apps.pagesDescription": "Ƙirƙiri wasiƙu, rahotanni da daftarori masu tsari.",
     "apps.pagesSubtitle": "Daftarori da rubutu",
-    "apps.sheetsDescription": "Yi aiki da teburai, lissafe-lissafe da dabarun lissafi na yau da kullum.",
+    "apps.plannerDescription": "Tsara ayyuka cikin tsare-tsare, rukunoni, abubuwan fifiko da duban ci gaba.",
+    "apps.plannerSubtitle": "Tsare-tsare da ayyuka",
+    "apps.sheetsDescription": {
+      "shared": "Yi aiki da teburai, lissafe-lissafe da dabarun lissafi na yau da kullum.",
+      "products": {
+        "suite": "Yi aiki da teburori, lissafi, dabaru da bayanai."
+      }
+    },
     "apps.sheetsSubtitle": "Takardun lissafi da bayanai",
-    "apps.slidesDescription": "Gina kuma gabatar da silayid.",
-    "apps.slidesSubtitle": "Gabatarwa",
+    "apps.slidesDescription": {
+      "shared": "Gina kuma gabatar da silayid.",
+      "products": {
+        "suite": "Gina, tsara kuma gabatar da jerin silidi."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Gabatarwa",
+      "products": {
+        "suite": "Gabatarwa da silidi"
+      }
+    },
+    "apps.todoDescription": "Sarrafa ayyukan kanku, ranakun ƙarshe da abubuwan fifiko na yau da kullum.",
+    "apps.todoSubtitle": "Ayyukan kai",
+    "bell.autoDescription": "Suite tana samun nata sabuntawa, tana sanar da ku idan ɗaya ya shirya, kuma tana shigar da shi idan kun rufe Suite. Sauran manhajojinku koyaushe suna tambayar ku da farko.",
+    "bell.automatic": "Ta atomatik",
+    "bell.check": "Duba sabuntawa yanzu",
+    "bell.checking": "Ana duba sabuntawa…",
+    "bell.clear": "Share duka",
+    "bell.empty": "Har yanzu babu sanarwa.",
+    "bell.failed": "Ba a iya duba wasu sabuntawa ba. Duba haɗin intanet ɗinku kuma sake gwadawa.",
+    "bell.manual": "Da hannu",
+    "bell.manualDescription": "Muna sanar da ku idan sabuntawa ya shirya. Babu abin da zai canza har sai kun zaɓi Sabunta.",
+    "bell.none": "Babu sabbin sabuntawa.",
+    "bell.title": "Sanarwa",
+    "bell.updates": "Sabuntawa",
+    "card.more": "Ƙarin zaɓuɓɓuka don {name}",
+    "card.newer": "{version} tana nan",
+    "card.version": "Siga {version}",
+    "card.working": "Ana aiki…",
     "common.alignLeft": "Daidaita hagu",
     "common.alignRight": "Daidaita dama",
     "common.bold": "Mai kauri",
@@ -43,25 +107,81 @@
     "common.zoom": "Zuƙowa",
     "common.zoomIn": "Zuƙo kusa",
     "common.zoomOut": "Zuƙo nesa",
-    "language.allInstalled": "An shigar da duk fakitin harshe da ke cikin wannan kundin.",
+    "dictionary.available": "Ƙamus na haruffa da aka tsara",
+    "dictionary.count": "Ana nuna {shown} daga {total}. Yi bincike don samun ƙari.",
+    "dictionary.installed": "Ƙamus na haruffa da aka shigar",
+    "dictionary.intro": "Waɗannan su ne harsunan da aka tsara don duba haruffa. Ba za a iya sauke su ba tukuna.",
+    "dictionary.later": "Na nan tafe",
+    "dictionary.licence": "Lasisi: {licence}",
+    "dictionary.noMatch": "Babu ƙamus da ya dace da wannan bincike.",
+    "dictionary.protected": "An kare ƙamus: ba za a iya gyara, maye gurbi ko cire kalmominsu, lasisinsu, bayanan tushensu da sunayen marubutansu ba.",
+    "dictionary.search": "Nemo harshe",
+    "dictionary.title": "Ƙamus na haruffa",
+    "files.empty": "Babu komai a nan tukuna. Idan kun canza wani abu a manhajar Brightdesk, zai bayyana a nan.",
+    "files.justNow": "Yanzu-yanzu",
+    "files.missing": "Ba a sami “{title}” ba. Wataƙila an goge shi a {name}.",
+    "files.notInstalled": "Ba a shigar da {name} ba",
+    "files.recentDescription": "Abin da kuka canza na ƙarshe yana sama. Danna shi don buɗe manhajarsa.",
+    "files.recentTitle": "Ayyukan baya-bayan nan",
+    "footer.independent": "Manhaja mai zaman kanta · Ba ta da alaƙa da Microsoft",
+    "home.productsDescription": "Kayan aiki goma masu manufa, haɗe da ƙwarewar Brightdesk ɗaya.",
+    "home.productsTitle": "Kayayyakinku",
+    "home.title": "Manhajojinku",
+    "installed.description": "Manhajojin da kuke amfani da su yanzu ne suke zuwa farko. Don ƙara wata manhaja, je zuwa Gida.",
+    "installed.none": "Har yanzu ba a shigar da wata manhajar Brightdesk a wannan kwamfuta ba.",
+    "installed.note": "Kowace manhaja shiri ne daban mai nasa mai shigarwa, fayiloli da sabuntawa. Suite tana buɗe su, tana sabunta su kuma tana cire su. Cire manhaja yana adana takardunku.",
+    "installed.seeAll": "Duba duk manhajoji",
+    "installed.title": "Manhajojinku da aka shigar",
+    "language.allInstalled": {
+      "shared": "An shigar da duk fakitin harshe da ke cikin wannan kundin.",
+      "products": {
+        "suite": "An shigar da dukkan harsuna."
+      }
+    },
     "language.availableTitle": "Fakitin harshe da ake da su",
-    "language.backToApps": "Koma ga manhajoji",
-    "language.description": "Girka kunshin harsuna don sauya menu da kayan aikin Brightdesk. Zaɓi wani harshen duba rubutu daban don duba rubutun takardunka.",
+    "language.backToApps": {
+      "shared": "Koma ga manhajoji",
+      "products": {
+        "suite": "Koma zuwa manhajoji"
+      }
+    },
+    "language.defaultProtected": "Na asali · an kare",
+    "language.description": {
+      "shared": "Girka kunshin harsuna don sauya menu da kayan aikin Brightdesk. Zaɓi wani harshen duba rubutu daban don duba rubutun takardunka.",
+      "products": {
+        "suite": "Zaɓi harshen Suite. Zaɓi wani harshe daban na gyaran rubutu don haruffan takardunku."
+      }
+    },
     "language.displayDescription": "Yana canza harshen da ake amfani da shi a menu, maɓallai da kayan aikin Brightdesk. Canje-canje suna fara aiki nan take.",
     "language.displayTitle": "Harshen nunawa",
     "language.install": "Girka",
     "language.installed": "An girka",
     "language.installedTitle": "Kunshin harsuna da aka girka",
-    "language.packInstalled": "An girka kunshin harshe.",
+    "language.packInstalled": {
+      "shared": "An girka kunshin harshe.",
+      "products": {
+        "suite": "An shigar da harshe."
+      }
+    },
     "language.proofingDescription": "Yana saita harshen da ake amfani da shi wajen duba rubutu yayin da kake rubutu. Wannan saitin daban yake da harshen nunawa.",
     "language.proofingNative": "macOS yana amfani da harsunan duba rubutu da aka saita a saitunan macOS.",
     "language.proofingSupported": "Wannan ginin Brightdesk yana tallafa wa ƙamus ɗin rubutu da aka zaɓa.",
     "language.proofingTitle": "Harshen duba rubutu",
-    "language.proofingUnavailable": "An shigar da wannan fakitin harshen, amma babu ƙamus ɗin rubutu da ya dace da shi a wannan ginin. Duk da haka za a saita alamar harshen editan.",
+    "language.proofingUnavailable": {
+      "shared": "An shigar da wannan fakitin harshen, amma babu ƙamus ɗin rubutu da ya dace da shi a wannan ginin. Duk da haka za a saita alamar harshen editan.",
+      "products": {
+        "suite": "Har yanzu babu ƙamus na haruffa don wannan harshe a wannan sigar."
+      }
+    },
+    "language.protected": "An shigar · an kare",
     "language.restartNotNeeded": "Ba a buƙatar sake kunnawa. Harshen nuni yana canjawa nan take.",
     "language.selectDisplay": "Zaɓi harshen nunawa",
     "language.selectProofing": "Zaɓi harshen duba rubutu",
     "language.title": "Saitunan harshe",
+    "manager.done": "An gama",
+    "result.latest": "Siga {version} ita ce sabuwa.",
+    "result.opened": "Siga {version} tana buɗe a burauzarku. Sauke ta kuma gudanar da mai shigarwa.",
+    "result.unreleased": "Ba a fitar da {name} ba tukuna, don haka babu abin saukewa.",
     "ribbon.design": "Zane",
     "ribbon.help": "Taimako",
     "ribbon.home": "Gida",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Aika wasiƙu",
     "ribbon.review": "Bita",
     "ribbon.view": "Duba",
+    "settings.title": "Saituna",
+    "sidebar.applications": "Manhajoji",
     "sidebar.checkUpdates": "Duba sabuntawa",
+    "sidebar.files": "Fayiloli",
+    "sidebar.home": "Gida",
     "sidebar.languages": "Harsuna",
-    "top.savedOnDevice": "An ajiye a wannan na'ura"
+    "sidebar.voice": "Murya",
+    "sidebar.workspace": "WURIN AIKINKA",
+    "status.checking": "Ana dubawa…",
+    "status.installed": "An girka",
+    "status.missing": "Ba a girka ba",
+    "status.running": "Ana amfani da shi",
+    "top.savedOnDevice": "An ajiye a wannan na'ura",
+    "uninstall.cancel": "Soke",
+    "uninstall.detail": "An cire shirin. Fayilolinku da takardunku suna nan a wannan kwamfuta.",
+    "uninstall.question": "A cire {name} daga wannan kwamfuta?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "An sami bambanci 1. Karɓa ko ka ƙi su a shafin Bita",

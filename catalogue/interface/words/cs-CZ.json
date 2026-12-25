@@ -3,16 +3,80 @@
   "locale": "cs-CZ",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Skrýt v nabídce Přepnout produkt",
+    "action.install": "Nainstalovat",
+    "action.open": "Otevřít",
+    "action.show": "Zobrazit v nabídce Přepnout produkt",
+    "action.uninstall": "Odinstalovat",
+    "action.update": "Aktualizovat",
+    "appearance.dark": "Tmavý",
+    "appearance.description": "Vyberte vzhled Suite. Vaše aplikace a dokumenty se tím nezmění.",
+    "appearance.light": "Světlý",
+    "appearance.system": "Podle počítače",
+    "appearance.title": "Vzhled",
+    "apps.databaseDescription": "Vytvářejte místní tabulky, definujte pole, spravujte záznamy a exportujte data.",
+    "apps.databaseSubtitle": "Tabulky a databáze",
+    "apps.formsDescription": "Vytvářejte formuláře, průzkumy a kvízy a shromažďujte odpovědi místně.",
+    "apps.formsSubtitle": "Formuláře, průzkumy a kvízy",
+    "apps.listsDescription": "Sledujte projekty, inventáře, kontakty a vlastní záznamy.",
+    "apps.listsSubtitle": "Strukturované seznamy a sledování",
+    "apps.loopDescription": "Spojte poznámky, kontrolní seznamy a projektové materiály v jednom místním pracovním prostoru.",
+    "apps.loopSubtitle": "Projektové pracovní prostory",
     "apps.notes": "Poznámky",
-    "apps.notesDescription": "Zaznamenávejte připomínky, seznamy a každodenní myšlenky.",
-    "apps.notesSubtitle": "Rychlé poznámky a nápady",
+    "apps.notesDescription": {
+      "shared": "Zaznamenávejte připomínky, seznamy a každodenní myšlenky.",
+      "products": {
+        "suite": "Zaznamenávejte poznámky, stránky, oddíly, seznamy a nápady."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Rychlé poznámky a nápady",
+      "products": {
+        "suite": "Poznámky a poznámkové bloky"
+      }
+    },
     "apps.pages": "Stránky",
     "apps.pagesDescription": "Vytvářejte dopisy, zprávy a formátované dokumenty.",
     "apps.pagesSubtitle": "Dokumenty a psaní",
-    "apps.sheetsDescription": "Pracujte s tabulkami, výpočty a běžnými vzorci.",
+    "apps.plannerDescription": "Uspořádejte úkoly do plánů, skupin, priorit a zobrazení průběhu.",
+    "apps.plannerSubtitle": "Plány a úkoly",
+    "apps.sheetsDescription": {
+      "shared": "Pracujte s tabulkami, výpočty a běžnými vzorci.",
+      "products": {
+        "suite": "Pracujte s tabulkami, výpočty, vzorci a daty."
+      }
+    },
     "apps.sheetsSubtitle": "Tabulky a data",
-    "apps.slidesDescription": "Vytvořte a předveďte sadu snímků.",
-    "apps.slidesSubtitle": "Prezentace",
+    "apps.slidesDescription": {
+      "shared": "Vytvořte a předveďte sadu snímků.",
+      "products": {
+        "suite": "Vytvářejte, navrhujte a předvádějte prezentace."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Prezentace",
+      "products": {
+        "suite": "Prezentace a snímky"
+      }
+    },
+    "apps.todoDescription": "Spravujte osobní úkoly, termíny a denní priority.",
+    "apps.todoSubtitle": "Osobní úkoly",
+    "bell.autoDescription": "Suite si stahuje vlastní aktualizace, oznámí vám, když je některá připravená, a nainstaluje ji, když Suite zavřete. Ostatní aplikace se vás vždy nejdřív zeptají.",
+    "bell.automatic": "Automaticky",
+    "bell.check": "Zkontrolovat aktualizace",
+    "bell.checking": "Vyhledávají se aktualizace…",
+    "bell.clear": "Vymazat vše",
+    "bell.empty": "Zatím žádná oznámení.",
+    "bell.failed": "Některé aktualizace nebylo možné zkontrolovat. Zkontrolujte připojení k internetu a zkuste to znovu.",
+    "bell.manual": "Ručně",
+    "bell.manualDescription": "Dáme vám vědět, až bude aktualizace připravená. Nic se nezmění, dokud nevyberete Aktualizovat.",
+    "bell.none": "Žádné nové aktualizace nejsou k dispozici.",
+    "bell.title": "Oznámení",
+    "bell.updates": "Aktualizace",
+    "card.more": "Další možnosti pro {name}",
+    "card.newer": "Je k dispozici verze {version}",
+    "card.version": "Verze {version}",
+    "card.working": "Probíhá…",
     "common.alignLeft": "Zarovnat vlevo",
     "common.alignRight": "Zarovnat vpravo",
     "common.bold": "Tučné",
@@ -43,25 +107,81 @@
     "common.zoom": "Lupa",
     "common.zoomIn": "Přiblížit",
     "common.zoomOut": "Oddálit",
-    "language.allInstalled": "Všechny jazykové balíčky z tohoto katalogu jsou nainstalované.",
+    "dictionary.available": "Plánované slovníky pravopisu",
+    "dictionary.count": "Zobrazeno {shown} z {total}. Další najdete vyhledáváním.",
+    "dictionary.installed": "Nainstalované slovníky pravopisu",
+    "dictionary.intro": "Toto jsou jazyky plánované pro kontrolu pravopisu. Zatím je nelze stáhnout.",
+    "dictionary.later": "Připravujeme",
+    "dictionary.licence": "Licence: {licence}",
+    "dictionary.noMatch": "Hledání neodpovídá žádný slovník.",
+    "dictionary.protected": "Slovníky jsou chráněné: jejich slova, licence, údaje o zdroji a uvedení autorů nelze upravit, nahradit ani odebrat.",
+    "dictionary.search": "Najít jazyk",
+    "dictionary.title": "Slovníky pravopisu",
+    "files.empty": "Zatím tu nic není. Když něco změníte v aplikaci Brightdesk, zobrazí se to tady.",
+    "files.justNow": "Právě teď",
+    "files.missing": "„{title}“ nebylo nalezeno. Možná bylo odstraněno v {name}.",
+    "files.notInstalled": "{name} není nainstalován",
+    "files.recentDescription": "Naposledy změněné položky jsou nahoře. Kliknutím otevřete příslušnou aplikaci.",
+    "files.recentTitle": "Nedávná práce",
+    "footer.independent": "Nezávislý software · Bez vazby na společnost Microsoft",
+    "home.productsDescription": "Deset zaměřených nástrojů propojených jedním prostředím Brightdesk.",
+    "home.productsTitle": "Vaše produkty",
+    "home.title": "Vaše aplikace",
+    "installed.description": "Aplikace, které právě používáte, jsou na začátku. Chcete-li přidat další aplikaci, přejděte na Domů.",
+    "installed.none": "V tomto počítači zatím nejsou nainstalované žádné aplikace Brightdesk.",
+    "installed.note": "Každá aplikace je samostatný program s vlastním instalačním programem, soubory a aktualizacemi. Suite je otevírá, aktualizuje a odinstalovává. Při odinstalaci aplikace zůstanou vaše dokumenty zachovány.",
+    "installed.seeAll": "Zobrazit všechny aplikace",
+    "installed.title": "Vaše nainstalované aplikace",
+    "language.allInstalled": {
+      "shared": "Všechny jazykové balíčky z tohoto katalogu jsou nainstalované.",
+      "products": {
+        "suite": "Všechny jazyky jsou nainstalované."
+      }
+    },
     "language.availableTitle": "Dostupné jazykové balíčky",
-    "language.backToApps": "Zpět na produkty",
-    "language.description": "Instalací jazykových balíčků změníte jazyk nabídek a nástrojů Brightdesk. Pro kontrolu pravopisu v dokumentech zvolte samostatný jazyk kontroly.",
+    "language.backToApps": {
+      "shared": "Zpět na produkty",
+      "products": {
+        "suite": "Zpět na aplikace"
+      }
+    },
+    "language.defaultProtected": "Výchozí · chráněno",
+    "language.description": {
+      "shared": "Instalací jazykových balíčků změníte jazyk nabídek a nástrojů Brightdesk. Pro kontrolu pravopisu v dokumentech zvolte samostatný jazyk kontroly.",
+      "products": {
+        "suite": "Vyberte jazyk Suite. Pro kontrolu pravopisu v dokumentech vyberte samostatný jazyk kontroly pravopisu."
+      }
+    },
     "language.displayDescription": "Změní jazyk nabídek, tlačítek a nástrojů Brightdesk. Změny se projeví hned.",
     "language.displayTitle": "Jazyk zobrazení",
     "language.install": "Nainstalovat",
     "language.installed": "Nainstalováno",
     "language.installedTitle": "Nainstalované jazykové balíčky",
-    "language.packInstalled": "Jazykový balíček byl nainstalován.",
+    "language.packInstalled": {
+      "shared": "Jazykový balíček byl nainstalován.",
+      "products": {
+        "suite": "Jazyk byl nainstalován."
+      }
+    },
     "language.proofingDescription": "Nastaví jazyk kontroly pravopisu při psaní. Toto nastavení je nezávislé na jazyku zobrazení.",
     "language.proofingNative": "macOS používá jazyky kontroly pravopisu nastavené v nastavení systému macOS.",
     "language.proofingSupported": "Vybraný pravopisný slovník je v tomto sestavení Brightdesk podporován.",
     "language.proofingTitle": "Jazyk kontroly pravopisu",
-    "language.proofingUnavailable": "Tento jazykový balíček je nainstalovaný, ale odpovídající pravopisný slovník v tomto sestavení není k dispozici. Jazykové označení v editoru se přesto nastaví.",
+    "language.proofingUnavailable": {
+      "shared": "Tento jazykový balíček je nainstalovaný, ale odpovídající pravopisný slovník v tomto sestavení není k dispozici. Jazykové označení v editoru se přesto nastaví.",
+      "products": {
+        "suite": "Pro tento jazyk zatím v této verzi není slovník pravopisu."
+      }
+    },
+    "language.protected": "Nainstalováno · chráněno",
     "language.restartNotNeeded": "Restart není potřeba. Jazyk zobrazení se změní okamžitě.",
     "language.selectDisplay": "Vyberte jazyk zobrazení",
     "language.selectProofing": "Vyberte jazyk kontroly pravopisu",
     "language.title": "Nastavení jazyka",
+    "manager.done": "Hotovo",
+    "result.latest": "Verze {version} je nejnovější.",
+    "result.opened": "Verze {version} je otevřená v prohlížeči. Stáhněte ji a spusťte instalační program.",
+    "result.unreleased": "{name} zatím nebyl vydán, takže není co stáhnout.",
     "ribbon.design": "Návrh",
     "ribbon.help": "Nápověda",
     "ribbon.home": "Domů",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Korespondence",
     "ribbon.review": "Revize",
     "ribbon.view": "Zobrazení",
+    "settings.title": "Nastavení",
+    "sidebar.applications": "Aplikace",
     "sidebar.checkUpdates": "Zkontrolovat aktualizace",
+    "sidebar.files": "Soubory",
+    "sidebar.home": "Domů",
     "sidebar.languages": "Jazyky",
-    "top.savedOnDevice": "Uloženo v tomto zařízení"
+    "sidebar.voice": "Hlas",
+    "sidebar.workspace": "VÁŠ PRACOVNÍ PROSTOR",
+    "status.checking": "Kontroluje se…",
+    "status.installed": "Nainstalováno",
+    "status.missing": "Nenainstalováno",
+    "status.running": "Používá se",
+    "top.savedOnDevice": "Uloženo v tomto zařízení",
+    "uninstall.cancel": "Zrušit",
+    "uninstall.detail": "Program byl odebrán. Vaše soubory a dokumenty zůstávají v tomto počítači.",
+    "uninstall.question": "Odinstalovat {name} z tohoto počítače?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "Nalezen 1 rozdíl. Přijměte ho nebo odmítněte na kartě Revize",

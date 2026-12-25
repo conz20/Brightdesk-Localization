@@ -3,16 +3,80 @@
   "locale": "fa-IR",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "پنهان کردن از «تغییر محصول»",
+    "action.install": "نصب",
+    "action.open": "باز کردن",
+    "action.show": "نمایش در «تغییر محصول»",
+    "action.uninstall": "حذف نصب",
+    "action.update": "به‌روزرسانی",
+    "appearance.dark": "تیره",
+    "appearance.description": "ظاهر مجموعه را انتخاب کنید. این کار برنامه‌ها یا اسناد شما را تغییر نمی‌دهد.",
+    "appearance.light": "روشن",
+    "appearance.system": "مطابق رایانه من",
+    "appearance.title": "ظاهر",
+    "apps.databaseDescription": "جدول‌های محلی بسازید، فیلدها را تعریف کنید، رکوردها را مدیریت کنید و داده‌ها را صادر کنید.",
+    "apps.databaseSubtitle": "جدول‌ها و پایگاه‌های داده",
+    "apps.formsDescription": "فرم، نظرسنجی و آزمونک بسازید و پاسخ‌ها را به‌صورت محلی جمع‌آوری کنید.",
+    "apps.formsSubtitle": "فرم‌ها، نظرسنجی‌ها و آزمونک‌ها",
+    "apps.listsDescription": "پروژه‌ها، موجودی‌ها، مخاطبان و رکوردهای سفارشی را پیگیری کنید.",
+    "apps.listsSubtitle": "فهرست‌های ساختاریافته و پیگیری",
+    "apps.loopDescription": "یادداشت‌ها، فهرست‌های بررسی و مطالب پروژه را در یک فضای کاری محلی گرد هم آورید.",
+    "apps.loopSubtitle": "فضاهای کاری پروژه",
     "apps.notes": "یادداشت‌ها",
-    "apps.notesDescription": "یادآوری‌ها، فهرست‌ها و فکرهای روزمره را ثبت کنید.",
-    "apps.notesSubtitle": "یادداشت‌ها و ایده‌های سریع",
+    "apps.notesDescription": {
+      "shared": "یادآوری‌ها، فهرست‌ها و فکرهای روزمره را ثبت کنید.",
+      "products": {
+        "suite": "یادداشت‌ها، صفحه‌ها، بخش‌ها، فهرست‌ها و ایده‌ها را ثبت کنید."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "یادداشت‌ها و ایده‌های سریع",
+      "products": {
+        "suite": "یادداشت‌ها و دفترچه‌ها"
+      }
+    },
     "apps.pages": "صفحه‌ها",
     "apps.pagesDescription": "نامه، گزارش و سندهای قالب‌بندی‌شده بسازید.",
     "apps.pagesSubtitle": "سندها و نگارش",
-    "apps.sheetsDescription": "با جدول‌ها، محاسبات و فرمول‌های رایج کار کنید.",
+    "apps.plannerDescription": "کارها را در قالب برنامه‌ها، دسته‌ها، اولویت‌ها و نماهای پیشرفت سازمان‌دهی کنید.",
+    "apps.plannerSubtitle": "برنامه‌ها و کارها",
+    "apps.sheetsDescription": {
+      "shared": "با جدول‌ها، محاسبات و فرمول‌های رایج کار کنید.",
+      "products": {
+        "suite": "با جدول‌ها، محاسبات، فرمول‌ها و داده‌ها کار کنید."
+      }
+    },
     "apps.sheetsSubtitle": "صفحه‌گسترده‌ها و داده‌ها",
-    "apps.slidesDescription": "مجموعه‌ای از اسلایدها بسازید و ارائه دهید.",
-    "apps.slidesSubtitle": "ارائه‌ها",
+    "apps.slidesDescription": {
+      "shared": "مجموعه‌ای از اسلایدها بسازید و ارائه دهید.",
+      "products": {
+        "suite": "مجموعه اسلایدها را بسازید، طراحی کنید و ارائه دهید."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "ارائه‌ها",
+      "products": {
+        "suite": "ارائه‌ها و اسلایدها"
+      }
+    },
+    "apps.todoDescription": "کارهای شخصی، موعدها و اولویت‌های روزانه را مدیریت کنید.",
+    "apps.todoSubtitle": "کارهای شخصی",
+    "bell.autoDescription": "مجموعه به‌روزرسانی‌های خود را دریافت می‌کند، وقتی یکی آماده باشد به شما خبر می‌دهد و هنگام بستن مجموعه آن را نصب می‌کند. برنامه‌های دیگر شما همیشه اول از شما می‌پرسند.",
+    "bell.automatic": "خودکار",
+    "bell.check": "اکنون به‌روزرسانی‌ها را بررسی کن",
+    "bell.checking": "در حال بررسی به‌روزرسانی…",
+    "bell.clear": "پاک کردن همه",
+    "bell.empty": "هنوز اعلانی وجود ندارد.",
+    "bell.failed": "برخی به‌روزرسانی‌ها بررسی نشدند. اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید.",
+    "bell.manual": "دستی",
+    "bell.manualDescription": "وقتی به‌روزرسانی آماده باشد به شما خبر می‌دهیم. تا «به‌روزرسانی» را انتخاب نکنید، چیزی تغییر نمی‌کند.",
+    "bell.none": "به‌روزرسانی تازه‌ای وجود ندارد.",
+    "bell.title": "اعلان‌ها",
+    "bell.updates": "به‌روزرسانی‌ها",
+    "card.more": "گزینه‌های بیشتر برای {name}",
+    "card.newer": "{version} در دسترس است",
+    "card.version": "نسخهٔ {version}",
+    "card.working": "در حال انجام…",
     "common.alignLeft": "چپ‌چین",
     "common.alignRight": "راست‌چین",
     "common.bold": "پررنگ",
@@ -43,25 +107,81 @@
     "common.zoom": "بزرگ‌نمایی",
     "common.zoomIn": "بزرگ‌نمایی",
     "common.zoomOut": "کوچک‌نمایی",
-    "language.allInstalled": "همهٔ بسته‌های زبان این فهرست نصب شده‌اند.",
+    "dictionary.available": "واژه‌نامه‌های املایی برنامه‌ریزی‌شده",
+    "dictionary.count": "نمایش {shown} از {total}. برای یافتن موارد بیشتر جستجو کنید.",
+    "dictionary.installed": "واژه‌نامه‌های املایی نصب‌شده",
+    "dictionary.intro": "این‌ها زبان‌هایی هستند که برای بررسی املا برنامه‌ریزی شده‌اند. هنوز قابل بارگیری نیستند.",
+    "dictionary.later": "به‌زودی",
+    "dictionary.licence": "مجوز: {licence}",
+    "dictionary.noMatch": "هیچ واژه‌نامه‌ای با این جستجو مطابقت ندارد.",
+    "dictionary.protected": "واژه‌نامه‌ها محافظت‌شده‌اند: واژه‌ها، مجوزها، جزئیات منبع و نام پدیدآورندگان آن‌ها را نمی‌توان ویرایش، جایگزین یا حذف کرد.",
+    "dictionary.search": "یافتن زبان",
+    "dictionary.title": "واژه‌نامه‌های املایی",
+    "files.empty": "هنوز چیزی اینجا نیست. وقتی چیزی را در یک برنامهٔ Brightdesk تغییر دهید، اینجا نمایش داده می‌شود.",
+    "files.justNow": "همین الان",
+    "files.missing": "«{title}» پیدا نشد. ممکن است در {name} حذف شده باشد.",
+    "files.notInstalled": "{name} نصب نشده است",
+    "files.recentDescription": "آخرین چیزی که تغییر دادید در بالا است. برای باز کردن برنامه‌اش روی آن کلیک کنید.",
+    "files.recentTitle": "کارهای اخیر",
+    "footer.independent": "نرم‌افزار مستقل · بدون وابستگی به Microsoft",
+    "home.productsDescription": "ده ابزار متمرکز، پیوسته در یک تجربهٔ Brightdesk.",
+    "home.productsTitle": "محصولات شما",
+    "home.title": "برنامه‌های شما",
+    "installed.description": "برنامه‌هایی که اکنون استفاده می‌کنید اول می‌آیند. برای افزودن برنامهٔ دیگر، به خانه بروید.",
+    "installed.none": "هنوز هیچ برنامهٔ Brightdesk روی این رایانه نصب نشده است.",
+    "installed.note": "هر برنامه یک برنامهٔ جداگانه با نصب‌کننده، پرونده‌ها و به‌روزرسانی‌های خود است. مجموعه آن‌ها را باز، به‌روزرسانی و حذف می‌کند. با حذف یک برنامه، اسناد شما حفظ می‌شوند.",
+    "installed.seeAll": "دیدن همهٔ برنامه‌ها",
+    "installed.title": "برنامه‌های نصب‌شدهٔ شما",
+    "language.allInstalled": {
+      "shared": "همهٔ بسته‌های زبان این فهرست نصب شده‌اند.",
+      "products": {
+        "suite": "همهٔ زبان‌ها نصب شده‌اند."
+      }
+    },
     "language.availableTitle": "بسته‌های زبان موجود",
-    "language.backToApps": "بازگشت به محصولات",
-    "language.description": "برای تغییر زبان منوها و ابزارهای Brightdesk بسته زبان نصب کنید. برای غلط‌یابی املای سندهایتان، زبان ویرایش جداگانه‌ای انتخاب کنید.",
+    "language.backToApps": {
+      "shared": "بازگشت به محصولات",
+      "products": {
+        "suite": "بازگشت به برنامه‌ها"
+      }
+    },
+    "language.defaultProtected": "پیش‌فرض · محافظت‌شده",
+    "language.description": {
+      "shared": "برای تغییر زبان منوها و ابزارهای Brightdesk بسته زبان نصب کنید. برای غلط‌یابی املای سندهایتان، زبان ویرایش جداگانه‌ای انتخاب کنید.",
+      "products": {
+        "suite": "زبان مجموعه را انتخاب کنید. برای املای اسنادتان یک زبان بازبینی جداگانه انتخاب کنید."
+      }
+    },
     "language.displayDescription": "زبان منوها، دکمه‌ها و ابزارهای Brightdesk را تغییر می‌دهد. تغییرات بی‌درنگ اعمال می‌شوند.",
     "language.displayTitle": "زبان نمایش",
     "language.install": "نصب",
     "language.installed": "نصب‌شده",
     "language.installedTitle": "بسته‌های زبان نصب‌شده",
-    "language.packInstalled": "بسته زبان نصب شد.",
+    "language.packInstalled": {
+      "shared": "بسته زبان نصب شد.",
+      "products": {
+        "suite": "زبان نصب شد."
+      }
+    },
     "language.proofingDescription": "زبان غلط‌یابی املایی هنگام نوشتن را تعیین می‌کند. این تنظیم از زبان نمایش جداست.",
     "language.proofingNative": "macOS از زبان‌های املایی تعیین‌شده در تنظیمات macOS استفاده می‌کند.",
     "language.proofingSupported": "واژه‌نامه املایی انتخاب‌شده در این ساخت Brightdesk پشتیبانی می‌شود.",
     "language.proofingTitle": "زبان بازبینی",
-    "language.proofingUnavailable": "این بسته زبان نصب شده است، اما واژه‌نامه املایی متناظر در این ساخت موجود نیست. برچسب زبان ویرایشگر با این حال تنظیم می‌شود.",
+    "language.proofingUnavailable": {
+      "shared": "این بسته زبان نصب شده است، اما واژه‌نامه املایی متناظر در این ساخت موجود نیست. برچسب زبان ویرایشگر با این حال تنظیم می‌شود.",
+      "products": {
+        "suite": "در این نسخه هنوز واژه‌نامهٔ املایی برای این زبان وجود ندارد."
+      }
+    },
+    "language.protected": "نصب‌شده · محافظت‌شده",
     "language.restartNotNeeded": "نیازی به راه‌اندازی دوباره نیست. زبان نمایش بلافاصله تغییر می‌کند.",
     "language.selectDisplay": "انتخاب زبان نمایش",
     "language.selectProofing": "انتخاب زبان غلط‌گیری",
     "language.title": "تنظیمات زبان",
+    "manager.done": "انجام شد",
+    "result.latest": "نسخهٔ {version} جدیدترین نسخه است.",
+    "result.opened": "نسخهٔ {version} در مرورگر شما باز است. آن را بارگیری کنید و نصب‌کننده را اجرا کنید.",
+    "result.unreleased": "{name} هنوز منتشر نشده است، بنابراین چیزی برای بارگیری وجود ندارد.",
     "ribbon.design": "طراحی",
     "ribbon.help": "راهنما",
     "ribbon.home": "خانه",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "مکاتبات",
     "ribbon.review": "بازبینی",
     "ribbon.view": "نما",
+    "settings.title": "تنظیمات",
+    "sidebar.applications": "برنامه‌ها",
     "sidebar.checkUpdates": "بررسی به‌روزرسانی",
+    "sidebar.files": "پرونده‌ها",
+    "sidebar.home": "خانه",
     "sidebar.languages": "زبان‌ها",
-    "top.savedOnDevice": "روی این دستگاه ذخیره شد"
+    "sidebar.voice": "صدا",
+    "sidebar.workspace": "فضای کار شما",
+    "status.checking": "در حال بررسی…",
+    "status.installed": "نصب‌شده",
+    "status.missing": "نصب نشده",
+    "status.running": "در حال استفاده",
+    "top.savedOnDevice": "روی این دستگاه ذخیره شد",
+    "uninstall.cancel": "لغو",
+    "uninstall.detail": "برنامه حذف شد. پرونده‌ها و اسناد شما روی این رایانه باقی می‌مانند.",
+    "uninstall.question": "{name} از این رایانه حذف شود؟"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "۱ تفاوت پیدا شد. آن را در زبانهٔ «بازبینی» بپذیرید یا رد کنید",

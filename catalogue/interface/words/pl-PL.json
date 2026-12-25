@@ -3,16 +3,80 @@
   "locale": "pl-PL",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Ukryj w menu Przełącz produkt",
+    "action.install": "Zainstaluj",
+    "action.open": "Otwórz",
+    "action.show": "Pokaż w menu Przełącz produkt",
+    "action.uninstall": "Odinstaluj",
+    "action.update": "Aktualizuj",
+    "appearance.dark": "Ciemny",
+    "appearance.description": "Wybierz wygląd programu Suite. Nie zmienia to Twoich aplikacji ani dokumentów.",
+    "appearance.light": "Jasny",
+    "appearance.system": "Jak na komputerze",
+    "appearance.title": "Wygląd",
+    "apps.databaseDescription": "Twórz lokalne tabele, definiuj pola, zarządzaj rekordami i eksportuj dane.",
+    "apps.databaseSubtitle": "Tabele i bazy danych",
+    "apps.formsDescription": "Twórz formularze, ankiety i quizy oraz zbieraj odpowiedzi lokalnie.",
+    "apps.formsSubtitle": "Formularze, ankiety i quizy",
+    "apps.listsDescription": "Śledź projekty, inwentarze, kontakty i własne rekordy.",
+    "apps.listsSubtitle": "Listy strukturalne i śledzenie",
+    "apps.loopDescription": "Zbierz notatki, listy kontrolne i materiały projektowe w jednym lokalnym obszarze roboczym.",
+    "apps.loopSubtitle": "Obszary robocze projektów",
     "apps.notes": "Notatki",
-    "apps.notesDescription": "Zapisuj przypomnienia, listy i codzienne myśli.",
-    "apps.notesSubtitle": "Szybkie notatki i pomysły",
+    "apps.notesDescription": {
+      "shared": "Zapisuj przypomnienia, listy i codzienne myśli.",
+      "products": {
+        "suite": "Zapisuj notatki, strony, sekcje, listy i pomysły."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Szybkie notatki i pomysły",
+      "products": {
+        "suite": "Notatki i notesy"
+      }
+    },
     "apps.pages": "Strony",
     "apps.pagesDescription": "Twórz listy, raporty i sformatowane dokumenty.",
     "apps.pagesSubtitle": "Dokumenty i pisanie",
-    "apps.sheetsDescription": "Pracuj z tabelami, obliczeniami i popularnymi formułami.",
+    "apps.plannerDescription": "Organizuj zadania w plany, grupy, priorytety i widoki postępu.",
+    "apps.plannerSubtitle": "Plany i zadania",
+    "apps.sheetsDescription": {
+      "shared": "Pracuj z tabelami, obliczeniami i popularnymi formułami.",
+      "products": {
+        "suite": "Pracuj z tabelami, obliczeniami, formułami i danymi."
+      }
+    },
     "apps.sheetsSubtitle": "Arkusze kalkulacyjne i dane",
-    "apps.slidesDescription": "Twórz i prezentuj slajdy.",
-    "apps.slidesSubtitle": "Prezentacje",
+    "apps.slidesDescription": {
+      "shared": "Twórz i prezentuj slajdy.",
+      "products": {
+        "suite": "Twórz, projektuj i prezentuj pokazy slajdów."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Prezentacje",
+      "products": {
+        "suite": "Prezentacje i slajdy"
+      }
+    },
+    "apps.todoDescription": "Zarządzaj zadaniami osobistymi, terminami i codziennymi priorytetami.",
+    "apps.todoSubtitle": "Zadania osobiste",
+    "bell.autoDescription": "Suite pobiera własne aktualizacje, informuje, gdy któraś jest gotowa, i instaluje ją po zamknięciu programu Suite. Pozostałe aplikacje zawsze najpierw pytają.",
+    "bell.automatic": "Automatycznie",
+    "bell.check": "Sprawdź aktualizacje teraz",
+    "bell.checking": "Sprawdzanie aktualizacji…",
+    "bell.clear": "Wyczyść wszystko",
+    "bell.empty": "Brak powiadomień.",
+    "bell.failed": "Nie udało się sprawdzić niektórych aktualizacji. Sprawdź połączenie z internetem i spróbuj ponownie.",
+    "bell.manual": "Ręcznie",
+    "bell.manualDescription": "Poinformujemy Cię, gdy aktualizacja będzie gotowa. Nic się nie zmieni, dopóki nie wybierzesz opcji Aktualizuj.",
+    "bell.none": "Brak nowych aktualizacji.",
+    "bell.title": "Powiadomienia",
+    "bell.updates": "Aktualizacje",
+    "card.more": "Więcej opcji dla {name}",
+    "card.newer": "Dostępna jest wersja {version}",
+    "card.version": "Wersja {version}",
+    "card.working": "Trwa praca…",
     "common.alignLeft": "Wyrównaj do lewej",
     "common.alignRight": "Wyrównaj do prawej",
     "common.bold": "Pogrubienie",
@@ -43,25 +107,81 @@
     "common.zoom": "Powiększenie",
     "common.zoomIn": "Powiększ",
     "common.zoomOut": "Pomniejsz",
-    "language.allInstalled": "Wszystkie pakiety językowe z tego katalogu są zainstalowane.",
+    "dictionary.available": "Planowane słowniki pisowni",
+    "dictionary.count": "Wyświetlono {shown} z {total}. Wyszukaj, aby znaleźć więcej.",
+    "dictionary.installed": "Zainstalowane słowniki pisowni",
+    "dictionary.intro": "To są języki planowane do sprawdzania pisowni. Nie można ich jeszcze pobrać.",
+    "dictionary.later": "Wkrótce",
+    "dictionary.licence": "Licencja: {licence}",
+    "dictionary.noMatch": "Żaden słownik nie pasuje do wyszukiwania.",
+    "dictionary.protected": "Słowniki są chronione: ich słów, licencji, informacji o źródle i autorach nie można edytować, zastępować ani usuwać.",
+    "dictionary.search": "Znajdź język",
+    "dictionary.title": "Słowniki pisowni",
+    "files.empty": "Na razie nic tu nie ma. Gdy zmienisz coś w aplikacji Brightdesk, pojawi się to tutaj.",
+    "files.justNow": "Przed chwilą",
+    "files.missing": "Nie można znaleźć „{title}”. Mógł zostać usunięty w {name}.",
+    "files.notInstalled": "Produkt {name} nie jest zainstalowany",
+    "files.recentDescription": "Ostatnio zmienione elementy są na górze. Kliknij element, aby otworzyć jego aplikację.",
+    "files.recentTitle": "Ostatnia praca",
+    "footer.independent": "Niezależne oprogramowanie · Niepowiązane z firmą Microsoft",
+    "home.productsDescription": "Dziesięć wyspecjalizowanych narzędzi połączonych w jedno środowisko Brightdesk.",
+    "home.productsTitle": "Twoje produkty",
+    "home.title": "Twoje aplikacje",
+    "installed.description": "Aplikacje, których teraz używasz, są na początku. Aby dodać inną aplikację, przejdź do strony głównej.",
+    "installed.none": "Na tym komputerze nie zainstalowano jeszcze żadnych aplikacji Brightdesk.",
+    "installed.note": "Każda aplikacja to osobny program z własnym instalatorem, plikami i aktualizacjami. Suite otwiera je, aktualizuje i odinstalowuje. Odinstalowanie aplikacji nie usuwa Twoich dokumentów.",
+    "installed.seeAll": "Zobacz wszystkie aplikacje",
+    "installed.title": "Zainstalowane aplikacje",
+    "language.allInstalled": {
+      "shared": "Wszystkie pakiety językowe z tego katalogu są zainstalowane.",
+      "products": {
+        "suite": "Wszystkie języki są zainstalowane."
+      }
+    },
     "language.availableTitle": "Dostępne pakiety językowe",
-    "language.backToApps": "Wróć do produktów",
-    "language.description": "Zainstaluj pakiety językowe, aby zmienić język menu i narzędzi Brightdesk. Dla pisowni w dokumentach wybierz osobny język sprawdzania.",
+    "language.backToApps": {
+      "shared": "Wróć do produktów",
+      "products": {
+        "suite": "Powrót do aplikacji"
+      }
+    },
+    "language.defaultProtected": "Domyślny · chroniony",
+    "language.description": {
+      "shared": "Zainstaluj pakiety językowe, aby zmienić język menu i narzędzi Brightdesk. Dla pisowni w dokumentach wybierz osobny język sprawdzania.",
+      "products": {
+        "suite": "Wybierz język programu Suite. Wybierz osobny język sprawdzania pisowni w dokumentach."
+      }
+    },
     "language.displayDescription": "Zmienia język menu, przycisków i narzędzi Brightdesk. Zmiany działają od razu.",
     "language.displayTitle": "Język wyświetlania",
     "language.install": "Zainstaluj",
     "language.installed": "Zainstalowane",
     "language.installedTitle": "Zainstalowane pakiety językowe",
-    "language.packInstalled": "Zainstalowano pakiet językowy.",
+    "language.packInstalled": {
+      "shared": "Zainstalowano pakiet językowy.",
+      "products": {
+        "suite": "Język zainstalowany."
+      }
+    },
     "language.proofingDescription": "Ustawia język sprawdzania pisowni podczas pisania. To ustawienie jest niezależne od języka wyświetlania.",
     "language.proofingNative": "macOS używa języków pisowni skonfigurowanych w ustawieniach macOS.",
     "language.proofingSupported": "Wybrany słownik ortograficzny jest obsługiwany przez tę wersję Brightdesk.",
     "language.proofingTitle": "Język sprawdzania",
-    "language.proofingUnavailable": "Ten pakiet językowy jest zainstalowany, ale w tej wersji nie ma pasującego słownika ortograficznego. Oznaczenie języka w edytorze i tak zostanie ustawione.",
+    "language.proofingUnavailable": {
+      "shared": "Ten pakiet językowy jest zainstalowany, ale w tej wersji nie ma pasującego słownika ortograficznego. Oznaczenie języka w edytorze i tak zostanie ustawione.",
+      "products": {
+        "suite": "W tej wersji nie ma jeszcze słownika pisowni dla tego języka."
+      }
+    },
+    "language.protected": "Zainstalowany · chroniony",
     "language.restartNotNeeded": "Ponowne uruchomienie nie jest potrzebne. Język interfejsu zmienia się od razu.",
     "language.selectDisplay": "Wybierz język wyświetlania",
     "language.selectProofing": "Wybierz język sprawdzania",
     "language.title": "Ustawienia języka",
+    "manager.done": "Gotowe",
+    "result.latest": "Wersja {version} jest najnowsza.",
+    "result.opened": "Wersja {version} jest otwarta w przeglądarce. Pobierz ją i uruchom instalator.",
+    "result.unreleased": "Produkt {name} nie został jeszcze wydany, więc nie ma nic do pobrania.",
     "ribbon.design": "Projektowanie",
     "ribbon.help": "Pomoc",
     "ribbon.home": "Strona główna",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Korespondencja",
     "ribbon.review": "Recenzja",
     "ribbon.view": "Widok",
+    "settings.title": "Ustawienia",
+    "sidebar.applications": "Aplikacje",
     "sidebar.checkUpdates": "Sprawdź aktualizacje",
+    "sidebar.files": "Pliki",
+    "sidebar.home": "Strona główna",
     "sidebar.languages": "Języki",
-    "top.savedOnDevice": "Zapisano na tym urządzeniu"
+    "sidebar.voice": "Głos",
+    "sidebar.workspace": "TWÓJ OBSZAR ROBOCZY",
+    "status.checking": "Sprawdzanie…",
+    "status.installed": "Zainstalowane",
+    "status.missing": "Niezainstalowane",
+    "status.running": "W użyciu",
+    "top.savedOnDevice": "Zapisano na tym urządzeniu",
+    "uninstall.cancel": "Anuluj",
+    "uninstall.detail": "Program został usunięty. Twoje pliki i dokumenty pozostają na tym komputerze.",
+    "uninstall.question": "Odinstalować {name} z tego komputera?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "Znaleziono 1 różnicę. Zaakceptuj ją lub odrzuć na karcie Recenzja",

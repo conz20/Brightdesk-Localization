@@ -3,16 +3,80 @@
   "locale": "bn-BD",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "“পণ্য বদলান” থেকে লুকান",
+    "action.install": "ইনস্টল করুন",
+    "action.open": "খুলুন",
+    "action.show": "“পণ্য বদলান”-এ দেখান",
+    "action.uninstall": "আনইনস্টল করুন",
+    "action.update": "হালনাগাদ করুন",
+    "appearance.dark": "গাঢ়",
+    "appearance.description": "Suite দেখতে কেমন হবে তা বেছে নিন। এতে আপনার অ্যাপ বা ডকুমেন্ট বদলায় না।",
+    "appearance.light": "হালকা",
+    "appearance.system": "আমার কম্পিউটারের মতো",
+    "appearance.title": "চেহারা",
+    "apps.databaseDescription": "স্থানীয় টেবিল তৈরি করুন, ফিল্ড নির্ধারণ করুন, রেকর্ড পরিচালনা করুন এবং ডেটা এক্সপোর্ট করুন।",
+    "apps.databaseSubtitle": "টেবিল ও ডেটাবেস",
+    "apps.formsDescription": "ফর্ম, জরিপ ও কুইজ তৈরি করুন এবং উত্তরগুলো এই কম্পিউটারেই সংগ্রহ করুন।",
+    "apps.formsSubtitle": "ফর্ম, জরিপ ও কুইজ",
+    "apps.listsDescription": "প্রকল্প, মজুদ, পরিচিতি ও নিজস্ব রেকর্ড ট্র্যাক করুন।",
+    "apps.listsSubtitle": "সুবিন্যস্ত তালিকা ও ট্র্যাকিং",
+    "apps.loopDescription": "নোট, চেকলিস্ট ও প্রকল্পের উপকরণ একটি স্থানীয় ওয়ার্কস্পেসে একসাথে রাখুন।",
+    "apps.loopSubtitle": "প্রকল্পের ওয়ার্কস্পেস",
     "apps.notes": "নোট",
-    "apps.notesDescription": "রিমাইন্ডার, তালিকা ও প্রতিদিনের ভাবনা টুকে রাখুন।",
-    "apps.notesSubtitle": "ঝটপট নোট ও ভাবনা",
+    "apps.notesDescription": {
+      "shared": "রিমাইন্ডার, তালিকা ও প্রতিদিনের ভাবনা টুকে রাখুন।",
+      "products": {
+        "suite": "নোট, পৃষ্ঠা, বিভাগ, তালিকা ও ধারণা লিখে রাখুন।"
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "ঝটপট নোট ও ভাবনা",
+      "products": {
+        "suite": "নোট ও নোটবুক"
+      }
+    },
     "apps.pages": "পৃষ্ঠা",
     "apps.pagesDescription": "চিঠি, প্রতিবেদন ও ফরম্যাট করা ডকুমেন্ট তৈরি করুন।",
     "apps.pagesSubtitle": "ডকুমেন্ট ও লেখালেখি",
-    "apps.sheetsDescription": "টেবিল, হিসাবনিকাশ ও প্রচলিত সূত্র নিয়ে কাজ করুন।",
+    "apps.plannerDescription": "কাজগুলো পরিকল্পনা, বাকেট, অগ্রাধিকার ও অগ্রগতির ভিউতে সাজান।",
+    "apps.plannerSubtitle": "পরিকল্পনা ও কাজ",
+    "apps.sheetsDescription": {
+      "shared": "টেবিল, হিসাবনিকাশ ও প্রচলিত সূত্র নিয়ে কাজ করুন।",
+      "products": {
+        "suite": "টেবিল, হিসাব, সূত্র ও ডেটা নিয়ে কাজ করুন।"
+      }
+    },
     "apps.sheetsSubtitle": "স্প্রেডশিট ও ডেটা",
-    "apps.slidesDescription": "একগুচ্ছ স্লাইড তৈরি করে উপস্থাপন করুন।",
-    "apps.slidesSubtitle": "উপস্থাপনা",
+    "apps.slidesDescription": {
+      "shared": "একগুচ্ছ স্লাইড তৈরি করে উপস্থাপন করুন।",
+      "products": {
+        "suite": "স্লাইড ডেক তৈরি, ডিজাইন ও উপস্থাপন করুন।"
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "উপস্থাপনা",
+      "products": {
+        "suite": "প্রেজেন্টেশন ও স্লাইড"
+      }
+    },
+    "apps.todoDescription": "ব্যক্তিগত কাজ, নির্ধারিত তারিখ ও দৈনিক অগ্রাধিকার পরিচালনা করুন।",
+    "apps.todoSubtitle": "ব্যক্তিগত কাজ",
+    "bell.autoDescription": "Suite নিজের আপডেট নিজেই আনে, আপডেট প্রস্তুত হলে আপনাকে জানায় এবং আপনি Suite বন্ধ করলে তা ইনস্টল করে। আপনার অন্য অ্যাপগুলো সবসময় আগে আপনাকে জিজ্ঞাসা করে।",
+    "bell.automatic": "স্বয়ংক্রিয়",
+    "bell.check": "এখনই আপডেট দেখুন",
+    "bell.checking": "আপডেট খোঁজা হচ্ছে…",
+    "bell.clear": "সব মুছুন",
+    "bell.empty": "এখনো কোনো বিজ্ঞপ্তি নেই।",
+    "bell.failed": "কিছু আপডেট পরীক্ষা করা যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+    "bell.manual": "ম্যানুয়াল",
+    "bell.manualDescription": "আপডেট প্রস্তুত হলে আমরা আপনাকে জানাই। আপনি “আপডেট করুন” বেছে না নেওয়া পর্যন্ত কিছুই বদলায় না।",
+    "bell.none": "কোনো নতুন আপডেট নেই।",
+    "bell.title": "বিজ্ঞপ্তি",
+    "bell.updates": "আপডেট",
+    "card.more": "{name}-এর জন্য আরও বিকল্প",
+    "card.newer": "{version} পাওয়া যাচ্ছে",
+    "card.version": "সংস্করণ {version}",
+    "card.working": "কাজ চলছে…",
     "common.alignLeft": "বাঁয়ে সারিবদ্ধ করুন",
     "common.alignRight": "ডানে সারিবদ্ধ করুন",
     "common.bold": "বোল্ড",
@@ -43,25 +107,81 @@
     "common.zoom": "জুম",
     "common.zoomIn": "বড় করুন",
     "common.zoomOut": "ছোট করুন",
-    "language.allInstalled": "এই ক্যাটালগের সব ভাষা প্যাক ইনস্টল করা আছে।",
+    "dictionary.available": "পরিকল্পিত বানান অভিধান",
+    "dictionary.count": "{total}টির মধ্যে {shown}টি দেখানো হচ্ছে। আরও পেতে অনুসন্ধান করুন।",
+    "dictionary.installed": "ইনস্টল করা বানান অভিধান",
+    "dictionary.intro": "এগুলো বানান পরীক্ষার জন্য পরিকল্পিত ভাষা। এগুলো এখনো ডাউনলোড করা যায় না।",
+    "dictionary.later": "পরে আসছে",
+    "dictionary.licence": "লাইসেন্স: {licence}",
+    "dictionary.noMatch": "এই অনুসন্ধানের সাথে কোনো অভিধান মেলেনি।",
+    "dictionary.protected": "অভিধানগুলো সুরক্ষিত: এগুলোর শব্দ, লাইসেন্স, উৎসের বিবরণ ও লেখকের কৃতিত্ব সম্পাদনা, প্রতিস্থাপন বা সরানো যায় না।",
+    "dictionary.search": "ভাষা খুঁজুন",
+    "dictionary.title": "বানান অভিধান",
+    "files.empty": "এখানে এখনো কিছু নেই। কোনো Brightdesk অ্যাপে কিছু পরিবর্তন করলে তা এখানে দেখা যাবে।",
+    "files.justNow": "এইমাত্র",
+    "files.missing": "“{title}” খুঁজে পাওয়া যায়নি। হয়তো এটি {name}-এ মুছে ফেলা হয়েছে।",
+    "files.notInstalled": "{name} ইনস্টল করা নেই",
+    "files.recentDescription": "আপনি সবশেষে যা পরিবর্তন করেছেন তা উপরে থাকে। এর অ্যাপে খুলতে এতে ক্লিক করুন।",
+    "files.recentTitle": "সাম্প্রতিক কাজ",
+    "footer.independent": "স্বাধীন সফটওয়্যার · Microsoft-এর সাথে সম্পর্কিত নয়",
+    "home.productsDescription": "দশটি নির্দিষ্ট কাজের টুল, একটি Brightdesk অভিজ্ঞতায় যুক্ত।",
+    "home.productsTitle": "আপনার পণ্য",
+    "home.title": "আপনার অ্যাপ",
+    "installed.description": "আপনি এখন যে অ্যাপগুলো ব্যবহার করছেন সেগুলো আগে দেখানো হয়। অন্য অ্যাপ যোগ করতে হোমে যান।",
+    "installed.none": "এই কম্পিউটারে এখনো কোনো Brightdesk অ্যাপ ইনস্টল করা নেই।",
+    "installed.note": "প্রতিটি অ্যাপ নিজস্ব ইনস্টলার, ফাইল ও আপডেটসহ একটি আলাদা প্রোগ্রাম। Suite এগুলো খোলে, আপডেট করে ও আনইনস্টল করে। কোনো অ্যাপ আনইনস্টল করলেও আপনার ডকুমেন্ট থেকে যায়।",
+    "installed.seeAll": "সব অ্যাপ দেখুন",
+    "installed.title": "আপনার ইনস্টল করা অ্যাপ",
+    "language.allInstalled": {
+      "shared": "এই ক্যাটালগের সব ভাষা প্যাক ইনস্টল করা আছে।",
+      "products": {
+        "suite": "সব ভাষা ইনস্টল করা হয়েছে।"
+      }
+    },
     "language.availableTitle": "উপলব্ধ ভাষা প্যাক",
-    "language.backToApps": "প্রোডাক্টে ফিরে যান",
-    "language.description": "Brightdesk-এর মেনু ও টুলের ভাষা বদলাতে ভাষা প্যাক ইনস্টল করুন। আপনার নথির বানানের জন্য আলাদা প্রুফিং ভাষা বেছে নিন।",
+    "language.backToApps": {
+      "shared": "প্রোডাক্টে ফিরে যান",
+      "products": {
+        "suite": "অ্যাপে ফিরে যান"
+      }
+    },
+    "language.defaultProtected": "ডিফল্ট · সুরক্ষিত",
+    "language.description": {
+      "shared": "Brightdesk-এর মেনু ও টুলের ভাষা বদলাতে ভাষা প্যাক ইনস্টল করুন। আপনার নথির বানানের জন্য আলাদা প্রুফিং ভাষা বেছে নিন।",
+      "products": {
+        "suite": "Suite-এর ভাষা বেছে নিন। আপনার ডকুমেন্টের বানানের জন্য আলাদা প্রুফিং ভাষা বেছে নিন।"
+      }
+    },
     "language.displayDescription": "Brightdesk-এর মেনু, বোতাম ও টুলের ভাষা পরিবর্তন করে। পরিবর্তন সঙ্গে সঙ্গে কার্যকর হয়।",
     "language.displayTitle": "প্রদর্শনের ভাষা",
     "language.install": "ইনস্টল করুন",
     "language.installed": "ইনস্টল করা আছে",
     "language.installedTitle": "ইনস্টল করা ভাষা প্যাক",
-    "language.packInstalled": "ভাষা প্যাক ইনস্টল করা হয়েছে।",
+    "language.packInstalled": {
+      "shared": "ভাষা প্যাক ইনস্টল করা হয়েছে।",
+      "products": {
+        "suite": "ভাষা ইনস্টল করা হয়েছে।"
+      }
+    },
     "language.proofingDescription": "লেখার সময় বানান পরীক্ষায় কোন ভাষা ব্যবহার হবে তা ঠিক করে। এই সেটিং প্রদর্শনের ভাষা থেকে আলাদা।",
     "language.proofingNative": "macOS তার সেটিংসে কনফিগার করা বানানের ভাষাগুলো ব্যবহার করে।",
     "language.proofingSupported": "নির্বাচিত বানান অভিধানটি Brightdesk-এর এই বিল্ডে সমর্থিত।",
     "language.proofingTitle": "প্রুফিং ভাষা",
-    "language.proofingUnavailable": "এই ভাষা প্যাকটি ইনস্টল করা আছে, তবে এই বিল্ডে মিলে যাওয়া কোনো বানান অভিধান নেই। তবুও সম্পাদকের ভাষা ট্যাগ সেট হবে।",
+    "language.proofingUnavailable": {
+      "shared": "এই ভাষা প্যাকটি ইনস্টল করা আছে, তবে এই বিল্ডে মিলে যাওয়া কোনো বানান অভিধান নেই। তবুও সম্পাদকের ভাষা ট্যাগ সেট হবে।",
+      "products": {
+        "suite": "এই সংস্করণে এখনো এই ভাষার কোনো বানান অভিধান নেই।"
+      }
+    },
+    "language.protected": "ইনস্টল করা · সুরক্ষিত",
     "language.restartNotNeeded": "রিস্টার্ট করতে হবে না। প্রদর্শনের ভাষা সঙ্গে সঙ্গে বদলে যায়।",
     "language.selectDisplay": "প্রদর্শনের ভাষা বেছে নিন",
     "language.selectProofing": "প্রুফিং ভাষা বেছে নিন",
     "language.title": "ভাষার সেটিংস",
+    "manager.done": "সম্পন্ন",
+    "result.latest": "সংস্করণ {version} সর্বশেষ।",
+    "result.opened": "সংস্করণ {version} আপনার ব্রাউজারে খোলা হয়েছে। এটি ডাউনলোড করে ইনস্টলার চালান।",
+    "result.unreleased": "{name} এখনো প্রকাশিত হয়নি, তাই ডাউনলোড করার কিছু নেই।",
     "ribbon.design": "ডিজাইন",
     "ribbon.help": "সহায়তা",
     "ribbon.home": "হোম",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "মেইলিং",
     "ribbon.review": "পর্যালোচনা",
     "ribbon.view": "ভিউ",
+    "settings.title": "সেটিংস",
+    "sidebar.applications": "অ্যাপ",
     "sidebar.checkUpdates": "আপডেট খুঁজুন",
+    "sidebar.files": "ফাইল",
+    "sidebar.home": "হোম",
     "sidebar.languages": "ভাষা",
-    "top.savedOnDevice": "এই ডিভাইসে সংরক্ষিত"
+    "sidebar.voice": "কণ্ঠ",
+    "sidebar.workspace": "আপনার ওয়ার্কস্পেস",
+    "status.checking": "পরীক্ষা করা হচ্ছে…",
+    "status.installed": "ইনস্টল করা আছে",
+    "status.missing": "ইনস্টল করা নেই",
+    "status.running": "ব্যবহৃত হচ্ছে",
+    "top.savedOnDevice": "এই ডিভাইসে সংরক্ষিত",
+    "uninstall.cancel": "বাতিল",
+    "uninstall.detail": "প্রোগ্রামটি সরানো হয়েছে। আপনার ফাইল ও ডকুমেন্ট এই কম্পিউটারেই থাকবে।",
+    "uninstall.question": "এই কম্পিউটার থেকে {name} আনইনস্টল করবেন?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "১টি পার্থক্য পাওয়া গেছে। পর্যালোচনা ট্যাবে এটি গ্রহণ বা প্রত্যাখ্যান করুন",

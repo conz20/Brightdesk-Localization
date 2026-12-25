@@ -3,16 +3,80 @@
   "locale": "fil-PH",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Itago sa Lumipat ng produkto",
+    "action.install": "I-install",
+    "action.open": "Buksan",
+    "action.show": "Ipakita sa Lumipat ng produkto",
+    "action.uninstall": "I-uninstall",
+    "action.update": "I-update",
+    "appearance.dark": "Madilim",
+    "appearance.description": "Piliin ang hitsura ng Suite. Hindi nito binabago ang iyong mga app o dokumento.",
+    "appearance.light": "Maliwanag",
+    "appearance.system": "Itugma sa computer ko",
+    "appearance.title": "Hitsura",
+    "apps.databaseDescription": "Gumawa ng mga lokal na table, magtakda ng mga field, mamahala ng mga record at mag-export ng data.",
+    "apps.databaseSubtitle": "Mga table at database",
+    "apps.formsDescription": "Gumawa ng mga form, survey at pagsusulit, at mangolekta ng mga sagot nang lokal.",
+    "apps.formsSubtitle": "Mga form, survey at pagsusulit",
+    "apps.listsDescription": "Subaybayan ang mga proyekto, imbentaryo, contact at sariling record.",
+    "apps.listsSubtitle": "Mga nakaayos na listahan at pagsubaybay",
+    "apps.loopDescription": "Pagsamahin ang mga tala, checklist at materyales ng proyekto sa iisang lokal na workspace.",
+    "apps.loopSubtitle": "Mga workspace ng proyekto",
     "apps.notes": "Mga Tala",
-    "apps.notesDescription": "Isulat ang mga paalala, listahan at pang-araw-araw na naiisip.",
-    "apps.notesSubtitle": "Mga mabilisang tala at ideya",
+    "apps.notesDescription": {
+      "shared": "Isulat ang mga paalala, listahan at pang-araw-araw na naiisip.",
+      "products": {
+        "suite": "Itala ang mga tala, pahina, seksyon, listahan at ideya."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Mga mabilisang tala at ideya",
+      "products": {
+        "suite": "Mga tala at notebook"
+      }
+    },
     "apps.pages": "Mga Pahina",
     "apps.pagesDescription": "Gumawa ng mga liham, ulat at naka-format na dokumento.",
     "apps.pagesSubtitle": "Mga dokumento at pagsusulat",
-    "apps.sheetsDescription": "Gumamit ng mga talahanayan, kalkulasyon at karaniwang formula.",
+    "apps.plannerDescription": "Ayusin ang mga gawain ayon sa plano, grupo, prayoridad at view ng progreso.",
+    "apps.plannerSubtitle": "Mga plano at gawain",
+    "apps.sheetsDescription": {
+      "shared": "Gumamit ng mga talahanayan, kalkulasyon at karaniwang formula.",
+      "products": {
+        "suite": "Gumamit ng mga table, kalkulasyon, formula at data."
+      }
+    },
     "apps.sheetsSubtitle": "Mga spreadsheet at data",
-    "apps.slidesDescription": "Gumawa at mag-present ng set ng mga slide.",
-    "apps.slidesSubtitle": "Mga presentasyon",
+    "apps.slidesDescription": {
+      "shared": "Gumawa at mag-present ng set ng mga slide.",
+      "products": {
+        "suite": "Bumuo, magdisenyo at magpresenta ng mga slide deck."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Mga presentasyon",
+      "products": {
+        "suite": "Mga presentasyon at slide"
+      }
+    },
+    "apps.todoDescription": "Pamahalaan ang mga personal na gawain, takdang petsa at pang-araw-araw na prayoridad.",
+    "apps.todoSubtitle": "Mga personal na gawain",
+    "bell.autoDescription": "Kinukuha ng Suite ang sarili nitong mga update, sinasabihan ka kapag handa na ang isa, at ini-install ito kapag isinara mo ang Suite. Laging nagtatanong muna sa iyo ang iba mong app.",
+    "bell.automatic": "Awtomatiko",
+    "bell.check": "Tingnan ang mga update ngayon",
+    "bell.checking": "Tinitingnan kung may update…",
+    "bell.clear": "I-clear lahat",
+    "bell.empty": "Wala pang notification.",
+    "bell.failed": "Hindi matingnan ang ilang update. Suriin ang iyong koneksiyon sa internet at subukang muli.",
+    "bell.manual": "Mano-mano",
+    "bell.manualDescription": "Sasabihan ka namin kapag handa na ang update. Walang magbabago hangga't hindi mo pinipili ang I-update.",
+    "bell.none": "Walang bagong update.",
+    "bell.title": "Mga notification",
+    "bell.updates": "Mga update",
+    "card.more": "Higit pang opsiyon para sa {name}",
+    "card.newer": "Available na ang {version}",
+    "card.version": "Bersiyon {version}",
+    "card.working": "Ginagawa…",
     "common.alignLeft": "I-align sa kaliwa",
     "common.alignRight": "I-align sa kanan",
     "common.bold": "Bold",
@@ -43,25 +107,81 @@
     "common.zoom": "Zoom",
     "common.zoomIn": "Mag-zoom in",
     "common.zoomOut": "Mag-zoom out",
-    "language.allInstalled": "Naka-install na ang lahat ng language pack sa catalogue na ito.",
+    "dictionary.available": "Mga nakaplanong diksiyonaryo sa pagbabaybay",
+    "dictionary.count": "Ipinapakita ang {shown} sa {total}. Maghanap para makakita ng higit pa.",
+    "dictionary.installed": "Mga naka-install na diksiyonaryo sa pagbabaybay",
+    "dictionary.intro": "Ito ang mga wikang nakaplano para sa pagbabaybay. Hindi pa maaaring i-download ang mga ito.",
+    "dictionary.later": "Darating pa",
+    "dictionary.licence": "Lisensiya: {licence}",
+    "dictionary.noMatch": "Walang diksiyonaryong tumutugma sa paghahanap na iyon.",
+    "dictionary.protected": "Protektado ang mga diksiyonaryo: hindi maaaring i-edit, palitan o alisin ang mga salita, lisensiya, detalye ng pinagmulan at pagkilala sa may-akda ng mga ito.",
+    "dictionary.search": "Maghanap ng wika",
+    "dictionary.title": "Mga diksiyonaryo sa pagbabaybay",
+    "files.empty": "Wala pang laman dito. Kapag may binago ka sa isang Brightdesk app, lalabas ito rito.",
+    "files.justNow": "Ngayon lang",
+    "files.missing": "Hindi mahanap ang “{title}”. Maaaring nabura ito sa {name}.",
+    "files.notInstalled": "Hindi naka-install ang {name}",
+    "files.recentDescription": "Nasa itaas ang huli mong binago. I-click ito para buksan sa app nito.",
+    "files.recentTitle": "Mga kamakailang gawa",
+    "footer.independent": "Independiyenteng software · Hindi kaugnay ng Microsoft",
+    "home.productsDescription": "Sampung nakatuong kasangkapan, pinag-uugnay ng iisang karanasan sa Brightdesk.",
+    "home.productsTitle": "Iyong mga produkto",
+    "home.title": "Iyong mga app",
+    "installed.description": "Nauuna ang mga app na ginagamit mo ngayon. Para magdagdag ng ibang app, pumunta sa Home.",
+    "installed.none": "Wala pang naka-install na Brightdesk app sa computer na ito.",
+    "installed.note": "Hiwalay na programa ang bawat app na may sariling installer, mga file at mga update. Ang Suite ang nagbubukas, nag-a-update at nag-a-uninstall sa mga ito. Kapag nag-uninstall ka ng app, mananatili ang iyong mga dokumento.",
+    "installed.seeAll": "Tingnan ang lahat ng app",
+    "installed.title": "Iyong mga naka-install na app",
+    "language.allInstalled": {
+      "shared": "Naka-install na ang lahat ng language pack sa catalogue na ito.",
+      "products": {
+        "suite": "Naka-install na ang lahat ng wika."
+      }
+    },
     "language.availableTitle": "Mga available na language pack",
-    "language.backToApps": "Bumalik sa mga produkto",
-    "language.description": "Mag-install ng mga language pack para mapalitan ang mga menu at tool ng Brightdesk. Pumili ng hiwalay na wika sa pagsusuri para sa pagbaybay sa mga dokumento mo.",
+    "language.backToApps": {
+      "shared": "Bumalik sa mga produkto",
+      "products": {
+        "suite": "Bumalik sa mga app"
+      }
+    },
+    "language.defaultProtected": "Default · protektado",
+    "language.description": {
+      "shared": "Mag-install ng mga language pack para mapalitan ang mga menu at tool ng Brightdesk. Pumili ng hiwalay na wika sa pagsusuri para sa pagbaybay sa mga dokumento mo.",
+      "products": {
+        "suite": "Piliin ang wika ng Suite. Pumili ng hiwalay na wika sa pag-proofread para sa pagbabaybay sa iyong mga dokumento."
+      }
+    },
     "language.displayDescription": "Binabago ang wikang ginagamit sa mga menu, button at tool ng Brightdesk. Agad na nalalapat ang mga pagbabago.",
     "language.displayTitle": "Wika ng display",
     "language.install": "I-install",
     "language.installed": "Naka-install",
     "language.installedTitle": "Mga naka-install na language pack",
-    "language.packInstalled": "Na-install ang language pack.",
+    "language.packInstalled": {
+      "shared": "Na-install ang language pack.",
+      "products": {
+        "suite": "Naka-install na ang wika."
+      }
+    },
     "language.proofingDescription": "Itinatakda ang wikang ginagamit sa pagsuri ng baybay habang nagsusulat ka. Hiwalay ang setting na ito sa wika ng display.",
     "language.proofingNative": "Ginagamit ng macOS ang mga wika sa pagbaybay na naka-configure sa mga setting ng macOS.",
     "language.proofingSupported": "Sinusuportahan ng build na ito ng Brightdesk ang piniling diksyunaryo ng baybay.",
     "language.proofingTitle": "Wika sa pagwawasto",
-    "language.proofingUnavailable": "Naka-install ang language pack na ito, pero walang katugmang diksyunaryo ng baybay sa build na ito. Itatakda pa rin ang tag ng wika ng editor.",
+    "language.proofingUnavailable": {
+      "shared": "Naka-install ang language pack na ito, pero walang katugmang diksyunaryo ng baybay sa build na ito. Itatakda pa rin ang tag ng wika ng editor.",
+      "products": {
+        "suite": "Wala pang diksiyonaryo sa pagbabaybay para sa wikang ito sa bersiyong ito."
+      }
+    },
+    "language.protected": "Naka-install · protektado",
     "language.restartNotNeeded": "Hindi kailangang mag-restart. Agad na nagbabago ang wika ng display.",
     "language.selectDisplay": "Piliin ang wika ng display",
     "language.selectProofing": "Piliin ang wika ng pag-proofread",
     "language.title": "Mga setting ng wika",
+    "manager.done": "Tapos na",
+    "result.latest": "Ang bersiyon {version} ang pinakabago.",
+    "result.opened": "Nakabukas sa iyong browser ang bersiyon {version}. I-download ito at patakbuhin ang installer.",
+    "result.unreleased": "Hindi pa nailalabas ang {name}, kaya wala pang mada-download.",
     "ribbon.design": "Disenyo",
     "ribbon.help": "Tulong",
     "ribbon.home": "Home",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Mga Mailing",
     "ribbon.review": "Suriin",
     "ribbon.view": "Tingnan",
+    "settings.title": "Mga Setting",
+    "sidebar.applications": "Mga app",
     "sidebar.checkUpdates": "Tingnan kung may update",
+    "sidebar.files": "Mga file",
+    "sidebar.home": "Home",
     "sidebar.languages": "Mga wika",
-    "top.savedOnDevice": "Na-save sa device na ito"
+    "sidebar.voice": "Boses",
+    "sidebar.workspace": "IYONG WORKSPACE",
+    "status.checking": "Tinitingnan…",
+    "status.installed": "Naka-install",
+    "status.missing": "Hindi naka-install",
+    "status.running": "Ginagamit",
+    "top.savedOnDevice": "Na-save sa device na ito",
+    "uninstall.cancel": "Kanselahin",
+    "uninstall.detail": "Naalis na ang programa. Mananatili sa computer na ito ang iyong mga file at dokumento.",
+    "uninstall.question": "I-uninstall ang {name} mula sa computer na ito?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "1 pagkakaiba ang nakita. Tanggapin o tanggihan ito sa tab na Pagsusuri",

@@ -3,16 +3,80 @@
   "locale": "uk-UA",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Приховати в меню «Змінити продукт»",
+    "action.install": "Установити",
+    "action.open": "Відкрити",
+    "action.show": "Показати в меню «Змінити продукт»",
+    "action.uninstall": "Видалити",
+    "action.update": "Оновити",
+    "appearance.dark": "Темна",
+    "appearance.description": "Виберіть вигляд Suite. Це не змінює ваших застосунків і документів.",
+    "appearance.light": "Світла",
+    "appearance.system": "Як на моєму комп'ютері",
+    "appearance.title": "Оформлення",
+    "apps.databaseDescription": "Створюйте локальні таблиці, визначайте поля, керуйте записами й експортуйте дані.",
+    "apps.databaseSubtitle": "Таблиці й бази даних",
+    "apps.formsDescription": "Створюйте форми, опитування й вікторини та збирайте відповіді локально.",
+    "apps.formsSubtitle": "Форми, опитування й вікторини",
+    "apps.listsDescription": "Відстежуйте проєкти, інвентар, контакти та власні записи.",
+    "apps.listsSubtitle": "Структуровані списки та відстеження",
+    "apps.loopDescription": "Збирайте нотатки, контрольні списки й матеріали проєкту в одному локальному робочому просторі.",
+    "apps.loopSubtitle": "Робочі простори проєктів",
     "apps.notes": "Нотатки",
-    "apps.notesDescription": "Занотовуйте нагадування, списки та щоденні думки.",
-    "apps.notesSubtitle": "Швидкі нотатки та ідеї",
+    "apps.notesDescription": {
+      "shared": "Занотовуйте нагадування, списки та щоденні думки.",
+      "products": {
+        "suite": "Записуйте нотатки, сторінки, розділи, списки та ідеї."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Швидкі нотатки та ідеї",
+      "products": {
+        "suite": "Нотатки й записники"
+      }
+    },
     "apps.pages": "Сторінки",
     "apps.pagesDescription": "Створюйте листи, звіти та відформатовані документи.",
     "apps.pagesSubtitle": "Документи та письмо",
-    "apps.sheetsDescription": "Працюйте з таблицями, обчисленнями та поширеними формулами.",
+    "apps.plannerDescription": "Упорядковуйте завдання за планами, групами, пріоритетами й поданнями ходу виконання.",
+    "apps.plannerSubtitle": "Плани й завдання",
+    "apps.sheetsDescription": {
+      "shared": "Працюйте з таблицями, обчисленнями та поширеними формулами.",
+      "products": {
+        "suite": "Працюйте з таблицями, обчисленнями, формулами й даними."
+      }
+    },
     "apps.sheetsSubtitle": "Електронні таблиці та дані",
-    "apps.slidesDescription": "Створюйте й показуйте набір слайдів.",
-    "apps.slidesSubtitle": "Презентації",
+    "apps.slidesDescription": {
+      "shared": "Створюйте й показуйте набір слайдів.",
+      "products": {
+        "suite": "Створюйте, оформлюйте та показуйте презентації."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Презентації",
+      "products": {
+        "suite": "Презентації та слайди"
+      }
+    },
+    "apps.todoDescription": "Керуйте особистими завданнями, термінами та щоденними пріоритетами.",
+    "apps.todoSubtitle": "Особисті завдання",
+    "bell.autoDescription": "Suite отримує власні оновлення, повідомляє, коли оновлення готове, і встановлює його, коли ви закриваєте Suite. Інші ваші застосунки завжди спершу запитують вас.",
+    "bell.automatic": "Автоматично",
+    "bell.check": "Перевірити оновлення зараз",
+    "bell.checking": "Пошук оновлень…",
+    "bell.clear": "Очистити все",
+    "bell.empty": "Сповіщень поки немає.",
+    "bell.failed": "Не вдалося перевірити деякі оновлення. Перевірте підключення до інтернету й повторіть спробу.",
+    "bell.manual": "Вручну",
+    "bell.manualDescription": "Ми повідомимо вас, коли оновлення буде готове. Нічого не зміниться, доки ви не виберете «Оновити».",
+    "bell.none": "Нових оновлень немає.",
+    "bell.title": "Сповіщення",
+    "bell.updates": "Оновлення",
+    "card.more": "Інші параметри для {name}",
+    "card.newer": "Доступна версія {version}",
+    "card.version": "Версія {version}",
+    "card.working": "Виконується…",
     "common.alignLeft": "Вирівняти за лівим краєм",
     "common.alignRight": "Вирівняти за правим краєм",
     "common.bold": "Жирний",
@@ -43,25 +107,81 @@
     "common.zoom": "Масштаб",
     "common.zoomIn": "Збільшити",
     "common.zoomOut": "Зменшити",
-    "language.allInstalled": "Усі мовні пакети з цього каталогу встановлено.",
+    "dictionary.available": "Заплановані словники правопису",
+    "dictionary.count": "Показано {shown} з {total}. Скористайтеся пошуком, щоб знайти більше.",
+    "dictionary.installed": "Встановлені словники правопису",
+    "dictionary.intro": "Це мови, заплановані для перевірки правопису. Їх поки що не можна завантажити.",
+    "dictionary.later": "Згодом",
+    "dictionary.licence": "Ліцензія: {licence}",
+    "dictionary.noMatch": "Жоден словник не відповідає пошуку.",
+    "dictionary.protected": "Словники захищено: їхні слова, ліцензії, відомості про джерела та авторів не можна редагувати, замінювати чи видаляти.",
+    "dictionary.search": "Знайти мову",
+    "dictionary.title": "Словники правопису",
+    "files.empty": "Тут поки нічого немає. Коли ви щось зміните в застосунку Brightdesk, це з’явиться тут.",
+    "files.justNow": "Щойно",
+    "files.missing": "Не вдалося знайти «{title}». Можливо, його видалено в {name}.",
+    "files.notInstalled": "{name} не встановлено",
+    "files.recentDescription": "Останні зміни вгорі. Клацніть елемент, щоб відкрити його застосунок.",
+    "files.recentTitle": "Нещодавня робота",
+    "footer.independent": "Незалежне програмне забезпечення · Не пов’язано з Microsoft",
+    "home.productsDescription": "Десять спеціалізованих інструментів, об’єднаних одним досвідом Brightdesk.",
+    "home.productsTitle": "Ваші продукти",
+    "home.title": "Ваші застосунки",
+    "installed.description": "Застосунки, якими ви зараз користуєтеся, показано першими. Щоб додати інший застосунок, перейдіть на головну сторінку.",
+    "installed.none": "На цьому комп’ютері ще не встановлено жодного застосунку Brightdesk.",
+    "installed.note": "Кожен застосунок — окрема програма з власним інсталятором, файлами й оновленнями. Suite відкриває, оновлює та видаляє їх. Після видалення застосунку ваші документи зберігаються.",
+    "installed.seeAll": "Переглянути всі застосунки",
+    "installed.title": "Ваші встановлені застосунки",
+    "language.allInstalled": {
+      "shared": "Усі мовні пакети з цього каталогу встановлено.",
+      "products": {
+        "suite": "Усі мови встановлено."
+      }
+    },
     "language.availableTitle": "Доступні мовні пакети",
-    "language.backToApps": "Назад до продуктів",
-    "language.description": "Установіть мовні пакети, щоб змінити мову меню та інструментів Brightdesk. Для перевірки правопису в документах виберіть окрему мову.",
+    "language.backToApps": {
+      "shared": "Назад до продуктів",
+      "products": {
+        "suite": "Назад до застосунків"
+      }
+    },
+    "language.defaultProtected": "За замовчуванням · захищено",
+    "language.description": {
+      "shared": "Установіть мовні пакети, щоб змінити мову меню та інструментів Brightdesk. Для перевірки правопису в документах виберіть окрему мову.",
+      "products": {
+        "suite": "Виберіть мову Suite. Виберіть окрему мову перевірки правопису для ваших документів."
+      }
+    },
     "language.displayDescription": "Змінює мову меню, кнопок та інструментів Brightdesk. Зміни застосовуються одразу.",
     "language.displayTitle": "Мова інтерфейсу",
     "language.install": "Установити",
     "language.installed": "Установлено",
     "language.installedTitle": "Установлені мовні пакети",
-    "language.packInstalled": "Мовний пакет установлено.",
+    "language.packInstalled": {
+      "shared": "Мовний пакет установлено.",
+      "products": {
+        "suite": "Мову встановлено."
+      }
+    },
     "language.proofingDescription": "Задає мову перевірки правопису під час введення. Цей параметр не залежить від мови інтерфейсу.",
     "language.proofingNative": "macOS використовує мови правопису, налаштовані в параметрах macOS.",
     "language.proofingSupported": "Вибраний словник правопису підтримується цією збіркою Brightdesk.",
     "language.proofingTitle": "Мова перевірки правопису",
-    "language.proofingUnavailable": "Цей мовний пакет установлено, але відповідний словник правопису в цій збірці недоступний. Позначку мови в редакторі все одно буде встановлено.",
+    "language.proofingUnavailable": {
+      "shared": "Цей мовний пакет установлено, але відповідний словник правопису в цій збірці недоступний. Позначку мови в редакторі все одно буде встановлено.",
+      "products": {
+        "suite": "У цій версії ще немає словника правопису для цієї мови."
+      }
+    },
+    "language.protected": "Встановлено · захищено",
     "language.restartNotNeeded": "Перезапуск не потрібен. Мова інтерфейсу змінюється одразу.",
     "language.selectDisplay": "Виберіть мову інтерфейсу",
     "language.selectProofing": "Вибрати мову перевірки правопису",
     "language.title": "Мовні параметри",
+    "manager.done": "Готово",
+    "result.latest": "Версія {version} — найновіша.",
+    "result.opened": "Версію {version} відкрито у браузері. Завантажте її та запустіть інсталятор.",
+    "result.unreleased": "{name} ще не випущено, тому завантажувати нічого.",
     "ribbon.design": "Конструктор",
     "ribbon.help": "Довідка",
     "ribbon.home": "Головна",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Розсилки",
     "ribbon.review": "Рецензування",
     "ribbon.view": "Вигляд",
+    "settings.title": "Параметри",
+    "sidebar.applications": "Застосунки",
     "sidebar.checkUpdates": "Перевірити наявність оновлень",
+    "sidebar.files": "Файли",
+    "sidebar.home": "Головна",
     "sidebar.languages": "Мови",
-    "top.savedOnDevice": "Збережено на цьому пристрої"
+    "sidebar.voice": "Голос",
+    "sidebar.workspace": "ВАШ РОБОЧИЙ ПРОСТІР",
+    "status.checking": "Перевірка…",
+    "status.installed": "Установлено",
+    "status.missing": "Не встановлено",
+    "status.running": "Використовується",
+    "top.savedOnDevice": "Збережено на цьому пристрої",
+    "uninstall.cancel": "Скасувати",
+    "uninstall.detail": "Програму видалено. Ваші файли й документи залишаються на цьому комп’ютері.",
+    "uninstall.question": "Видалити {name} з цього комп’ютера?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "Знайдено 1 відмінність. Прийміть або відхиліть її на вкладці «Рецензування»",

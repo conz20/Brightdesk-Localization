@@ -3,16 +3,80 @@
   "locale": "sw-KE",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Ficha kwenye Badilisha bidhaa",
+    "action.install": "Sakinisha",
+    "action.open": "Fungua",
+    "action.show": "Onyesha kwenye Badilisha bidhaa",
+    "action.uninstall": "Sanidua",
+    "action.update": "Sasisha",
+    "appearance.dark": "Giza",
+    "appearance.description": "Chagua jinsi Suite inavyoonekana. Hii haibadilishi programu au hati zako.",
+    "appearance.light": "Angavu",
+    "appearance.system": "Linganisha na kompyuta yangu",
+    "appearance.title": "Mwonekano",
+    "apps.databaseDescription": "Unda majedwali ya ndani, fafanua sehemu, simamia rekodi na hamisha data.",
+    "apps.databaseSubtitle": "Majedwali na hifadhidata",
+    "apps.formsDescription": "Unda fomu, tafiti na majaribio mafupi, na ukusanye majibu kwenye kompyuta yako.",
+    "apps.formsSubtitle": "Fomu, tafiti na majaribio mafupi",
+    "apps.listsDescription": "Fuatilia miradi, orodha za mali, anwani na rekodi maalum.",
+    "apps.listsSubtitle": "Orodha zilizopangwa na ufuatiliaji",
+    "apps.loopDescription": "Leta madokezo, orodha hakiki na nyenzo za mradi pamoja katika eneo moja la kazi la ndani.",
+    "apps.loopSubtitle": "Maeneo ya kazi ya miradi",
     "apps.notes": "Madokezo",
-    "apps.notesDescription": "Nasa vikumbusho, orodha na mawazo ya kila siku.",
-    "apps.notesSubtitle": "Madokezo na mawazo ya haraka",
+    "apps.notesDescription": {
+      "shared": "Nasa vikumbusho, orodha na mawazo ya kila siku.",
+      "products": {
+        "suite": "Andika madokezo, kurasa, sehemu, orodha na mawazo."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Madokezo na mawazo ya haraka",
+      "products": {
+        "suite": "Madokezo na madaftari"
+      }
+    },
     "apps.pages": "Kurasa",
     "apps.pagesDescription": "Unda barua, ripoti na hati zilizoumbizwa.",
     "apps.pagesSubtitle": "Hati na uandishi",
-    "apps.sheetsDescription": "Fanya kazi na majedwali, hesabu na fomula za kawaida.",
+    "apps.plannerDescription": "Panga kazi katika mipango, makundi, vipaumbele na mionekano ya maendeleo.",
+    "apps.plannerSubtitle": "Mipango na kazi",
+    "apps.sheetsDescription": {
+      "shared": "Fanya kazi na majedwali, hesabu na fomula za kawaida.",
+      "products": {
+        "suite": "Fanya kazi na majedwali, hesabu, fomula na data."
+      }
+    },
     "apps.sheetsSubtitle": "Lahajedwali na data",
-    "apps.slidesDescription": "Unda na uwasilishe seti ya slaidi.",
-    "apps.slidesSubtitle": "Mawasilisho",
+    "apps.slidesDescription": {
+      "shared": "Unda na uwasilishe seti ya slaidi.",
+      "products": {
+        "suite": "Unda, buni na wasilisha mawasilisho ya slaidi."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Mawasilisho",
+      "products": {
+        "suite": "Mawasilisho na slaidi"
+      }
+    },
+    "apps.todoDescription": "Simamia kazi binafsi, tarehe za mwisho na vipaumbele vya kila siku.",
+    "apps.todoSubtitle": "Kazi binafsi",
+    "bell.autoDescription": "Suite hupata masasisho yake yenyewe, hukujulisha sasisho likiwa tayari, na hulisakinisha unapofunga Suite. Programu zako nyingine hukuuliza kwanza kila wakati.",
+    "bell.automatic": "Otomatiki",
+    "bell.check": "Angalia masasisho sasa",
+    "bell.checking": "Inaangalia masasisho…",
+    "bell.clear": "Futa zote",
+    "bell.empty": "Bado hakuna arifa.",
+    "bell.failed": "Baadhi ya masasisho hayakuweza kuangaliwa. Angalia muunganisho wako wa intaneti kisha ujaribu tena.",
+    "bell.manual": "Kwa mkono",
+    "bell.manualDescription": "Tunakujulisha sasisho likiwa tayari. Hakuna kinachobadilika hadi uchague Sasisha.",
+    "bell.none": "Hakuna masasisho mapya.",
+    "bell.title": "Arifa",
+    "bell.updates": "Masasisho",
+    "card.more": "Chaguo zaidi za {name}",
+    "card.newer": "{version} inapatikana",
+    "card.version": "Toleo {version}",
+    "card.working": "Inafanya kazi…",
     "common.alignLeft": "Pangilia kushoto",
     "common.alignRight": "Pangilia kulia",
     "common.bold": "Koze",
@@ -43,25 +107,81 @@
     "common.zoom": "Kuza",
     "common.zoomIn": "Vuta karibu",
     "common.zoomOut": "Sogeza mbali",
-    "language.allInstalled": "Vifurushi vyote vya lugha katika katalogi hii vimesakinishwa.",
+    "dictionary.available": "Kamusi za tahajia zilizopangwa",
+    "dictionary.count": "Inaonyesha {shown} kati ya {total}. Tafuta ili kupata zaidi.",
+    "dictionary.installed": "Kamusi za tahajia zilizosakinishwa",
+    "dictionary.intro": "Hizi ndizo lugha zilizopangwa kwa ukaguzi wa tahajia. Bado haziwezi kupakuliwa.",
+    "dictionary.later": "Inakuja baadaye",
+    "dictionary.licence": "Leseni: {licence}",
+    "dictionary.noMatch": "Hakuna kamusi zinazolingana na utafutaji huo.",
+    "dictionary.protected": "Kamusi zimelindwa: maneno yake, leseni, maelezo ya chanzo na sifa za waandishi haziwezi kuhaririwa, kubadilishwa wala kuondolewa.",
+    "dictionary.search": "Tafuta lugha",
+    "dictionary.title": "Kamusi za tahajia",
+    "files.empty": "Bado hakuna kitu hapa. Ukibadilisha kitu katika programu ya Brightdesk, kitaonekana hapa.",
+    "files.justNow": "Sasa hivi",
+    "files.missing": "“{title}” haikupatikana. Huenda imefutwa katika {name}.",
+    "files.notInstalled": "{name} haijasakinishwa",
+    "files.recentDescription": "Ulichobadilisha mwisho kiko juu. Bofya ili kufungua programu yake.",
+    "files.recentTitle": "Kazi za hivi karibuni",
+    "footer.independent": "Programu huru · Haihusiani na Microsoft",
+    "home.productsDescription": "Zana kumi mahususi, zilizounganishwa na uzoefu mmoja wa Brightdesk.",
+    "home.productsTitle": "Bidhaa zako",
+    "home.title": "Programu zako",
+    "installed.description": "Programu unazotumia sasa zinakuja kwanza. Ili kuongeza programu nyingine, nenda Mwanzo.",
+    "installed.none": "Bado hakuna programu za Brightdesk zilizosakinishwa kwenye kompyuta hii.",
+    "installed.note": "Kila programu ni programu tofauti yenye kisakinishi, faili na masasisho yake. Suite inazifungua, inazisasisha na kuziondoa. Kuondoa programu huhifadhi hati zako.",
+    "installed.seeAll": "Ona programu zote",
+    "installed.title": "Programu zako zilizosakinishwa",
+    "language.allInstalled": {
+      "shared": "Vifurushi vyote vya lugha katika katalogi hii vimesakinishwa.",
+      "products": {
+        "suite": "Lugha zote zimesakinishwa."
+      }
+    },
     "language.availableTitle": "Vifurushi vya lugha vinavyopatikana",
-    "language.backToApps": "Rudi kwenye bidhaa",
-    "language.description": "Sakinisha vifurushi vya lugha ili kubadilisha menyu na zana za Brightdesk. Chagua lugha tofauti ya kukagua tahajia katika hati zako.",
+    "language.backToApps": {
+      "shared": "Rudi kwenye bidhaa",
+      "products": {
+        "suite": "Rudi kwenye programu"
+      }
+    },
+    "language.defaultProtected": "Chaguomsingi · imelindwa",
+    "language.description": {
+      "shared": "Sakinisha vifurushi vya lugha ili kubadilisha menyu na zana za Brightdesk. Chagua lugha tofauti ya kukagua tahajia katika hati zako.",
+      "products": {
+        "suite": "Chagua lugha ya Suite. Chagua lugha tofauti ya kusahihisha tahajia katika hati zako."
+      }
+    },
     "language.displayDescription": "Hubadilisha lugha inayotumika kwenye menyu, vitufe na zana za Brightdesk. Mabadiliko huanza kutumika mara moja.",
     "language.displayTitle": "Lugha ya kuonyesha",
     "language.install": "Sakinisha",
     "language.installed": "Imesakinishwa",
     "language.installedTitle": "Vifurushi vya lugha vilivyosakinishwa",
-    "language.packInstalled": "Kifurushi cha lugha kimesakinishwa.",
+    "language.packInstalled": {
+      "shared": "Kifurushi cha lugha kimesakinishwa.",
+      "products": {
+        "suite": "Lugha imesakinishwa."
+      }
+    },
     "language.proofingDescription": "Huweka lugha inayotumika kukagua tahajia unapoandika. Mpangilio huu ni tofauti na lugha ya maonyesho.",
     "language.proofingNative": "macOS hutumia lugha za tahajia zilizowekwa katika mipangilio ya macOS.",
     "language.proofingSupported": "Kamusi ya tahajia iliyochaguliwa inaauniwa na muundo huu wa Brightdesk.",
     "language.proofingTitle": "Lugha ya ukaguzi",
-    "language.proofingUnavailable": "Kifurushi hiki cha lugha kimesakinishwa, lakini kamusi ya tahajia inayolingana haipatikani katika muundo huu. Lebo ya lugha ya kihariri bado itawekwa.",
+    "language.proofingUnavailable": {
+      "shared": "Kifurushi hiki cha lugha kimesakinishwa, lakini kamusi ya tahajia inayolingana haipatikani katika muundo huu. Lebo ya lugha ya kihariri bado itawekwa.",
+      "products": {
+        "suite": "Bado hakuna kamusi ya tahajia ya lugha hii katika toleo hili."
+      }
+    },
+    "language.protected": "Imesakinishwa · imelindwa",
     "language.restartNotNeeded": "Hakuna haja ya kuwasha upya. Lugha ya kuonyesha inabadilika mara moja.",
     "language.selectDisplay": "Chagua lugha ya kuonyesha",
     "language.selectProofing": "Chagua lugha ya kukagua maandishi",
     "language.title": "Mipangilio ya lugha",
+    "manager.done": "Nimemaliza",
+    "result.latest": "Toleo {version} ndilo jipya zaidi.",
+    "result.opened": "Toleo {version} limefunguliwa kwenye kivinjari chako. Lipakue kisha uendeshe kisakinishi.",
+    "result.unreleased": "{name} bado haijatolewa, kwa hiyo hakuna cha kupakua.",
     "ribbon.design": "Usanifu",
     "ribbon.help": "Msaada",
     "ribbon.home": "Mwanzo",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Barua za pamoja",
     "ribbon.review": "Mapitio",
     "ribbon.view": "Mwonekano",
+    "settings.title": "Mipangilio",
+    "sidebar.applications": "Programu",
     "sidebar.checkUpdates": "Angalia masasisho",
+    "sidebar.files": "Faili",
+    "sidebar.home": "Mwanzo",
     "sidebar.languages": "Lugha",
-    "top.savedOnDevice": "Imehifadhiwa kwenye kifaa hiki"
+    "sidebar.voice": "Sauti",
+    "sidebar.workspace": "NAFASI YAKO YA KAZI",
+    "status.checking": "Inaangalia…",
+    "status.installed": "Imesakinishwa",
+    "status.missing": "Haijasakinishwa",
+    "status.running": "Inatumika",
+    "top.savedOnDevice": "Imehifadhiwa kwenye kifaa hiki",
+    "uninstall.cancel": "Ghairi",
+    "uninstall.detail": "Programu imeondolewa. Faili na hati zako zinabaki kwenye kompyuta hii.",
+    "uninstall.question": "Ungependa kuondoa {name} kwenye kompyuta hii?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "Tofauti 1 imepatikana. Ikubali au ikatae kwenye kichupo cha Ukaguzi",

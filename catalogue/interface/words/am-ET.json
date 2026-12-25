@@ -3,16 +3,80 @@
   "locale": "am-ET",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "ከ«ምርት ቀይር» ደብቅ",
+    "action.install": "ጫን",
+    "action.open": "ክፈት",
+    "action.show": "በ«ምርት ቀይር» ውስጥ አሳይ",
+    "action.uninstall": "አራግፍ",
+    "action.update": "አዘምን",
+    "appearance.dark": "ጨለማ",
+    "appearance.description": "የስብስቡን ገጽታ ይምረጡ። ይህ መተግበሪያዎችዎን ወይም ሰነዶችዎን አይለውጥም።",
+    "appearance.light": "ብሩህ",
+    "appearance.system": "ከኮምፒውተሬ ጋር አመሳስል",
+    "appearance.title": "ገጽታ",
+    "apps.databaseDescription": "አካባቢያዊ ሰንጠረዦችን ይፍጠሩ፣ መስኮችን ይግለጹ፣ መዝገቦችን ያስተዳድሩ እና ውሂብ ይላኩ።",
+    "apps.databaseSubtitle": "ሰንጠረዦች እና የውሂብ ጎታዎች",
+    "apps.formsDescription": "ቅጾችን፣ የዳሰሳ ጥናቶችን እና አጫጭር ፈተናዎችን ይፍጠሩ፤ ምላሾችን በአካባቢያዊነት ይሰብስቡ።",
+    "apps.formsSubtitle": "ቅጾች፣ የዳሰሳ ጥናቶች እና አጫጭር ፈተናዎች",
+    "apps.listsDescription": "ፕሮጀክቶችን፣ ክምችቶችን፣ እውቂያዎችን እና ብጁ መዝገቦችን ይከታተሉ።",
+    "apps.listsSubtitle": "የተዋቀሩ ዝርዝሮች እና ክትትል",
+    "apps.loopDescription": "ማስታወሻዎችን፣ የማረጋገጫ ዝርዝሮችን እና የፕሮጀክት ቁሳቁሶችን በአንድ አካባቢያዊ የሥራ ቦታ ያሰባስቡ።",
+    "apps.loopSubtitle": "የፕሮጀክት የሥራ ቦታዎች",
     "apps.notes": "ማስታወሻዎች",
-    "apps.notesDescription": "አስታዋሾችን፣ ዝርዝሮችንና የዕለት ሐሳቦችን ይመዝግቡ።",
-    "apps.notesSubtitle": "ፈጣን ማስታወሻዎች እና ሐሳቦች",
+    "apps.notesDescription": {
+      "shared": "አስታዋሾችን፣ ዝርዝሮችንና የዕለት ሐሳቦችን ይመዝግቡ።",
+      "products": {
+        "suite": "ማስታወሻዎችን፣ ገጾችን፣ ክፍሎችን፣ ዝርዝሮችን እና ሐሳቦችን ይመዝግቡ።"
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "ፈጣን ማስታወሻዎች እና ሐሳቦች",
+      "products": {
+        "suite": "ማስታወሻዎች እና ደብተሮች"
+      }
+    },
     "apps.pages": "ገጾች",
     "apps.pagesDescription": "ደብዳቤዎችን፣ ሪፖርቶችንና ቅርጸት ያላቸው ሰነዶችን ይፍጠሩ።",
     "apps.pagesSubtitle": "ሰነዶችና ጽሑፍ",
-    "apps.sheetsDescription": "በሰንጠረዦች፣ በስሌቶች እና በተለመዱ ቀመሮች ይሥሩ።",
+    "apps.plannerDescription": "ተግባራትን በዕቅዶች፣ በቡድኖች፣ በቅድሚያዎች እና በሂደት እይታዎች ያደራጁ።",
+    "apps.plannerSubtitle": "ዕቅዶች እና ተግባራት",
+    "apps.sheetsDescription": {
+      "shared": "በሰንጠረዦች፣ በስሌቶች እና በተለመዱ ቀመሮች ይሥሩ።",
+      "products": {
+        "suite": "በሰንጠረዦች፣ በስሌቶች፣ በቀመሮች እና በውሂብ ይሥሩ።"
+      }
+    },
     "apps.sheetsSubtitle": "የተመን ሉሆችና ውሂብ",
-    "apps.slidesDescription": "የስላይዶች ስብስብ ያዘጋጁ እና ያቅርቡ።",
-    "apps.slidesSubtitle": "አቀራረቦች",
+    "apps.slidesDescription": {
+      "shared": "የስላይዶች ስብስብ ያዘጋጁ እና ያቅርቡ።",
+      "products": {
+        "suite": "የስላይድ አቀራረቦችን ይገንቡ፣ ይንደፉ እና ያቅርቡ።"
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "አቀራረቦች",
+      "products": {
+        "suite": "አቀራረቦች እና ስላይዶች"
+      }
+    },
+    "apps.todoDescription": "የግል ተግባራትን፣ የማብቂያ ቀኖችን እና የዕለት ቅድሚያዎችን ያስተዳድሩ።",
+    "apps.todoSubtitle": "የግል ተግባራት",
+    "bell.autoDescription": "ስብስቡ የራሱን ዝማኔዎች ያገኛል፣ ዝማኔ ሲዘጋጅ ያሳውቅዎታል፣ እና ስብስቡን ሲዘጉ ይጭነዋል። ሌሎች መተግበሪያዎችዎ ሁልጊዜ መጀመሪያ ይጠይቁዎታል።",
+    "bell.automatic": "ራስ-ሰር",
+    "bell.check": "ዝማኔዎችን አሁን ፈትሽ",
+    "bell.checking": "ዝማኔዎች እየተፈለጉ ነው…",
+    "bell.clear": "ሁሉንም አጽዳ",
+    "bell.empty": "እስካሁን ምንም ማሳወቂያ የለም።",
+    "bell.failed": "አንዳንድ ዝማኔዎች ሊፈተሹ አልቻሉም። የበይነመረብ ግንኙነትዎን ያረጋግጡ እና እንደገና ይሞክሩ።",
+    "bell.manual": "በእጅ",
+    "bell.manualDescription": "ዝማኔ ሲዘጋጅ እናሳውቅዎታለን። «አዘምን»ን እስኪመርጡ ድረስ ምንም አይለወጥም።",
+    "bell.none": "አዲስ ዝማኔዎች የሉም።",
+    "bell.title": "ማሳወቂያዎች",
+    "bell.updates": "ዝማኔዎች",
+    "card.more": "ለ{name} ተጨማሪ አማራጮች",
+    "card.newer": "{version} ይገኛል",
+    "card.version": "ስሪት {version}",
+    "card.working": "በመሥራት ላይ…",
     "common.alignLeft": "ወደ ግራ አሰልፍ",
     "common.alignRight": "ወደ ቀኝ አሰልፍ",
     "common.bold": "ደማቅ",
@@ -43,25 +107,81 @@
     "common.zoom": "ማጉላት",
     "common.zoomIn": "አጉላ",
     "common.zoomOut": "አሳንስ",
-    "language.allInstalled": "በዚህ ካታሎግ ውስጥ ያሉ ሁሉም የቋንቋ ጥቅሎች ተጭነዋል።",
+    "dictionary.available": "የታቀዱ የፊደል አጻጻፍ መዝገበ ቃላት",
+    "dictionary.count": "ከ{total} ውስጥ {shown} በማሳየት ላይ። ተጨማሪ ለማግኘት ይፈልጉ።",
+    "dictionary.installed": "የተጫኑ የፊደል አጻጻፍ መዝገበ ቃላት",
+    "dictionary.intro": "እነዚህ ለፊደል አጻጻፍ የታቀዱ ቋንቋዎች ናቸው። እስካሁን ሊወርዱ አይችሉም።",
+    "dictionary.later": "በኋላ ይመጣል",
+    "dictionary.licence": "ፈቃድ፦ {licence}",
+    "dictionary.noMatch": "ከዚያ ፍለጋ ጋር የሚዛመድ መዝገበ ቃላት የለም።",
+    "dictionary.protected": "መዝገበ ቃላት የተጠበቁ ናቸው፦ ቃላቶቻቸው፣ ፈቃዶቻቸው፣ የምንጭ ዝርዝሮቻቸው እና የደራሲ ምስጋናዎቻቸው ሊስተካከሉ፣ ሊተኩ ወይም ሊወገዱ አይችሉም።",
+    "dictionary.search": "ቋንቋ ፈልግ",
+    "dictionary.title": "የፊደል አጻጻፍ መዝገበ ቃላት",
+    "files.empty": "እስካሁን እዚህ ምንም የለም። በ Brightdesk መተግበሪያ ውስጥ አንድ ነገር ሲቀይሩ እዚህ ይታያል።",
+    "files.justNow": "አሁን",
+    "files.missing": "«{title}» ሊገኝ አልቻለም። በ{name} ውስጥ ተሰርዞ ሊሆን ይችላል።",
+    "files.notInstalled": "{name} አልተጫነም",
+    "files.recentDescription": "በመጨረሻ የቀየሩት ከላይ ነው። መተግበሪያውን ለመክፈት ጠቅ ያድርጉት።",
+    "files.recentTitle": "የቅርብ ጊዜ ሥራ",
+    "footer.independent": "ገለልተኛ ሶፍትዌር · ከ Microsoft ጋር ግንኙነት የለውም",
+    "home.productsDescription": "በአንድ የ Brightdesk ተሞክሮ የተገናኙ አሥር ያተኮሩ መሣሪያዎች።",
+    "home.productsTitle": "የእርስዎ ምርቶች",
+    "home.title": "የእርስዎ መተግበሪያዎች",
+    "installed.description": "አሁን የሚጠቀሙባቸው መተግበሪያዎች መጀመሪያ ይመጣሉ። ሌላ መተግበሪያ ለማከል ወደ መነሻ ይሂዱ።",
+    "installed.none": "በዚህ ኮምፒውተር ላይ እስካሁን ምንም የ Brightdesk መተግበሪያ አልተጫነም።",
+    "installed.note": "እያንዳንዱ መተግበሪያ የራሱ ጫኚ፣ ፋይሎች እና ዝማኔዎች ያሉት የተለየ ፕሮግራም ነው። ስብስቡ ይከፍታቸዋል፣ ያዘምናቸዋል እና ያራግፋቸዋል። መተግበሪያን ማራገፍ ሰነዶችዎን ይጠብቃል።",
+    "installed.seeAll": "ሁሉንም መተግበሪያዎች ይመልከቱ",
+    "installed.title": "የተጫኑ መተግበሪያዎችዎ",
+    "language.allInstalled": {
+      "shared": "በዚህ ካታሎግ ውስጥ ያሉ ሁሉም የቋንቋ ጥቅሎች ተጭነዋል።",
+      "products": {
+        "suite": "ሁሉም ቋንቋዎች ተጭነዋል።"
+      }
+    },
     "language.availableTitle": "የሚገኙ የቋንቋ ጥቅሎች",
-    "language.backToApps": "ወደ ምርቶች ተመለስ",
-    "language.description": "የBrightdesk ምናሌዎችንና መሣሪያዎችን ለመቀየር የቋንቋ ጥቅሎችን ይጫኑ። በሰነዶችዎ ውስጥ ላለው የፊደል አጻጻፍ የተለየ የማረሚያ ቋንቋ ይምረጡ።",
+    "language.backToApps": {
+      "shared": "ወደ ምርቶች ተመለስ",
+      "products": {
+        "suite": "ወደ መተግበሪያዎች ተመለስ"
+      }
+    },
+    "language.defaultProtected": "ነባሪ · የተጠበቀ",
+    "language.description": {
+      "shared": "የBrightdesk ምናሌዎችንና መሣሪያዎችን ለመቀየር የቋንቋ ጥቅሎችን ይጫኑ። በሰነዶችዎ ውስጥ ላለው የፊደል አጻጻፍ የተለየ የማረሚያ ቋንቋ ይምረጡ።",
+      "products": {
+        "suite": "የስብስቡን ቋንቋ ይምረጡ። በሰነዶችዎ ውስጥ ላለው ፊደል አጻጻፍ የተለየ የማረሚያ ቋንቋ ይምረጡ።"
+      }
+    },
     "language.displayDescription": "ለBrightdesk ምናሌዎች፣ አዝራሮችና መሣሪያዎች የሚውለውን ቋንቋ ይቀይራል። ለውጦቹ ወዲያውኑ ይተገበራሉ።",
     "language.displayTitle": "የማሳያ ቋንቋ",
     "language.install": "ጫን",
     "language.installed": "ተጭኗል",
     "language.installedTitle": "የተጫኑ የቋንቋ ጥቅሎች",
-    "language.packInstalled": "የቋንቋ ጥቅሉ ተጭኗል።",
+    "language.packInstalled": {
+      "shared": "የቋንቋ ጥቅሉ ተጭኗል።",
+      "products": {
+        "suite": "ቋንቋው ተጭኗል።"
+      }
+    },
     "language.proofingDescription": "በሚጽፉበት ጊዜ ለፊደል ማረሚያ የሚውለውን ቋንቋ ያዘጋጃል። ይህ ቅንብር ከማሳያ ቋንቋው የተለየ ነው።",
     "language.proofingNative": "macOS በmacOS ቅንብሮች የተዋቀሩትን የፊደል ማረሚያ ቋንቋዎች ይጠቀማል።",
     "language.proofingSupported": "የተመረጠው የፊደል መዝገበ ቃላት በዚህ የBrightdesk ስሪት ይደገፋል።",
     "language.proofingTitle": "የማረሚያ ቋንቋ",
-    "language.proofingUnavailable": "ይህ የቋንቋ ጥቅል ተጭኗል፣ ነገር ግን በዚህ ስሪት ተዛማጅ የፊደል መዝገበ ቃላት የለም። የአርታዒው የቋንቋ መለያ ግን ይቀናበራል።",
+    "language.proofingUnavailable": {
+      "shared": "ይህ የቋንቋ ጥቅል ተጭኗል፣ ነገር ግን በዚህ ስሪት ተዛማጅ የፊደል መዝገበ ቃላት የለም። የአርታዒው የቋንቋ መለያ ግን ይቀናበራል።",
+      "products": {
+        "suite": "በዚህ ስሪት ውስጥ ለዚህ ቋንቋ እስካሁን የፊደል አጻጻፍ መዝገበ ቃላት የለም።"
+      }
+    },
+    "language.protected": "ተጭኗል · የተጠበቀ",
     "language.restartNotNeeded": "እንደገና ማስጀመር አያስፈልግም። የማሳያ ቋንቋው ወዲያውኑ ይቀየራል።",
     "language.selectDisplay": "የማሳያ ቋንቋ ምረጥ",
     "language.selectProofing": "የማረሚያ ቋንቋ ምረጥ",
     "language.title": "የቋንቋ ቅንብሮች",
+    "manager.done": "ተከናውኗል",
+    "result.latest": "ስሪት {version} የቅርብ ጊዜው ነው።",
+    "result.opened": "ስሪት {version} በአሳሽዎ ውስጥ ተከፍቷል። ያውርዱት እና ጫኚውን ያሂዱ።",
+    "result.unreleased": "{name} እስካሁን አልተለቀቀም፤ ስለዚህ የሚወርድ ነገር የለም።",
     "ribbon.design": "ንድፍ",
     "ribbon.help": "እገዛ",
     "ribbon.home": "መነሻ",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "የፖስታ መላኪያዎች",
     "ribbon.review": "ግምገማ",
     "ribbon.view": "ዕይታ",
+    "settings.title": "ቅንብሮች",
+    "sidebar.applications": "መተግበሪያዎች",
     "sidebar.checkUpdates": "ዝማኔዎችን ፈልግ",
+    "sidebar.files": "ፋይሎች",
+    "sidebar.home": "መነሻ",
     "sidebar.languages": "ቋንቋዎች",
-    "top.savedOnDevice": "በዚህ መሣሪያ ላይ ተቀምጧል"
+    "sidebar.voice": "ድምፅ",
+    "sidebar.workspace": "የእርስዎ የሥራ ቦታ",
+    "status.checking": "በመፈተሽ ላይ…",
+    "status.installed": "ተጭኗል",
+    "status.missing": "አልተጫነም",
+    "status.running": "በጥቅም ላይ",
+    "top.savedOnDevice": "በዚህ መሣሪያ ላይ ተቀምጧል",
+    "uninstall.cancel": "ይቅር",
+    "uninstall.detail": "ፕሮግራሙ ተወግዷል። ፋይሎችዎ እና ሰነዶችዎ በዚህ ኮምፒውተር ላይ ይቆያሉ።",
+    "uninstall.question": "{name} ከዚህ ኮምፒውተር ይራገፍ?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "1 ልዩነት ተገኝቷል። በግምገማ ትር ውስጥ ይቀበሉ ወይም ውድቅ ያድርጉ",

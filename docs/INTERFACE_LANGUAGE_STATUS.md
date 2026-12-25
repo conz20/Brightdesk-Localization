@@ -15,38 +15,38 @@ The automatic checks prove that nothing is missing, empty or damaged compared wi
 
 | Language | Code | Menu entries | Window words | Same as English | Review |
 | --- | --- | ---: | ---: | ---: | --- |
-| Amharic | am-ET | 70 | 4402 | 4 | Needs review |
+| Amharic | am-ET | 153 | 4402 | 4 | Needs review |
 | Arabic | ar-SA | 153 | 4402 | 2 | Needs review |
-| Bengali | bn-BD | 70 | 4402 | 3 | Needs review |
-| Czech | cs-CZ | 70 | 4402 | 23 | Needs review |
+| Bengali | bn-BD | 153 | 4402 | 3 | Needs review |
+| Czech | cs-CZ | 153 | 4402 | 23 | Needs review |
 | German (Germany) | de-DE | 487 | 4402 | 66 | Needs review |
-| Greek | el-GR | 70 | 4402 | 8 | Needs review |
+| Greek | el-GR | 153 | 4402 | 8 | Needs review |
 | English (Australia) | en-AU | 506 | Source | – | Source language |
 | Spanish (Spain) | es-ES | 487 | 4402 | 25 | Needs review |
-| Persian | fa-IR | 70 | 4402 | 2 | Needs review |
-| Filipino | fil-PH | 70 | 4402 | 192 | Needs review |
+| Persian | fa-IR | 153 | 4402 | 2 | Needs review |
+| Filipino | fil-PH | 153 | 4402 | 192 | Needs review |
 | French (France) | fr-FR | 487 | 4402 | 100 | Needs review |
-| Hausa | ha-NG | 70 | 4402 | 15 | Needs review |
-| Hebrew | he-IL | 70 | 4402 | 5 | Needs review |
+| Hausa | ha-NG | 153 | 4402 | 15 | Needs review |
+| Hebrew | he-IL | 153 | 4402 | 5 | Needs review |
 | Hindi | hi-IN | 153 | 4402 | 2 | Needs review |
 | Indonesian | id-ID | 153 | 4402 | 57 | Needs review |
 | Italian | it-IT | 153 | 4402 | 35 | Needs review |
 | Japanese | ja-JP | 153 | 4402 | 2 | Needs review |
 | Korean | ko-KR | 153 | 4402 | 1 | Needs review |
-| Malay | ms-MY | 70 | 4402 | 38 | Needs review |
-| Dutch | nl-NL | 70 | 4402 | 80 | Needs review |
-| Polish | pl-PL | 70 | 4402 | 26 | Needs review |
+| Malay | ms-MY | 153 | 4402 | 38 | Needs review |
+| Dutch | nl-NL | 153 | 4402 | 80 | Needs review |
+| Polish | pl-PL | 153 | 4402 | 26 | Needs review |
 | Portuguese (Brazil) | pt-BR | 153 | 4402 | 46 | Needs review |
 | Russian | ru-RU | 153 | 4402 | 1 | Needs review |
-| Swedish | sv-SE | 70 | 4402 | 59 | Needs review |
-| Swahili | sw-KE | 70 | 4402 | 7 | Needs review |
-| Tamil | ta-IN | 70 | 4402 | 3 | Needs review |
-| Thai | th-TH | 70 | 4402 | 4 | Needs review |
+| Swedish | sv-SE | 153 | 4402 | 59 | Needs review |
+| Swahili | sw-KE | 153 | 4402 | 7 | Needs review |
+| Tamil | ta-IN | 153 | 4402 | 3 | Needs review |
+| Thai | th-TH | 153 | 4402 | 4 | Needs review |
 | Turkish | tr-TR | 153 | 4402 | 12 | Needs review |
-| Ukrainian | uk-UA | 70 | 4402 | 5 | Needs review |
-| Urdu | ur-PK | 70 | 4402 | 3 | Needs review |
+| Ukrainian | uk-UA | 153 | 4402 | 5 | Needs review |
+| Urdu | ur-PK | 153 | 4402 | 3 | Needs review |
 | Vietnamese | vi-VN | 153 | 4402 | 9 | Needs review |
-| Yoruba | yo-NG | 70 | 4402 | 8 | Needs review |
+| Yoruba | yo-NG | 153 | 4402 | 8 | Needs review |
 | Chinese (Simplified) | zh-CN | 153 | 4402 | 1 | Needs review |
 | Chinese (Traditional) | zh-TW | 153 | 4402 | 1 | Needs review |
 
@@ -179,14 +179,14 @@ A difference can be right: "Record" is a database row in Database and a recordin
 
 | App | Commit |
 | --- | --- |
-| suite | `cd16fbbc9e324c81a295a0c18d666018ea8bd97d` |
+| suite | `c5cb58a9bfdec1d233a3e26cb56270fd1235891b` |
 | pages | `c0572f76b248a1d7adf65e61148ea2a3110fa417` |
 | sheets | `57cfda223b6fd0c0b11e8ca83b49ef84343ace8a` |
-| decks | `18a9c008ae14167ec0eb31bb9dd279cd6c50a86e` |
+| decks | `5cb2c434ba7145c16bf2d6d937c8a1abd6bf8e35` |
 | notes | `b62b35d9c01fb13a25b9848473bc2f486a4e3096` |
 | database | `fdd02aed7d0ad76c86133bd930f2e962a402959e` |
 | forms | `244b18dd2d1b7e7ab01861a1967ca26a76733886` |
 | lists | `7aac71919f51c052a91dadcadaf6353fb36bfecf` |
 | planner | `315af50be95bb12a0c2a3c3eddd02dff87fd1895` |
-| to-do | `7b6515c41cc2ef3440a07ef7020745cb72925115` |
-| workspace | `c4d2adb4bcdf1a2fd6fda649a34ed1ed3bc26f91` |
+| to-do | `7cf245698b7facfa062667bec9317e8e6a482757` |
+| workspace | `f287d4f4ac0c92356840b517e430b8b0b4580cce` |

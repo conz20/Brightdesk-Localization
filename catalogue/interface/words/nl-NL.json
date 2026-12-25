@@ -3,16 +3,80 @@
   "locale": "nl-NL",
   "reviewStatus": "needs-review",
   "keys": {
+    "action.hide": "Verbergen in Product wisselen",
+    "action.install": "Installeren",
+    "action.open": "Openen",
+    "action.show": "Tonen in Product wisselen",
+    "action.uninstall": "Verwijderen",
+    "action.update": "Bijwerken",
+    "appearance.dark": "Donker",
+    "appearance.description": "Kies hoe de Suite eruitziet. Dit verandert niets aan je apps of documenten.",
+    "appearance.light": "Licht",
+    "appearance.system": "Zoals mijn computer",
+    "appearance.title": "Weergave",
+    "apps.databaseDescription": "Maak lokale tabellen, definieer velden, beheer records en exporteer gegevens.",
+    "apps.databaseSubtitle": "Tabellen en databases",
+    "apps.formsDescription": "Maak formulieren, enquêtes en quizzen en verzamel antwoorden lokaal.",
+    "apps.formsSubtitle": "Formulieren, enquêtes en quizzen",
+    "apps.listsDescription": "Volg projecten, voorraden, contacten en aangepaste records.",
+    "apps.listsSubtitle": "Gestructureerde lijsten en opvolging",
+    "apps.loopDescription": "Breng notities, checklists en projectmateriaal samen in één lokale werkruimte.",
+    "apps.loopSubtitle": "Projectwerkruimten",
     "apps.notes": "Notities",
-    "apps.notesDescription": "Leg herinneringen, lijstjes en dagelijkse gedachten vast.",
-    "apps.notesSubtitle": "Snelle notities en ideeën",
+    "apps.notesDescription": {
+      "shared": "Leg herinneringen, lijstjes en dagelijkse gedachten vast.",
+      "products": {
+        "suite": "Leg notities, pagina's, secties, lijsten en ideeën vast."
+      }
+    },
+    "apps.notesSubtitle": {
+      "shared": "Snelle notities en ideeën",
+      "products": {
+        "suite": "Notities en notitieblokken"
+      }
+    },
     "apps.pages": "Pagina's",
     "apps.pagesDescription": "Maak brieven, rapporten en opgemaakte documenten.",
     "apps.pagesSubtitle": "Documenten en schrijven",
-    "apps.sheetsDescription": "Werk met tabellen, berekeningen en veelgebruikte formules.",
+    "apps.plannerDescription": "Organiseer taken in plannen, groepen, prioriteiten en voortgangsweergaven.",
+    "apps.plannerSubtitle": "Plannen en taken",
+    "apps.sheetsDescription": {
+      "shared": "Werk met tabellen, berekeningen en veelgebruikte formules.",
+      "products": {
+        "suite": "Werk met tabellen, berekeningen, formules en gegevens."
+      }
+    },
     "apps.sheetsSubtitle": "Spreadsheets en gegevens",
-    "apps.slidesDescription": "Maak en presenteer een reeks dia's.",
-    "apps.slidesSubtitle": "Presentaties",
+    "apps.slidesDescription": {
+      "shared": "Maak en presenteer een reeks dia's.",
+      "products": {
+        "suite": "Maak, ontwerp en presenteer diavoorstellingen."
+      }
+    },
+    "apps.slidesSubtitle": {
+      "shared": "Presentaties",
+      "products": {
+        "suite": "Presentaties en dia's"
+      }
+    },
+    "apps.todoDescription": "Beheer persoonlijke taken, deadlines en dagelijkse prioriteiten.",
+    "apps.todoSubtitle": "Persoonlijke taken",
+    "bell.autoDescription": "De Suite haalt zijn eigen updates op, laat je weten wanneer er een klaar is en installeert die wanneer je de Suite sluit. Je andere apps vragen het je altijd eerst.",
+    "bell.automatic": "Automatisch",
+    "bell.check": "Nu controleren op updates",
+    "bell.checking": "Controleren op updates…",
+    "bell.clear": "Alles wissen",
+    "bell.empty": "Nog geen meldingen.",
+    "bell.failed": "Sommige updates konden niet worden gecontroleerd. Controleer je internetverbinding en probeer het opnieuw.",
+    "bell.manual": "Handmatig",
+    "bell.manualDescription": "We laten je weten wanneer een update klaar is. Er verandert niets totdat je Bijwerken kiest.",
+    "bell.none": "Er zijn geen nieuwe updates.",
+    "bell.title": "Meldingen",
+    "bell.updates": "Updates",
+    "card.more": "Meer opties voor {name}",
+    "card.newer": "{version} is beschikbaar",
+    "card.version": "Versie {version}",
+    "card.working": "Bezig…",
     "common.alignLeft": "Links uitlijnen",
     "common.alignRight": "Rechts uitlijnen",
     "common.bold": "Vet",
@@ -43,25 +107,81 @@
     "common.zoom": "Zoomen",
     "common.zoomIn": "Inzoomen",
     "common.zoomOut": "Uitzoomen",
-    "language.allInstalled": "Alle taalpakketten in deze catalogus zijn geïnstalleerd.",
+    "dictionary.available": "Geplande spellingwoordenboeken",
+    "dictionary.count": "{shown} van {total} weergegeven. Zoek om meer te vinden.",
+    "dictionary.installed": "Geïnstalleerde spellingwoordenboeken",
+    "dictionary.intro": "Dit zijn de talen die gepland zijn voor spellingcontrole. Ze kunnen nog niet worden gedownload.",
+    "dictionary.later": "Komt later",
+    "dictionary.licence": "Licentie: {licence}",
+    "dictionary.noMatch": "Geen woordenboeken gevonden voor deze zoekopdracht.",
+    "dictionary.protected": "Woordenboeken zijn beveiligd: hun woorden, licenties, brongegevens en auteursvermeldingen kunnen niet worden bewerkt, vervangen of verwijderd.",
+    "dictionary.search": "Een taal zoeken",
+    "dictionary.title": "Spellingwoordenboeken",
+    "files.empty": "Hier staat nog niets. Als je iets wijzigt in een Brightdesk-app, verschijnt het hier.",
+    "files.justNow": "Zojuist",
+    "files.missing": "‘{title}’ is niet gevonden. Het is misschien verwijderd in {name}.",
+    "files.notInstalled": "{name} is niet geïnstalleerd",
+    "files.recentDescription": "Wat je het laatst hebt gewijzigd, staat bovenaan. Klik erop om de bijbehorende app te openen.",
+    "files.recentTitle": "Recent werk",
+    "footer.independent": "Onafhankelijke software · Niet verbonden aan Microsoft",
+    "home.productsDescription": "Tien gerichte hulpmiddelen, verbonden door één Brightdesk-ervaring.",
+    "home.productsTitle": "Je producten",
+    "home.title": "Je apps",
+    "installed.description": "Apps die je nu gebruikt, staan bovenaan. Ga naar Start om een andere app toe te voegen.",
+    "installed.none": "Er zijn nog geen Brightdesk-apps op deze computer geïnstalleerd.",
+    "installed.note": "Elke app is een apart programma met een eigen installatieprogramma, eigen bestanden en updates. De Suite opent, werkt bij en verwijdert ze. Als je een app verwijdert, blijven je documenten bewaard.",
+    "installed.seeAll": "Alle apps bekijken",
+    "installed.title": "Je geïnstalleerde apps",
+    "language.allInstalled": {
+      "shared": "Alle taalpakketten in deze catalogus zijn geïnstalleerd.",
+      "products": {
+        "suite": "Alle talen zijn geïnstalleerd."
+      }
+    },
     "language.availableTitle": "Beschikbare taalpakketten",
-    "language.backToApps": "Terug naar producten",
-    "language.description": "Installeer taalpakketten om de menu's en hulpmiddelen van Brightdesk te wijzigen. Kies een aparte controletaal voor de spelling in je documenten.",
+    "language.backToApps": {
+      "shared": "Terug naar producten",
+      "products": {
+        "suite": "Terug naar apps"
+      }
+    },
+    "language.defaultProtected": "Standaard · beveiligd",
+    "language.description": {
+      "shared": "Installeer taalpakketten om de menu's en hulpmiddelen van Brightdesk te wijzigen. Kies een aparte controletaal voor de spelling in je documenten.",
+      "products": {
+        "suite": "Kies de taal van de Suite. Kies een aparte controletaal voor de spelling in je documenten."
+      }
+    },
     "language.displayDescription": "Wijzigt de taal van de menu's, knoppen en hulpmiddelen van Brightdesk. Wijzigingen gaan meteen in.",
     "language.displayTitle": "Weergavetaal",
     "language.install": "Installeren",
     "language.installed": "Geïnstalleerd",
     "language.installedTitle": "Geïnstalleerde taalpakketten",
-    "language.packInstalled": "Taalpakket geïnstalleerd.",
+    "language.packInstalled": {
+      "shared": "Taalpakket geïnstalleerd.",
+      "products": {
+        "suite": "Taal geïnstalleerd."
+      }
+    },
     "language.proofingDescription": "Stelt de taal in voor de spellingcontrole tijdens het typen. Deze instelling staat los van de weergavetaal.",
     "language.proofingNative": "macOS gebruikt de spellingtalen die in de instellingen van macOS zijn ingesteld.",
     "language.proofingSupported": "Het geselecteerde spellingwoordenboek wordt door deze Brightdesk-build ondersteund.",
     "language.proofingTitle": "Controletaal",
-    "language.proofingUnavailable": "Dit taalpakket is geïnstalleerd, maar een bijbehorend spellingwoordenboek is niet beschikbaar in deze build. De taalcode van de editor wordt wel ingesteld.",
+    "language.proofingUnavailable": {
+      "shared": "Dit taalpakket is geïnstalleerd, maar een bijbehorend spellingwoordenboek is niet beschikbaar in deze build. De taalcode van de editor wordt wel ingesteld.",
+      "products": {
+        "suite": "Deze versie heeft nog geen spellingwoordenboek voor deze taal."
+      }
+    },
+    "language.protected": "Geïnstalleerd · beveiligd",
     "language.restartNotNeeded": "Opnieuw starten is niet nodig. De weergavetaal verandert meteen.",
     "language.selectDisplay": "Weergavetaal kiezen",
     "language.selectProofing": "Controletaal kiezen",
     "language.title": "Taalinstellingen",
+    "manager.done": "Gereed",
+    "result.latest": "Versie {version} is de nieuwste.",
+    "result.opened": "Versie {version} is geopend in je browser. Download deze en voer het installatieprogramma uit.",
+    "result.unreleased": "{name} is nog niet uitgebracht, dus er is niets te downloaden.",
     "ribbon.design": "Ontwerpen",
     "ribbon.help": "Help",
     "ribbon.home": "Start",
@@ -70,9 +190,22 @@
     "ribbon.mailings": "Verzendlijsten",
     "ribbon.review": "Controleren",
     "ribbon.view": "Beeld",
+    "settings.title": "Instellingen",
+    "sidebar.applications": "Apps",
     "sidebar.checkUpdates": "Controleren op updates",
+    "sidebar.files": "Bestanden",
+    "sidebar.home": "Start",
     "sidebar.languages": "Talen",
-    "top.savedOnDevice": "Opgeslagen op dit apparaat"
+    "sidebar.voice": "Stem",
+    "sidebar.workspace": "JE WERKRUIMTE",
+    "status.checking": "Controleren…",
+    "status.installed": "Geïnstalleerd",
+    "status.missing": "Niet geïnstalleerd",
+    "status.running": "In gebruik",
+    "top.savedOnDevice": "Opgeslagen op dit apparaat",
+    "uninstall.cancel": "Annuleren",
+    "uninstall.detail": "Het programma is verwijderd. Je bestanden en documenten blijven op deze computer.",
+    "uninstall.question": "{name} van deze computer verwijderen?"
   },
   "windowWords": {
     "1 difference found. Accept or reject them in the Review tab": "1 verschil gevonden. Accepteer of weiger het op het tabblad Controleren",
