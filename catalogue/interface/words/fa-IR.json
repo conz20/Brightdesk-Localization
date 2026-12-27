@@ -1000,12 +1000,7 @@
     "Check formulas": "بررسی فرمول‌ها",
     "Checkbox": "کادر تیک",
     "Checked for safety when it was imported, including by {scanner}.": "هنگام وارد کردن از نظر ایمنی بررسی شد، از جمله با {scanner}.",
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "هنگام وارد کردن از نظر ایمنی بررسی شد. هیچ ویروس‌یابی روی این رایانه نتوانست آن را نیز بررسی کند.",
-      "products": {
-        "pages": "هنگام وارد کردن از نظر ایمنی بررسی شد. هیچ ویروس‌یابی روی این رایانه نتوانست آن را جداگانه بررسی کند."
-      }
-    },
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "هنگام وارد کردن از نظر ایمنی بررسی شد. هیچ ویروس‌یابی روی این رایانه نتوانست آن را نیز بررسی کند.",
     "Checking for new fonts…": "در حال بررسی قلم‌های جدید…",
     "Checking for updates…": "در حال بررسی به‌روزرسانی…",
     "Checklist": "فهرست وارسی",
@@ -1874,12 +1869,7 @@
     "Find something in one list and give the matching item from another": "چیزی را در یک فهرست پیدا می‌کند و مورد متناظر را از فهرستی دیگر می‌دهد",
     "Find something in the first column of a table": "چیزی را در ستون اول جدول پیدا می‌کند",
     "Find tags": "یافتن برچسب‌ها",
-    "Find templates online": {
-      "shared": "یافتن الگوها به‌صورت آنلاین",
-      "products": {
-        "pages": "یافتن الگو در اینترنت"
-      }
-    },
+    "Find templates online": "یافتن الگوها به‌صورت آنلاین",
     "Find the value that gives the answer you want": "یافتن مقداری که پاسخ دلخواه را می‌دهد",
     "Find what some people could not see, read or use": "یافتن آنچه برخی افراد نمی‌توانند ببینند، بخوانند یا استفاده کنند",
     "Find where this mistake starts": "یافتن جایی که این خطا شروع می‌شود",
@@ -2043,12 +2033,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "برای امتحان آماده شوید: مبحث‌ها، تاریخ‌ها، بخش‌های سخت و آنچه هنوز باید تمرین کنید.",
     "Get something new ready and tell people about it": "چیز تازه‌ای آماده کنید و به دیگران خبر بدهید",
     "Get the data": "گرفتن داده",
-    "Getting the preview ready…": {
-      "shared": "در حال آماده‌سازی پیش‌نمایش…",
-      "products": {
-        "pages": "در حال آماده کردن پیش‌نمایش…"
-      }
-    },
+    "Getting the preview ready…": "در حال آماده‌سازی پیش‌نمایش…",
     "Gift ideas": "ایده‌های هدیه",
     "Gifts": "هدیه‌ها",
     "Gifts by project and address labels": "کمک‌ها بر اساس پروژه و برچسب نشانی",
@@ -3175,12 +3160,7 @@
     "Opening times and contact details": "ساعت کاری و اطلاعات تماس",
     "Opens": "باز می‌شود",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "در PowerPoint، LibreOffice و Brightdesk Decks باز می‌شود",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "وب‌سایت‌های الگو را در مرورگر وب شما باز می‌کند. یکی را آنجا بارگیری کنید، سپس اینجا واردش کنید.",
-      "products": {
-        "pages": "وب‌سایت‌های الگو را در مرورگر شما باز می‌کند. یکی را از آنجا دریافت کنید و سپس اینجا وارد کنید."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "وب‌سایت‌های الگو را در مرورگر وب شما باز می‌کند. یکی را آنجا بارگیری کنید، سپس اینجا واردش کنید.",
     "Opens the printer settings of this computer": "تنظیمات چاپگر این رایانه را باز می‌کند",
     "Operations": "عملیات",
     "Opposite corners cut": "گوشه‌های مقابل بریده",
@@ -3713,12 +3693,7 @@
     "Remove the {name} field and its values from every record?": "فیلد {name} و مقدارهای آن از همه رکوردها حذف شود؟",
     "Remove the {name} field from {name2}? Its values are lost.": "فیلد {name} از {name2} حذف شود؟ مقدارهای آن از بین می‌رود.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "ارجاع به این فایل از Workspace حذف شود؟ خود فایل اصلی حذف نمی‌شود.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "این الگو حذف شود؟ پرونده‌ای که بارگیری کرده‌اید تغییر نمی‌کند.",
-      "products": {
-        "pages": "این الگو حذف شود؟ پرونده‌ای که دریافت کرده‌اید تغییر نمی‌کند."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "این الگو حذف شود؟ پرونده‌ای که بارگیری کرده‌اید تغییر نمی‌کند.",
     "Remove what I rub": "برداشتن جایی که می‌کشم",
     "Remove “{name}” from this page?": "«{name}» از این صفحه حذف شود؟",
     "Removed the group. Kept {count} section(s) and all their pages.": "گروه حذف شد. {count} بخش و همه صفحه‌هایشان نگه داشته شدند.",
@@ -4490,12 +4465,7 @@
     "Templates": "الگوها",
     "Templates are included free and work fully offline.": "الگوها رایگان ارائه می‌شوند و کاملاً آفلاین کار می‌کنند.",
     "Templates with pictures…": "الگوهای تصویردار…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "الگوهایی که وارد می‌کنید اینجا نمایش داده می‌شوند. آن‌ها روی این دستگاه نگه داشته می‌شوند و بدون اینترنت کار می‌کنند.",
-      "products": {
-        "pages": "الگوهایی که وارد می‌کنید اینجا نشان داده می‌شوند. آن‌ها روی این دستگاه می‌مانند و بدون اینترنت کار می‌کنند."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "الگوهایی که وارد می‌کنید اینجا نمایش داده می‌شوند. آن‌ها روی این دستگاه نگه داشته می‌شوند و بدون اینترنت کار می‌کنند.",
     "Ten things most homes need": "ده چیزی که بیشتر خانه‌ها لازم دارند",
     "Tent, kitchen and clothes": "چادر، وسایل آشپزخانه و لباس",
     "Test what people know. The form marks itself and shows the points at the end.": "دانسته‌های افراد را بسنجید. فرم خودش تصحیح می‌کند و در پایان امتیاز را نشان می‌دهد.",
@@ -5268,12 +5238,7 @@
     "What it cost and what it is worth now": "هزینه آن و ارزش کنونی‌اش",
     "What it is about": "درباره چیست",
     "What it looks for is not in the list. Look for spelling, or spaces at the end.": "آنچه دنبالش می‌گردد در فهرست نیست. املا یا فاصله‌های پایانی را بررسی کنید.",
-    "What may look different": {
-      "shared": "آنچه ممکن است متفاوت به نظر برسد",
-      "products": {
-        "pages": "آنچه ممکن است متفاوت دیده شود"
-      }
-    },
+    "What may look different": "آنچه ممکن است متفاوت به نظر برسد",
     "What may others change?": "دیگران چه چیزی را می‌توانند تغییر دهند؟",
     "What needs attention stands out": "موارد نیازمند توجه برجسته می‌شوند",
     "What needs to be delivered?": "چه چیزی باید تحویل داده شود؟",
@@ -5554,12 +5519,7 @@
     "Your story on a line of time": "داستان شما روی خط زمان",
     "Your template": "الگوی شما",
     "Your templates": "الگوهای شما",
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "الگوهای شما روی این دستگاه نگه داشته می‌شوند و بدون اینترنت کار می‌کنند.",
-      "products": {
-        "pages": "الگوهای شما روی این دستگاه می‌مانند و بدون اینترنت کار می‌کنند."
-      }
-    },
+    "Your templates are kept on this device and work without the internet.": "الگوهای شما روی این دستگاه نگه داشته می‌شوند و بدون اینترنت کار می‌کنند.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "سفر شما در یک صفحه: کجا می‌خوابید، چه می‌بینید و چه همراه ببرید.",
     "Your video is saved": "ویدئوی شما ذخیره شد",
     "Your words here": "واژه‌های شما اینجا",

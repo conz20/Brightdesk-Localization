@@ -999,18 +999,8 @@
     "Check for updates": "আপডেট খুঁজুন",
     "Check formulas": "সূত্র যাচাই করুন",
     "Checkbox": "চেকবক্স",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "ইমপোর্ট করার সময় নিরাপত্তার জন্য পরীক্ষা করা হয়েছে, {scanner} দিয়েও।",
-      "products": {
-        "pages": "আমদানির সময় নিরাপত্তা পরীক্ষা করা হয়েছে, {scanner} দিয়েও।"
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "ইমপোর্ট করার সময় নিরাপত্তার জন্য পরীক্ষা করা হয়েছে। এই কম্পিউটারের কোনো ভাইরাস স্ক্যানার এটি অতিরিক্তভাবে পরীক্ষা করতে পারেনি।",
-      "products": {
-        "pages": "আমদানির সময় নিরাপত্তা পরীক্ষা করা হয়েছে। এই কম্পিউটারের কোনো ভাইরাস স্ক্যানার এটি বাড়তি পরীক্ষা করতে পারেনি।"
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "ইমপোর্ট করার সময় নিরাপত্তার জন্য পরীক্ষা করা হয়েছে, {scanner} দিয়েও।",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "ইমপোর্ট করার সময় নিরাপত্তার জন্য পরীক্ষা করা হয়েছে। এই কম্পিউটারের কোনো ভাইরাস স্ক্যানার এটি অতিরিক্তভাবে পরীক্ষা করতে পারেনি।",
     "Checking for new fonts…": "নতুন ফন্ট খোঁজা হচ্ছে…",
     "Checking for updates…": "আপডেট খোঁজা হচ্ছে…",
     "Checklist": "চেকলিস্ট",
@@ -2038,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "পরীক্ষার প্রস্তুতি নিন: বিষয়, তারিখ, কঠিন অংশ এবং এখনও যা অনুশীলন করা বাকি।",
     "Get something new ready and tell people about it": "নতুন কিছু তৈরি করুন এবং সবাইকে তা জানান",
     "Get the data": "ডেটা আনুন",
-    "Getting the preview ready…": {
-      "shared": "প্রিভিউ প্রস্তুত করা হচ্ছে…",
-      "products": {
-        "pages": "প্রিভিউ তৈরি হচ্ছে…"
-      }
-    },
+    "Getting the preview ready…": "প্রিভিউ প্রস্তুত করা হচ্ছে…",
     "Gift ideas": "উপহারের ভাবনা",
     "Gifts": "উপহার",
     "Gifts by project and address labels": "প্রকল্প অনুযায়ী অনুদান এবং ঠিকানার লেবেল",
@@ -2257,22 +2242,12 @@
     "Images": "ছবি",
     "Immersive Reader": "ইমার্সিভ রিডার",
     "Import": "ইমপোর্ট করুন",
-    "Import a template…": {
-      "shared": "একটি টেমপ্লেট ইমপোর্ট করুন…",
-      "products": {
-        "pages": "টেমপ্লেট আমদানি করুন…"
-      }
-    },
+    "Import a template…": "একটি টেমপ্লেট ইমপোর্ট করুন…",
     "Importance": "গুরুত্ব",
     "Important": "গুরুত্বপূর্ণ",
     "Important client or relationship notes": "ক্লায়েন্ট বা সম্পর্ক বিষয়ক গুরুত্বপূর্ণ নোট",
     "Important numbers": "গুরুত্বপূর্ণ নম্বর",
-    "Imported from {file}": {
-      "shared": "{file} থেকে ইমপোর্ট করা",
-      "products": {
-        "pages": "{file} থেকে আমদানি করা"
-      }
-    },
+    "Imported from {file}": "{file} থেকে ইমপোর্ট করা",
     "Imported {notebooks} notebook(s), {sections} section(s) and {pages} page(s). {files} attachment(s) saved locally.": "{notebooks}টি নোটবুক, {sections}টি সেকশন ও {pages}টি পৃষ্ঠা ইমপোর্ট করা হয়েছে। {files}টি সংযুক্তি এই ডিভাইসে সংরক্ষিত হয়েছে।",
     "Importing notebook {index} of {total}: {name}": "{total}টির মধ্যে {index} নম্বর নোটবুক ইমপোর্ট করা হচ্ছে: {name}",
     "In 10 minutes": "১০ মিনিট পরে",
@@ -3180,12 +3155,7 @@
     "Opening times and contact details": "খোলার সময় ও যোগাযোগের তথ্য",
     "Opens": "খোলে",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "PowerPoint, LibreOffice ও Brightdesk Decks-এ খোলে",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "আপনার ওয়েব ব্রাউজারে টেমপ্লেট ওয়েবসাইট খোলে। সেখান থেকে একটি ডাউনলোড করুন, তারপর এখানে ইমপোর্ট করুন।",
-      "products": {
-        "pages": "আপনার ওয়েব ব্রাউজারে টেমপ্লেটের ওয়েবসাইট খোলে। সেখান থেকে একটি ডাউনলোড করে এখানে আমদানি করুন।"
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "আপনার ওয়েব ব্রাউজারে টেমপ্লেট ওয়েবসাইট খোলে। সেখান থেকে একটি ডাউনলোড করুন, তারপর এখানে ইমপোর্ট করুন।",
     "Opens the printer settings of this computer": "এই কম্পিউটারের প্রিন্টার সেটিংস খোলে",
     "Operations": "পরিচালন কার্যক্রম",
     "Opposite corners cut": "বিপরীত কোণ কাটা",
@@ -4480,22 +4450,12 @@
     "Teeter": "দোল",
     "Tell investors or customers your story in seven slides: the problem, your answer, the market, the plan and what you ask for.": "সাতটি স্লাইডে বিনিয়োগকারী বা ক্রেতাদের আপনার গল্প বলুন: সমস্যা, আপনার সমাধান, বাজার, পরিকল্পনা এবং আপনি কী চান।",
     "Tell newspapers and websites your news in the order they expect: headline, facts, a quote and who to call.": "সংবাদপত্র ও ওয়েবসাইটকে তাদের প্রত্যাশিত ক্রমে আপনার খবর জানান: শিরোনাম, তথ্য, একটি উদ্ধৃতি এবং যোগাযোগের ব্যক্তি।",
-    "Template imported": {
-      "shared": "টেমপ্লেট ইমপোর্ট করা হয়েছে",
-      "products": {
-        "pages": "টেমপ্লেট আমদানি হয়েছে"
-      }
-    },
+    "Template imported": "টেমপ্লেট ইমপোর্ট করা হয়েছে",
     "Template saved. You find it under New plan.": "টেমপ্লেট সংরক্ষিত হয়েছে। এটি নতুন পরিকল্পনার নিচে পাবেন।",
     "Templates": "টেমপ্লেট",
     "Templates are included free and work fully offline.": "টেমপ্লেটগুলো বিনামূল্যে দেওয়া আছে এবং পুরোপুরি অফলাইনে কাজ করে।",
     "Templates with pictures…": "ছবিসহ টেমপ্লেট…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "আপনার ইমপোর্ট করা টেমপ্লেট এখানে দেখা যায়। এগুলো এই ডিভাইসে রাখা হয় এবং ইন্টারনেট ছাড়াই কাজ করে।",
-      "products": {
-        "pages": "আপনার আমদানি করা টেমপ্লেট এখানে দেখা যাবে। সেগুলো এই ডিভাইসে থাকে এবং ইন্টারনেট ছাড়াই কাজ করে।"
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "আপনার ইমপোর্ট করা টেমপ্লেট এখানে দেখা যায়। এগুলো এই ডিভাইসে রাখা হয় এবং ইন্টারনেট ছাড়াই কাজ করে।",
     "Ten things most homes need": "বেশিরভাগ বাড়িতে দরকারি দশটি জিনিস",
     "Tent, kitchen and clothes": "তাঁবু, রান্নার সরঞ্জাম ও কাপড়",
     "Test what people know. The form marks itself and shows the points at the end.": "মানুষ কতটা জানে তা যাচাই করুন। ফর্ম নিজেই নম্বর দেয় এবং শেষে প্রাপ্ত পয়েন্ট দেখায়।",
@@ -4860,12 +4820,7 @@
     "This file is not a picture Brightdesk can open.": "এই ফাইল Brightdesk খুলতে পারে এমন ছবি নয়।",
     "This file is over 50 MB.": "এই ফাইল 50 MB-এর বেশি।",
     "This file is too large for Pages to open. Your current document has not changed.": "ফাইলটি এত বড় যে Pages খুলতে পারছে না। আপনার বর্তমান নথি অপরিবর্তিত আছে।",
-    "This file was not imported.": {
-      "shared": "এই ফাইলটি ইমপোর্ট করা হয়নি।",
-      "products": {
-        "pages": "এই ফাইলটি আমদানি হয়নি।"
-      }
-    },
+    "This file was not imported.": "এই ফাইলটি ইমপোর্ট করা হয়নি।",
     "This formula did not find a match": "এই সূত্র কোনো মিল পায়নি",
     "This formula divides by nothing": "এই সূত্র খালি বা শূন্য দিয়ে ভাগ করে",
     "This formula got words where it needs a number": "যেখানে সংখ্যা দরকার সেখানে এই সূত্র শব্দ পেয়েছে",
@@ -5232,12 +5187,7 @@
     "Weekly timesheet": "সাপ্তাহিক সময়ের হিসাবপত্র",
     "Welcome, working hours and leave": "স্বাগতম, কর্মঘণ্টা ও ছুটি",
     "Well done": "শাবাশ",
-    "What Brightdesk changed": {
-      "shared": "Brightdesk যা পরিবর্তন করেছে",
-      "products": {
-        "pages": "Brightdesk যা বদলেছে"
-      }
-    },
+    "What Brightdesk changed": "Brightdesk যা পরিবর্তন করেছে",
     "What a fair price is": "ন্যায্য দাম কত",
     "What a new person has to do and who helps them.": "নতুন একজনকে কী করতে হবে এবং কে তাঁকে সাহায্য করবেন।",
     "What a new person has to do in the first month, and who helps them.": "নতুন একজনকে প্রথম মাসে কী করতে হবে এবং কে তাঁকে সাহায্য করবেন।",
@@ -5278,12 +5228,7 @@
     "What it cost and what it is worth now": "কত খরচ হয়েছিল এবং এখন মূল্য কত",
     "What it is about": "বিষয়টি কী নিয়ে",
     "What it looks for is not in the list. Look for spelling, or spaces at the end.": "যা খোঁজা হচ্ছে তা তালিকায় নেই। বানান বা শেষে ফাঁকা জায়গা আছে কি না দেখুন।",
-    "What may look different": {
-      "shared": "যা ভিন্ন দেখাতে পারে",
-      "products": {
-        "pages": "যা আলাদা দেখাতে পারে"
-      }
-    },
+    "What may look different": "যা ভিন্ন দেখাতে পারে",
     "What may others change?": "অন্যরা কী বদলাতে পারবে?",
     "What needs attention stands out": "যেগুলোতে নজর দরকার সেগুলো আলাদা করে চোখে পড়ে",
     "What needs to be delivered?": "কী সরবরাহ করতে হবে?",
@@ -5562,24 +5507,9 @@
     "Your recording is part of the presentation now": "আপনার রেকর্ডিং এখন উপস্থাপনার অংশ",
     "Your score for each habit": "প্রতিটি অভ্যাসে আপনার স্কোর",
     "Your story on a line of time": "সময়রেখায় আপনার গল্প",
-    "Your template": {
-      "shared": "আপনার টেমপ্লেট",
-      "products": {
-        "pages": "আপনার নিজের টেমপ্লেট"
-      }
-    },
-    "Your templates": {
-      "shared": "আপনার টেমপ্লেটসমূহ",
-      "products": {
-        "pages": "আপনার টেমপ্লেট"
-      }
-    },
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "আপনার টেমপ্লেটগুলো এই ডিভাইসে রাখা হয় এবং ইন্টারনেট ছাড়াই কাজ করে।",
-      "products": {
-        "pages": "আপনার টেমপ্লেটগুলো এই ডিভাইসে থাকে এবং ইন্টারনেট ছাড়াই কাজ করে।"
-      }
-    },
+    "Your template": "আপনার টেমপ্লেট",
+    "Your templates": "আপনার টেমপ্লেটসমূহ",
+    "Your templates are kept on this device and work without the internet.": "আপনার টেমপ্লেটগুলো এই ডিভাইসে রাখা হয় এবং ইন্টারনেট ছাড়াই কাজ করে।",
     "Your trip on one page: where you sleep, what you see and what to take along.": "এক পৃষ্ঠায় আপনার ভ্রমণ: কোথায় ঘুমাবেন, কী দেখবেন এবং কী সাথে নেবেন।",
     "Your video is saved": "আপনার ভিডিও সংরক্ষিত হয়েছে",
     "Your words here": "আপনার লেখা এখানে",

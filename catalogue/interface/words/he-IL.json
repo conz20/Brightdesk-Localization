@@ -999,18 +999,8 @@
     "Check for updates": "בדיקת עדכונים",
     "Check formulas": "בדיקת נוסחאות",
     "Checkbox": "תיבת סימון",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "נבדק לבטיחות בעת הייבוא, כולל על ידי {scanner}.",
-      "products": {
-        "pages": "נבדק מבחינת בטיחות בזמן הייבוא, גם על ידי {scanner}."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "נבדק לבטיחות בעת הייבוא. אף סורק וירוסים במחשב זה לא יכול היה לבדוק אותו גם כן.",
-      "products": {
-        "pages": "נבדק מבחינת בטיחות בזמן הייבוא. אף סורק וירוסים במחשב זה לא הצליח לבדוק אותו בנוסף."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "נבדק לבטיחות בעת הייבוא, כולל על ידי {scanner}.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "נבדק לבטיחות בעת הייבוא. אף סורק וירוסים במחשב זה לא יכול היה לבדוק אותו גם כן.",
     "Checking for new fonts…": "בודק גופנים חדשים…",
     "Checking for updates…": "בודק עדכונים…",
     "Checklist": "רשימת תיוג",
@@ -2043,12 +2033,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "התכוננות למבחן: נושאים, תאריכים, החלקים הקשים ומה עוד נשאר לתרגל.",
     "Get something new ready and tell people about it": "להכין משהו חדש ולספר עליו לאנשים",
     "Get the data": "קבלת הנתונים",
-    "Getting the preview ready…": {
-      "shared": "מכין תצוגה מקדימה…",
-      "products": {
-        "pages": "התצוגה המקדימה בהכנה…"
-      }
-    },
+    "Getting the preview ready…": "מכין תצוגה מקדימה…",
     "Gift ideas": "רעיונות למתנות",
     "Gifts": "מתנות",
     "Gifts by project and address labels": "תרומות לפי פרויקט ומדבקות כתובת",
@@ -2267,12 +2252,7 @@
     "Important": "חשוב",
     "Important client or relationship notes": "הערות חשובות על לקוחות או קשרים",
     "Important numbers": "מספרים חשובים",
-    "Imported from {file}": {
-      "shared": "יובא מ-{file}",
-      "products": {
-        "pages": "יובא מתוך {file}"
-      }
-    },
+    "Imported from {file}": "יובא מ-{file}",
     "Imported {notebooks} notebook(s), {sections} section(s) and {pages} page(s). {files} attachment(s) saved locally.": "יובאו {notebooks} מחברות, {sections} מקטעים ו-{pages} עמודים. {files} קבצים מצורפים נשמרו במחשב.",
     "Importing notebook {index} of {total}: {name}": "מייבא מחברת {index} מתוך {total}:‏ {name}",
     "In 10 minutes": "בעוד 10 דקות",
@@ -3180,12 +3160,7 @@
     "Opening times and contact details": "שעות פתיחה ופרטי קשר",
     "Opens": "נפתח",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "נפתח ב-PowerPoint, ב-LibreOffice וב-Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "פותח אתרי תבניות בדפדפן האינטרנט שלכם. הורידו שם תבנית ואז ייבאו אותה לכאן.",
-      "products": {
-        "pages": "פותח אתרי תבניות בדפדפן שלך. אפשר להוריד שם תבנית ואז לייבא אותה כאן."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "פותח אתרי תבניות בדפדפן האינטרנט שלכם. הורידו שם תבנית ואז ייבאו אותה לכאן.",
     "Opens the printer settings of this computer": "פותח את הגדרות המדפסת של מחשב זה",
     "Operations": "תפעול",
     "Opposite corners cut": "פינות נגדיות חתוכות",
@@ -3700,12 +3675,7 @@
     "Remove from Important": "הסרה מ“חשוב”",
     "Remove from compare": "הסרה מההשוואה",
     "Remove from these cells": "הסרה מהתאים האלה",
-    "Remove from your templates": {
-      "shared": "הסר מהתבניות שלך",
-      "products": {
-        "pages": "הסרה מהתבניות שלך"
-      }
-    },
+    "Remove from your templates": "הסר מהתבניות שלך",
     "Remove group": "הסרת הקבוצה",
     "Remove it": "להסיר אותו",
     "Remove link": "הסרת קישור",
@@ -3723,12 +3693,7 @@
     "Remove the {name} field and its values from every record?": "להסיר את השדה {name} ואת ערכיו מכל הרשומות?",
     "Remove the {name} field from {name2}? Its values are lost.": "להסיר את השדה {name} מ-{name2}? הערכים שלו יאבדו.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "להסיר את ההפניה לקובץ הזה מ-Workspace? הקובץ המקורי לא יימחק.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "להסיר את התבנית הזו? הקובץ שהורדתם לא ישתנה.",
-      "products": {
-        "pages": "להסיר תבנית זו? הקובץ שהורדת לא ישתנה."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "להסיר את התבנית הזו? הקובץ שהורדתם לא ישתנה.",
     "Remove what I rub": "להסיר את מה שאשפשף",
     "Remove “{name}” from this page?": "להסיר את “{name}” מעמוד זה?",
     "Removed the group. Kept {count} section(s) and all their pages.": "הקבוצה הוסרה. {count} מקטעים וכל העמודים שלהם נשמרו.",
@@ -4495,12 +4460,7 @@
     "Templates": "תבניות",
     "Templates are included free and work fully offline.": "התבניות כלולות בחינם ופועלות לגמרי במצב לא מקוון.",
     "Templates with pictures…": "תבניות עם תמונות…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "תבניות שאתם מייבאים מופיעות כאן. הן נשמרות במכשיר זה ופועלות ללא אינטרנט.",
-      "products": {
-        "pages": "תבניות שמייבאים מופיעות כאן. הן נשמרות במכשיר זה ופועלות ללא אינטרנט."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "תבניות שאתם מייבאים מופיעות כאן. הן נשמרות במכשיר זה ופועלות ללא אינטרנט.",
     "Ten things most homes need": "עשרה דברים שרוב הבתים צריכים",
     "Tent, kitchen and clothes": "אוהל, מטבח ובגדים",
     "Test what people know. The form marks itself and shows the points at the end.": "בדקו מה אנשים יודעים. הטופס בודק את עצמו ומציג את הניקוד בסוף.",
@@ -5273,12 +5233,7 @@
     "What it cost and what it is worth now": "כמה זה עלה וכמה זה שווה עכשיו",
     "What it is about": "במה מדובר",
     "What it looks for is not in the list. Look for spelling, or spaces at the end.": "מה שהיא מחפשת לא נמצא ברשימה. בדקו את האיות, או רווחים בסוף.",
-    "What may look different": {
-      "shared": "מה עשוי להיראות שונה",
-      "products": {
-        "pages": "מה עשוי להיראות אחרת"
-      }
-    },
+    "What may look different": "מה עשוי להיראות שונה",
     "What may others change?": "מה מותר לאחרים לשנות?",
     "What needs attention stands out": "מה שדורש תשומת לב בולט",
     "What needs to be delivered?": "מה צריך למסור?",

@@ -999,18 +999,8 @@
     "Check for updates": "Wá ìmúdójúìwọ̀n",
     "Check formulas": "Yẹ àwọn fọ́múlà wò",
     "Checkbox": "Àpótí àmì",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "A ṣàyẹ̀wò rẹ̀ fún ààbò nígbà tí a kó o wọlé, pẹ̀lú {scanner}.",
-      "products": {
-        "pages": "A yẹ ààbò rẹ̀ wò nígbà tí a kó o wọlé, pẹ̀lú {scanner}."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "A ṣàyẹ̀wò rẹ̀ fún ààbò nígbà tí a kó o wọlé. Kò sí aṣàyẹ̀wò fáírọ́ọ̀sì kankan lórí kọ̀ǹpútà yìí tí ó lè ṣàyẹ̀wò rẹ̀ pẹ̀lú.",
-      "products": {
-        "pages": "A yẹ ààbò rẹ̀ wò nígbà tí a kó o wọlé. Kò sí ohun ayẹ̀wò fáírọ́ọ̀sì lórí kọ̀ǹpútà yìí tó lè tún un yẹ̀ wò."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "A ṣàyẹ̀wò rẹ̀ fún ààbò nígbà tí a kó o wọlé, pẹ̀lú {scanner}.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "A ṣàyẹ̀wò rẹ̀ fún ààbò nígbà tí a kó o wọlé. Kò sí aṣàyẹ̀wò fáírọ́ọ̀sì kankan lórí kọ̀ǹpútà yìí tí ó lè ṣàyẹ̀wò rẹ̀ pẹ̀lú.",
     "Checking for new fonts…": "A ń ṣàyẹ̀wò fún fọ́ǹtì tuntun…",
     "Checking for updates…": "A ń wá àwọn ìmúdójúìwọ̀n…",
     "Checklist": "Àkójọ àyẹ̀wò",
@@ -1874,12 +1864,7 @@
     "Find something in one list and give the matching item from another": "Ó ń wá nǹkan nínú àtòkọ kan, ó sì ń fún ọ ní èyí tó bá a mu láti inú òmíràn",
     "Find something in the first column of a table": "Ó ń wá nǹkan nínú ọwọ̀n àkọ́kọ́ tábìlì",
     "Find tags": "Wá àwọn àmì",
-    "Find templates online": {
-      "shared": "Wá àwọn àwòṣe lórí íńtánẹ́ẹ̀tì",
-      "products": {
-        "pages": "Wá àwọn àwòṣe lórí ayélujára"
-      }
-    },
+    "Find templates online": "Wá àwọn àwòṣe lórí íńtánẹ́ẹ̀tì",
     "Find the value that gives the answer you want": "Wá iye tí yóò fúnni ní ìdáhùn tí o fẹ́",
     "Find what some people could not see, read or use": "Wá ohun tí àwọn ènìyàn kan kò lè rí, kà tàbí lò",
     "Find where this mistake starts": "Wá ibi tí àṣìṣe yìí ti bẹ̀rẹ̀",
@@ -2024,7 +2009,7 @@
     "From this slide": "Láti síláídì yìí",
     "Full page slides": "Àwọn sílaìdì ojú-ewé kíkún",
     "Function library": "Àkójọ àwọn fọ́ṣọ̀n",
-    "Functions": "Àwọn iṣẹ́ ìṣirò",
+    "Functions": "Àwọn fọ́ṣọ̀n",
     "Fundraiser": "Ìkówójọ",
     "Funnel": "Ọ̀pá ìdàró",
     "Gallery": "Àfihàn àwòrán",
@@ -2043,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "Múra sílẹ̀ fún ìdánwò: àwọn àkòrí, déètì, àwọn apá tó le àti ohun tí o ṣì ní láti fi dánrawò.",
     "Get something new ready and tell people about it": "Pèsè nǹkan tuntun sílẹ̀ kí o sì sọ fún àwọn ènìyàn nípa rẹ̀",
     "Get the data": "Gba dátà náà",
-    "Getting the preview ready…": {
-      "shared": "Ó ń pèsè àwòtẹ́lẹ̀…",
-      "products": {
-        "pages": "À ń pèsè àwòtẹ́lẹ̀…"
-      }
-    },
+    "Getting the preview ready…": "Ó ń pèsè àwòtẹ́lẹ̀…",
     "Gift ideas": "Èrò fún ẹ̀bùn",
     "Gifts": "Àwọn ẹ̀bùn",
     "Gifts by project and address labels": "Àwọn ẹ̀bùn nípa iṣẹ́ àkànṣe àti lébẹ́ẹ̀lì àdírẹ́sì",
@@ -3180,12 +3160,7 @@
     "Opening times and contact details": "Àkókò ìṣíṣẹ́ àti àlàyé ìkànsíni",
     "Opens": "Ó ṣí ní",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "Ó ń ṣí nínú PowerPoint, LibreOffice àti Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "Ó ń ṣí àwọn ojú-òpó àwòṣe nínú aṣàwákiri yín. Ẹ gba ọ̀kan sílẹ̀ níbẹ̀, lẹ́yìn náà ẹ kó o wọlé síbí.",
-      "products": {
-        "pages": "Ó ń ṣí àwọn ojúlé àwòṣe nínú aṣàwákiri rẹ. Gba ọ̀kan sílẹ̀ níbẹ̀, lẹ́yìn náà kó o wọlé síbí."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "Ó ń ṣí àwọn ojú-òpó àwòṣe nínú aṣàwákiri yín. Ẹ gba ọ̀kan sílẹ̀ níbẹ̀, lẹ́yìn náà ẹ kó o wọlé síbí.",
     "Opens the printer settings of this computer": "Ó ń ṣí ètò ẹ̀rọ ìtẹ̀wé kọ̀ǹpútà yìí",
     "Operations": "Àwọn iṣẹ́ ojoojúmọ́",
     "Opposite corners cut": "Àwọn igun òdìkejì gégé",
@@ -3700,12 +3675,7 @@
     "Remove from Important": "Yọ kúrò nínú Pàtàkì",
     "Remove from compare": "Yọ kúrò nínú àfiwé",
     "Remove from these cells": "Yọ kúrò nínú àwọn sẹ́ẹ̀lì wọ̀nyí",
-    "Remove from your templates": {
-      "shared": "Yọ kúrò nínú àwọn àwòṣe yín",
-      "products": {
-        "pages": "Yọ kúrò nínú àwọn àwòṣe rẹ"
-      }
-    },
+    "Remove from your templates": "Yọ kúrò nínú àwọn àwòṣe yín",
     "Remove group": "Yọ ẹgbẹ́ kúrò",
     "Remove it": "Yọ ọ́ kúrò",
     "Remove link": "Yọ ìjápọ̀ kúrò",
@@ -3723,12 +3693,7 @@
     "Remove the {name} field and its values from every record?": "Ṣé kí a yọ ààyè {name} àti àwọn iye rẹ̀ kúrò nínú gbogbo àkọsílẹ̀?",
     "Remove the {name} field from {name2}? Its values are lost.": "Ṣé kí a yọ ààyè {name} kúrò nínú {name2}? Àwọn iye rẹ̀ yóò sọnù.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "Ṣé kí a yọ ìtọ́kasí fáìlì yìí kúrò nínú Workspace? A kò ní paarẹ́ fáìlì àkọ́kọ́.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "Ṣé kí a yọ àwòṣe yìí kúrò? Fáìlì tí ẹ gbà sílẹ̀ kò ní yípadà.",
-      "products": {
-        "pages": "Ṣé kí a yọ àwòṣe yìí kúrò? Fáìlì tí o gbà sílẹ̀ kò ní yí padà."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "Ṣé kí a yọ àwòṣe yìí kúrò? Fáìlì tí ẹ gbà sílẹ̀ kò ní yípadà.",
     "Remove what I rub": "Yọ ohun tí mo ra kúrò",
     "Remove “{name}” from this page?": "Ṣé kí a yọ “{name}” kúrò lórí ojú-ewé yìí?",
     "Removed the group. Kept {count} section(s) and all their pages.": "A ti yọ ẹgbẹ́ náà kúrò. A pa abala {count} àti gbogbo ojú-ewé wọn mọ́.",
@@ -4167,7 +4132,7 @@
     "Slicer added. Hold Ctrl to choose more than one button.": "A ti fi olùpín àsẹ́ kún un. Di Ctrl mú láti yan bọ́tìnì ju ẹyọ kan lọ.",
     "Slicer changed": "A ti yí olùpín àsẹ́ padà",
     "Slicer taken away. The filter stays.": "A ti yọ olùpín àsẹ́ kúrò. Àsẹ́ náà ṣì wà.",
-    "Slide": "Síláídì",
+    "Slide": "Sílaìdì",
     "Slide Show": "Ìfihàn sílaìdì",
     "Slide Zoom": "Ìsúnmọ́ sílaìdì",
     "Slide Zoom added. Click it in the show to go in": "A ti fi ìsúnmọ́ síláídì kún un. Tẹ̀ ẹ́ nínú ìfihàn láti wọlé",
@@ -4495,12 +4460,7 @@
     "Templates": "Àwọn àwòṣe",
     "Templates are included free and work fully offline.": "Àwọn àwòṣe wà nínú rẹ̀ lọ́fẹ̀ẹ́, wọ́n sì ń ṣiṣẹ́ pátápátá láìsí ayélujára.",
     "Templates with pictures…": "Àwọn àwòṣe pẹ̀lú àwòrán…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "Àwọn àwòṣe tí ẹ kó wọlé máa ń hàn níbí. Wọ́n wà lórí ẹ̀rọ yìí, wọ́n sì ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì.",
-      "products": {
-        "pages": "Àwọn àwòṣe tí o kó wọlé máa ń hàn níbí. Wọ́n wà lórí ẹ̀rọ yìí, wọ́n sì ń ṣiṣẹ́ láìsí ayélujára."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "Àwọn àwòṣe tí ẹ kó wọlé máa ń hàn níbí. Wọ́n wà lórí ẹ̀rọ yìí, wọ́n sì ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì.",
     "Ten things most homes need": "Nǹkan mẹ́wàá tí ọ̀pọ̀ ilé nílò",
     "Tent, kitchen and clothes": "Àgọ́, ohun ìdáná àti aṣọ",
     "Test what people know. The form marks itself and shows the points at the end.": "Dán ìmọ̀ àwọn ènìyàn wò. Fọ́ọ̀mù náà ń fún ara rẹ̀ ní máàkì, ó sì ń fi àmì hàn ní ìparí.",
@@ -5552,24 +5512,9 @@
     "Your recording is part of the presentation now": "Ìgbàsílẹ̀ rẹ ti di apá kan ìgbékalẹ̀ náà báyìí",
     "Your score for each habit": "Àmì rẹ fún ìṣe kọ̀ọ̀kan",
     "Your story on a line of time": "Ìtàn rẹ lórí ìlà àkókò",
-    "Your template": {
-      "shared": "Àwòṣe yín",
-      "products": {
-        "pages": "Àwòṣe rẹ"
-      }
-    },
-    "Your templates": {
-      "shared": "Àwọn àwòṣe yín",
-      "products": {
-        "pages": "Àwọn àwòṣe rẹ"
-      }
-    },
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "Àwọn àwòṣe yín wà lórí ẹ̀rọ yìí, wọ́n sì ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì.",
-      "products": {
-        "pages": "Àwọn àwòṣe rẹ wà lórí ẹ̀rọ yìí, wọ́n sì ń ṣiṣẹ́ láìsí ayélujára."
-      }
-    },
+    "Your template": "Àwòṣe yín",
+    "Your templates": "Àwọn àwòṣe yín",
+    "Your templates are kept on this device and work without the internet.": "Àwọn àwòṣe yín wà lórí ẹ̀rọ yìí, wọ́n sì ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "Ìrìn àjò rẹ lórí ojú-ewé kan: ibi tí o máa sùn, ohun tí o máa rí àti ohun tí o máa mú dání.",
     "Your video is saved": "A ti fi fídíò rẹ pamọ́",
     "Your words here": "Àwọn ọ̀rọ̀ rẹ níbí",

@@ -999,18 +999,8 @@
     "Check for updates": "Semak kemas kini",
     "Check formulas": "Semak formula",
     "Checkbox": "Kotak semak",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "Disemak untuk keselamatan semasa diimport, termasuk oleh {scanner}.",
-      "products": {
-        "pages": "Keselamatannya disemak semasa diimport, termasuk oleh {scanner}."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "Disemak untuk keselamatan semasa diimport. Tiada pengimbas virus pada komputer ini yang dapat menyemaknya juga.",
-      "products": {
-        "pages": "Keselamatannya disemak semasa diimport. Tiada pengimbas virus pada komputer ini dapat menyemaknya juga."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "Disemak untuk keselamatan semasa diimport, termasuk oleh {scanner}.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "Disemak untuk keselamatan semasa diimport. Tiada pengimbas virus pada komputer ini yang dapat menyemaknya juga.",
     "Checking for new fonts…": "Menyemak fon baharu…",
     "Checking for updates…": "Menyemak kemas kini…",
     "Checklist": "Senarai semak",
@@ -2038,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "Bersedia untuk peperiksaan: topik, tarikh, bahagian sukar dan apa yang masih perlu anda latih.",
     "Get something new ready and tell people about it": "Sediakan sesuatu yang baharu dan beritahu orang ramai mengenainya",
     "Get the data": "Dapatkan data",
-    "Getting the preview ready…": {
-      "shared": "Menyediakan pratonton…",
-      "products": {
-        "pages": "Pratonton sedang disediakan…"
-      }
-    },
+    "Getting the preview ready…": "Menyediakan pratonton…",
     "Gift ideas": "Idea hadiah",
     "Gifts": "Hadiah",
     "Gifts by project and address labels": "Hadiah mengikut projek dan label alamat",
@@ -3703,12 +3688,7 @@
     "Remove the {name} field and its values from every record?": "Alih keluar medan {name} dan nilainya daripada setiap rekod?",
     "Remove the {name} field from {name2}? Its values are lost.": "Alih keluar medan {name} daripada {name2}? Nilainya akan hilang.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "Alih keluar rujukan fail ini daripada Workspace? Fail asal tidak akan dipadam.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "Alih keluar templat ini? Fail yang anda muat turun tidak diubah.",
-      "products": {
-        "pages": "Alih keluar templat ini? Fail yang anda muat turun tidak berubah."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "Alih keluar templat ini? Fail yang anda muat turun tidak diubah.",
     "Remove what I rub": "Buang yang saya gosok",
     "Remove “{name}” from this page?": "Alih keluar “{name}” daripada halaman ini?",
     "Removed the group. Kept {count} section(s) and all their pages.": "Kumpulan dialih keluar. {count} bahagian dan semua halamannya dikekalkan.",
@@ -5527,18 +5507,8 @@
     "Your recording is part of the presentation now": "Rakaman anda kini sebahagian daripada pembentangan",
     "Your score for each habit": "Skor anda bagi setiap tabiat",
     "Your story on a line of time": "Kisah anda pada garis masa",
-    "Your template": {
-      "shared": "Templat anda",
-      "products": {
-        "pages": "Templat anda sendiri"
-      }
-    },
-    "Your templates": {
-      "shared": "Templat-templat anda",
-      "products": {
-        "pages": "Templat anda"
-      }
-    },
+    "Your template": "Templat anda",
+    "Your templates": "Templat-templat anda",
     "Your templates are kept on this device and work without the internet.": "Templat anda disimpan pada peranti ini dan berfungsi tanpa internet.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "Perjalanan anda pada satu halaman: tempat anda tidur, apa yang anda lihat dan apa yang perlu dibawa.",
     "Your video is saved": "Video anda telah disimpan",

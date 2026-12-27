@@ -999,18 +999,8 @@
     "Check for updates": "Перевірити наявність оновлень",
     "Check formulas": "Перевірити формули",
     "Checkbox": "Прапорець",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "Перевірено на безпеку під час імпорту, зокрема за допомогою {scanner}.",
-      "products": {
-        "pages": "Під час імпорту перевірено на безпеку, зокрема через {scanner}."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "Перевірено на безпеку під час імпорту. Жоден антивірус на цьому комп’ютері не зміг додатково його перевірити.",
-      "products": {
-        "pages": "Під час імпорту перевірено на безпеку. Жоден антивірус на цьому комп’ютері не зміг перевірити його додатково."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "Перевірено на безпеку під час імпорту, зокрема за допомогою {scanner}.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "Перевірено на безпеку під час імпорту. Жоден антивірус на цьому комп’ютері не зміг додатково його перевірити.",
     "Checking for new fonts…": "Перевірка наявності нових шрифтів…",
     "Checking for updates…": "Пошук оновлень…",
     "Checklist": "Контрольний список",
@@ -2038,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "Підготуйтеся до іспиту: теми, дати, складні моменти та що ще треба повторити.",
     "Get something new ready and tell people about it": "Підготуйте щось нове та розкажіть про це людям",
     "Get the data": "Отримати дані",
-    "Getting the preview ready…": {
-      "shared": "Підготовка попереднього перегляду…",
-      "products": {
-        "pages": "Готується попередній перегляд…"
-      }
-    },
+    "Getting the preview ready…": "Підготовка попереднього перегляду…",
     "Gift ideas": "Ідеї подарунків",
     "Gifts": "Подарунки",
     "Gifts by project and address labels": "Внески за проєктами та адресні наліпки",
@@ -3175,12 +3160,7 @@
     "Opening times and contact details": "Години роботи та контактні дані",
     "Opens": "Відкривається",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "Відкривається в PowerPoint, LibreOffice та Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "Відкриває сайти з шаблонами у вашому браузері. Завантажте там шаблон, а потім імпортуйте його сюди.",
-      "products": {
-        "pages": "Відкриває сайти з шаблонами у вашому браузері. Завантажте там шаблон, а потім імпортуйте його тут."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "Відкриває сайти з шаблонами у вашому браузері. Завантажте там шаблон, а потім імпортуйте його сюди.",
     "Opens the printer settings of this computer": "Відкриває налаштування принтера на цьому комп'ютері",
     "Operations": "Операційна діяльність",
     "Opposite corners cut": "Протилежні кути зрізано",
@@ -3695,12 +3675,7 @@
     "Remove from Important": "Прибрати з важливих",
     "Remove from compare": "Видалити з порівняння",
     "Remove from these cells": "Вилучити з цих клітинок",
-    "Remove from your templates": {
-      "shared": "Вилучити з ваших шаблонів",
-      "products": {
-        "pages": "Видалити з ваших шаблонів"
-      }
-    },
+    "Remove from your templates": "Вилучити з ваших шаблонів",
     "Remove group": "Видалити групу",
     "Remove it": "Вилучити його",
     "Remove link": "Вилучити посилання",
@@ -3718,12 +3693,7 @@
     "Remove the {name} field and its values from every record?": "Видалити поле {name} та його значення з кожного запису?",
     "Remove the {name} field from {name2}? Its values are lost.": "Видалити поле {name} з {name2}? Його значення буде втрачено.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "Прибрати це посилання на файл із Workspace? Оригінальний файл не буде видалено.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "Вилучити цей шаблон? Завантажений файл не зміниться.",
-      "products": {
-        "pages": "Видалити цей шаблон? Завантажений файл не зміниться."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "Вилучити цей шаблон? Завантажений файл не зміниться.",
     "Remove what I rub": "Вилучити те, по чому проводжу",
     "Remove “{name}” from this page?": "Видалити «{name}» з цієї сторінки?",
     "Removed the group. Kept {count} section(s) and all their pages.": "Групу видалено. Збережено розділів: {count} та всі їхні сторінки.",

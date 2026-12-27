@@ -999,18 +999,8 @@
     "Check for updates": "Zkontrolovat aktualizace",
     "Check formulas": "Zkontrolovat vzorce",
     "Checkbox": "Zaškrtávací políčko",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "Při importu zkontrolováno z hlediska bezpečnosti, mimo jiné programem {scanner}.",
-      "products": {
-        "pages": "Při importu proběhla bezpečnostní kontrola, také programem {scanner}."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "Při importu zkontrolováno z hlediska bezpečnosti. Žádný antivirový program v tomto počítači to nemohl zkontrolovat také.",
-      "products": {
-        "pages": "Při importu proběhla bezpečnostní kontrola. Žádný antivirový program v tomto počítači ji nemohl zkontrolovat navíc."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "Při importu zkontrolováno z hlediska bezpečnosti, mimo jiné programem {scanner}.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "Při importu zkontrolováno z hlediska bezpečnosti. Žádný antivirový program v tomto počítači to nemohl zkontrolovat také.",
     "Checking for new fonts…": "Hledání nových písem…",
     "Checking for updates…": "Vyhledávají se aktualizace…",
     "Checklist": "Kontrolní seznam",
@@ -2257,12 +2247,7 @@
     "Important": "Důležité",
     "Important client or relationship notes": "Důležité poznámky o klientech nebo vztazích",
     "Important numbers": "Důležitá čísla",
-    "Imported from {file}": {
-      "shared": "Importováno z {file}",
-      "products": {
-        "pages": "Importováno ze souboru {file}"
-      }
-    },
+    "Imported from {file}": "Importováno z {file}",
     "Imported {notebooks} notebook(s), {sections} section(s) and {pages} page(s). {files} attachment(s) saved locally.": "Importováno: poznámkové bloky: {notebooks}, oddíly: {sections}, stránky: {pages}. Místně uložené přílohy: {files}.",
     "Importing notebook {index} of {total}: {name}": "Import poznámkového bloku {index} z {total}: {name}",
     "In 10 minutes": "Za 10 minut",
@@ -3180,12 +3165,7 @@
     "Opening times and contact details": "Otevírací doba a kontaktní údaje",
     "Opens": "Otevírá se",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "Otevře se v programech PowerPoint, LibreOffice a Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "Otevře weby se šablonami ve webovém prohlížeči. Tam si šablonu stáhněte a pak ji importujte sem.",
-      "products": {
-        "pages": "Otevře weby se šablonami ve webovém prohlížeči. Šablonu si tam stáhněte a pak ji sem importujte."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "Otevře weby se šablonami ve webovém prohlížeči. Tam si šablonu stáhněte a pak ji importujte sem.",
     "Opens the printer settings of this computer": "Otevře nastavení tiskárny tohoto počítače",
     "Operations": "Provoz",
     "Opposite corners cut": "Protilehlé rohy seříznuté",
@@ -4480,22 +4460,12 @@
     "Teeter": "Kývání",
     "Tell investors or customers your story in seven slides: the problem, your answer, the market, the plan and what you ask for.": "Povězte investorům nebo zákazníkům svůj příběh na sedmi snímcích: problém, vaše řešení, trh, plán a o co žádáte.",
     "Tell newspapers and websites your news in the order they expect: headline, facts, a quote and who to call.": "Sdělte novinám a webům své novinky v pořadí, které očekávají: titulek, fakta, citace a na koho se obrátit.",
-    "Template imported": {
-      "shared": "Šablona byla importována",
-      "products": {
-        "pages": "Šablona importována"
-      }
-    },
+    "Template imported": "Šablona byla importována",
     "Template saved. You find it under New plan.": "Šablona byla uložena. Najdete ji v nabídce Nový plán.",
     "Templates": "Šablony",
     "Templates are included free and work fully offline.": "Šablony jsou součástí zdarma a fungují zcela offline.",
     "Templates with pictures…": "Šablony s obrázky…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "Zde se zobrazí importované šablony. Jsou uložené v tomto zařízení a fungují bez internetu.",
-      "products": {
-        "pages": "Zde se zobrazí šablony, které importujete. Zůstávají v tomto zařízení a fungují bez internetu."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "Zde se zobrazí importované šablony. Jsou uložené v tomto zařízení a fungují bez internetu.",
     "Ten things most homes need": "Deset věcí, které potřebuje většina domácností",
     "Tent, kitchen and clothes": "Stan, kuchyně a oblečení",
     "Test what people know. The form marks itself and shows the points at the end.": "Ověřte, co lidé vědí. Formulář se sám vyhodnotí a na konci ukáže body.",
@@ -5549,12 +5519,7 @@
     "Your story on a line of time": "Váš příběh na časové ose",
     "Your template": "Vaše šablona",
     "Your templates": "Vaše šablony",
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "Vaše šablony jsou uložené v tomto zařízení a fungují bez internetu.",
-      "products": {
-        "pages": "Vaše šablony zůstávají v tomto zařízení a fungují bez internetu."
-      }
-    },
+    "Your templates are kept on this device and work without the internet.": "Vaše šablony jsou uložené v tomto zařízení a fungují bez internetu.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "Vaše cesta na jedné stránce: kde budete spát, co uvidíte a co si vzít s sebou.",
     "Your video is saved": "Vaše video bylo uloženo",
     "Your words here": "Sem patří vaše slova",

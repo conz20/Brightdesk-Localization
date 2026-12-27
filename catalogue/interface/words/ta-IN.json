@@ -999,18 +999,8 @@
     "Check for updates": "புதுப்பிப்புகளைச் சரிபார்",
     "Check formulas": "சூத்திரங்களைச் சரிபார்",
     "Checkbox": "குறிப்பெட்டி",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "இறக்குமதி செய்யப்பட்டபோது பாதுகாப்புக்காகச் சரிபார்க்கப்பட்டது, {scanner} மூலமும்.",
-      "products": {
-        "pages": "இறக்குமதியின்போது பாதுகாப்புக்காகச் சரிபார்க்கப்பட்டது, {scanner} மூலமும்."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "இறக்குமதி செய்யப்பட்டபோது பாதுகாப்புக்காகச் சரிபார்க்கப்பட்டது. இந்தக் கணினியில் உள்ள எந்த வைரஸ் ஸ்கேனராலும் இதைக் கூடுதலாகச் சரிபார்க்க முடியவில்லை.",
-      "products": {
-        "pages": "இறக்குமதியின்போது பாதுகாப்புக்காகச் சரிபார்க்கப்பட்டது. இந்தக் கணினியில் உள்ள எந்த வைரஸ் வருடியாலும் கூடுதலாகச் சரிபார்க்க முடியவில்லை."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "இறக்குமதி செய்யப்பட்டபோது பாதுகாப்புக்காகச் சரிபார்க்கப்பட்டது, {scanner} மூலமும்.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "இறக்குமதி செய்யப்பட்டபோது பாதுகாப்புக்காகச் சரிபார்க்கப்பட்டது. இந்தக் கணினியில் உள்ள எந்த வைரஸ் ஸ்கேனராலும் இதைக் கூடுதலாகச் சரிபார்க்க முடியவில்லை.",
     "Checking for new fonts…": "புதிய எழுத்துருக்கள் சரிபார்க்கப்படுகின்றன…",
     "Checking for updates…": "புதுப்பிப்புகள் சரிபார்க்கப்படுகின்றன…",
     "Checklist": "சரிபார்ப்புப் பட்டியல்",
@@ -1874,12 +1864,7 @@
     "Find something in one list and give the matching item from another": "ஒரு பட்டியலில் தேடி, மற்றொன்றிலிருந்து பொருந்துவதைத் தரும்",
     "Find something in the first column of a table": "அட்டவணையின் முதல் நெடுவரிசையில் தேடும்",
     "Find tags": "குறிச்சொற்களைக் கண்டுபிடி",
-    "Find templates online": {
-      "shared": "ஆன்லைனில் வார்ப்புருக்களைக் கண்டறி",
-      "products": {
-        "pages": "இணையத்தில் வார்ப்புருக்களைத் தேடு"
-      }
-    },
+    "Find templates online": "ஆன்லைனில் வார்ப்புருக்களைக் கண்டறி",
     "Find the value that gives the answer you want": "நீங்கள் விரும்பும் விடையைத் தரும் மதிப்பைக் கண்டுபிடிக்கவும்",
     "Find what some people could not see, read or use": "சிலரால் பார்க்கவோ படிக்கவோ பயன்படுத்தவோ முடியாதவற்றைக் கண்டுபிடிக்கவும்",
     "Find where this mistake starts": "இந்தப் பிழை எங்கே தொடங்குகிறது என்று கண்டறி",
@@ -2024,7 +2009,7 @@
     "From this slide": "இந்த ஸ்லைடிலிருந்து",
     "Full page slides": "முழுப் பக்க ஸ்லைடுகள்",
     "Function library": "சார்பு நூலகம்",
-    "Functions": "செயற்பாடுகள்",
+    "Functions": "சார்புகள்",
     "Fundraiser": "நிதி திரட்டல்",
     "Funnel": "புனல்",
     "Gallery": "காட்சியகம்",
@@ -3175,12 +3160,7 @@
     "Opening times and contact details": "திறந்திருக்கும் நேரமும் தொடர்பு விவரங்களும்",
     "Opens": "திறக்கும் நேரம்",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "PowerPoint, LibreOffice, Brightdesk Decks ஆகியவற்றில் திறக்கும்",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "உங்கள் இணைய உலாவியில் வார்ப்புரு இணையதளங்களைத் திறக்கும். அங்கே ஒன்றைப் பதிவிறக்கி, பின்னர் இங்கே இறக்குமதி செய்யவும்.",
-      "products": {
-        "pages": "உங்கள் இணைய உலாவியில் வார்ப்புரு இணையதளங்களைத் திறக்கும். அங்கே ஒன்றைப் பதிவிறக்கி, பிறகு இங்கே இறக்குமதி செய்யவும்."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "உங்கள் இணைய உலாவியில் வார்ப்புரு இணையதளங்களைத் திறக்கும். அங்கே ஒன்றைப் பதிவிறக்கி, பின்னர் இங்கே இறக்குமதி செய்யவும்.",
     "Opens the printer settings of this computer": "இந்தக் கணினியின் அச்சுப்பொறி அமைப்புகளைத் திறக்கும்",
     "Operations": "செயல்பாடுகள்",
     "Opposite corners cut": "எதிர் மூலைகள் வெட்டப்பட்டவை",
@@ -3713,12 +3693,7 @@
     "Remove the {name} field and its values from every record?": "{name} புலத்தையும் அதன் மதிப்புகளையும் எல்லாப் பதிவுகளிலிருந்தும் அகற்றவா?",
     "Remove the {name} field from {name2}? Its values are lost.": "{name2} இலிருந்து {name} புலத்தை அகற்றவா? அதன் மதிப்புகள் இழக்கப்படும்.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "Workspace இலிருந்து இந்தக் கோப்புக் குறிப்பை அகற்றவா? மூலக் கோப்பு நீக்கப்படாது.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "இந்த வார்ப்புருவை அகற்றவா? நீங்கள் பதிவிறக்கிய கோப்பு மாற்றப்படாது.",
-      "products": {
-        "pages": "இந்த வார்ப்புருவை அகற்றவா? நீங்கள் பதிவிறக்கிய கோப்பு மாறாது."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "இந்த வார்ப்புருவை அகற்றவா? நீங்கள் பதிவிறக்கிய கோப்பு மாற்றப்படாது.",
     "Remove what I rub": "நான் தேய்ப்பதை அகற்று",
     "Remove “{name}” from this page?": "இந்தப் பக்கத்திலிருந்து “{name}” ஐ அகற்றவா?",
     "Removed the group. Kept {count} section(s) and all their pages.": "குழு அகற்றப்பட்டது. {count} பிரிவு(கள்) மற்றும் அவற்றின் எல்லாப் பக்கங்களும் வைக்கப்பட்டன.",
@@ -4485,12 +4460,7 @@
     "Templates": "வார்ப்புருக்கள்",
     "Templates are included free and work fully offline.": "வார்ப்புருக்கள் இலவசமாகச் சேர்க்கப்பட்டுள்ளன; முழுமையாக இணைப்பின்றிச் செயல்படும்.",
     "Templates with pictures…": "படங்களுடன் வார்ப்புருக்கள்…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "நீங்கள் இறக்குமதி செய்யும் வார்ப்புருக்கள் இங்கே தோன்றும். அவை இந்தச் சாதனத்திலேயே வைக்கப்பட்டு இணையம் இல்லாமலும் செயல்படும்.",
-      "products": {
-        "pages": "நீங்கள் இறக்குமதி செய்யும் வார்ப்புருக்கள் இங்கே தோன்றும். அவை இந்தச் சாதனத்திலேயே இருக்கும், இணையம் இல்லாமல் வேலை செய்யும்."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "நீங்கள் இறக்குமதி செய்யும் வார்ப்புருக்கள் இங்கே தோன்றும். அவை இந்தச் சாதனத்திலேயே வைக்கப்பட்டு இணையம் இல்லாமலும் செயல்படும்.",
     "Ten things most homes need": "பெரும்பாலான வீடுகளுக்குத் தேவையான பத்துப் பொருட்கள்",
     "Tent, kitchen and clothes": "கூடாரம், சமையல் பொருட்கள், உடைகள்",
     "Test what people know. The form marks itself and shows the points at the end.": "நபர்களுக்கு என்ன தெரியும் என்று சோதியுங்கள். படிவம் தானாக மதிப்பிட்டு, முடிவில் புள்ளிகளைக் காட்டும்.",
@@ -5550,12 +5520,7 @@
     "Your story on a line of time": "காலக்கோட்டில் உங்கள் கதை",
     "Your template": "உங்கள் வார்ப்புரு",
     "Your templates": "உங்கள் வார்ப்புருக்கள்",
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "உங்கள் வார்ப்புருக்கள் இந்தச் சாதனத்திலேயே வைக்கப்பட்டு இணையம் இல்லாமலும் செயல்படும்.",
-      "products": {
-        "pages": "உங்கள் வார்ப்புருக்கள் இந்தச் சாதனத்திலேயே இருக்கும், இணையம் இல்லாமல் வேலை செய்யும்."
-      }
-    },
+    "Your templates are kept on this device and work without the internet.": "உங்கள் வார்ப்புருக்கள் இந்தச் சாதனத்திலேயே வைக்கப்பட்டு இணையம் இல்லாமலும் செயல்படும்.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "ஒரே பக்கத்தில் உங்கள் பயணம்: எங்கே தங்குவது, என்ன பார்ப்பது, என்ன எடுத்துச் செல்வது.",
     "Your video is saved": "உங்கள் காணொளி சேமிக்கப்பட்டது",
     "Your words here": "உங்கள் சொற்கள் இங்கே",

@@ -999,18 +999,8 @@
     "Check for updates": "Sök efter uppdateringar",
     "Check formulas": "Kontrollera formler",
     "Checkbox": "Kryssruta",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "Säkerhetskontrollerad vid importen, bland annat av {scanner}.",
-      "products": {
-        "pages": "Säkerhetskontrollerad vid importen, även av {scanner}."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "Säkerhetskontrollerad vid importen. Inget antivirusprogram på den här datorn kunde också kontrollera den.",
-      "products": {
-        "pages": "Säkerhetskontrollerad vid importen. Inget virusskydd på den här datorn kunde också kontrollera den."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "Säkerhetskontrollerad vid importen, bland annat av {scanner}.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "Säkerhetskontrollerad vid importen. Inget antivirusprogram på den här datorn kunde också kontrollera den.",
     "Checking for new fonts…": "Söker efter nya teckensnitt…",
     "Checking for updates…": "Söker efter uppdateringar…",
     "Checklist": "Checklista",
@@ -1874,12 +1864,7 @@
     "Find something in one list and give the matching item from another": "Hitta något i en lista och ge motsvarande post från en annan",
     "Find something in the first column of a table": "Hitta något i första kolumnen i en tabell",
     "Find tags": "Sök taggar",
-    "Find templates online": {
-      "shared": "Hitta mallar online",
-      "products": {
-        "pages": "Hitta mallar på nätet"
-      }
-    },
+    "Find templates online": "Hitta mallar online",
     "Find the value that gives the answer you want": "Hitta värdet som ger det svar du vill ha",
     "Find what some people could not see, read or use": "Hitta sådant som vissa inte kan se, läsa eller använda",
     "Find where this mistake starts": "Hitta var felet börjar",
@@ -2043,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "Förbered dig inför ett prov: ämnen, datum, det svåra och vad du har kvar att öva på.",
     "Get something new ready and tell people about it": "Gör något nytt klart och berätta om det",
     "Get the data": "Hämta data",
-    "Getting the preview ready…": {
-      "shared": "Förbereder förhandsvisningen…",
-      "products": {
-        "pages": "Förhandsvisningen förbereds…"
-      }
-    },
+    "Getting the preview ready…": "Förbereder förhandsvisningen…",
     "Gift ideas": "Presentidéer",
     "Gifts": "Presenter",
     "Gifts by project and address labels": "Gåvor per projekt och adressetiketter",
@@ -3185,12 +3165,7 @@
     "Opening times and contact details": "Öppettider och kontaktuppgifter",
     "Opens": "Öppnar",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "Öppnas i PowerPoint, LibreOffice och Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "Öppnar mallwebbplatser i webbläsaren. Ladda ned en mall där och importera den sedan här.",
-      "products": {
-        "pages": "Öppnar webbplatser med mallar i din webbläsare. Ladda ned en där och importera den sedan här."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "Öppnar mallwebbplatser i webbläsaren. Ladda ned en mall där och importera den sedan här.",
     "Opens the printer settings of this computer": "Öppnar datorns skrivarinställningar",
     "Operations": "Drift",
     "Opposite corners cut": "Motsatta hörn avskurna",
@@ -3723,12 +3698,7 @@
     "Remove the {name} field and its values from every record?": "Ta bort fältet {name} och dess värden från alla poster?",
     "Remove the {name} field from {name2}? Its values are lost.": "Ta bort fältet {name} från {name2}? Dess värden går förlorade.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "Ta bort den här filreferensen från Workspace? Originalfilen tas inte bort.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "Vill du ta bort den här mallen? Filen du laddade ned ändras inte.",
-      "products": {
-        "pages": "Ta bort mallen? Filen som du laddade ned ändras inte."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "Vill du ta bort den här mallen? Filen du laddade ned ändras inte.",
     "Remove what I rub": "Ta bort det jag gnider på",
     "Remove “{name}” from this page?": "Ta bort ”{name}” från den här sidan?",
     "Removed the group. Kept {count} section(s) and all their pages.": "Gruppen togs bort. {count} avsnitt och alla deras sidor behölls.",
@@ -4490,22 +4460,12 @@
     "Teeter": "Gunga",
     "Tell investors or customers your story in seven slides: the problem, your answer, the market, the plan and what you ask for.": "Berätta din historia för investerare eller kunder på sju bilder: problemet, din lösning, marknaden, planen och vad du ber om.",
     "Tell newspapers and websites your news in the order they expect: headline, facts, a quote and who to call.": "Berätta din nyhet för tidningar och webbplatser i den ordning de väntar sig: rubrik, fakta, ett citat och vem man ska ringa.",
-    "Template imported": {
-      "shared": "Mallen har importerats",
-      "products": {
-        "pages": "Mallen importerad"
-      }
-    },
+    "Template imported": "Mallen har importerats",
     "Template saved. You find it under New plan.": "Mallen har sparats. Du hittar den under Ny plan.",
     "Templates": "Mallar",
     "Templates are included free and work fully offline.": "Mallar ingår utan kostnad och fungerar helt offline.",
     "Templates with pictures…": "Mallar med bilder…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "Mallar som du importerar visas här. De sparas på den här enheten och fungerar utan internet.",
-      "products": {
-        "pages": "Mallar som du importerar visas här. De finns kvar på den här enheten och fungerar utan internet."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "Mallar som du importerar visas här. De sparas på den här enheten och fungerar utan internet.",
     "Ten things most homes need": "Tio saker de flesta hem behöver",
     "Tent, kitchen and clothes": "Tält, kök och kläder",
     "Test what people know. The form marks itself and shows the points at the end.": "Testa vad folk kan. Formuläret rättar sig självt och visar poängen på slutet.",
@@ -5559,12 +5519,7 @@
     "Your story on a line of time": "Din berättelse på en tidslinje",
     "Your template": "Din mall",
     "Your templates": "Dina mallar",
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "Dina mallar sparas på den här enheten och fungerar utan internet.",
-      "products": {
-        "pages": "Dina mallar finns kvar på den här enheten och fungerar utan internet."
-      }
-    },
+    "Your templates are kept on this device and work without the internet.": "Dina mallar sparas på den här enheten och fungerar utan internet.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "Din resa på en sida: var du sover, vad du ser och vad du ska ta med.",
     "Your video is saved": "Din video har sparats",
     "Your words here": "Dina ord här",
