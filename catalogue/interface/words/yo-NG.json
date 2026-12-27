@@ -1818,7 +1818,7 @@
     "File references are stored locally. Removing a reference never deletes the original file.": "A ń tọ́jú ìtọ́kasí fáìlì sórí kọ̀ǹpútà rẹ. Yíyọ ìtọ́kasí kúrò kì í pa fáìlì ojúlówó rẹ́.",
     "File with a password": "Fáìlì pẹ̀lú ọ̀rọ̀ aṣínà",
     "Files": "Àwọn fáìlì",
-    "Files that no record uses any more are taken out as well. Undo brings the records back as they were.": "A tún ń yọ àwọn fáìlì tí àkọsílẹ̀ kankan kò lò mọ́ kúrò. Ìyípadà sẹ́yìn yóò mú àwọn àkọsílẹ̀ padà bí wọ́n ti rí.",
+    "Files that no record uses any more are taken out as well. Undo brings the records back as they were.": "A tún ń yọ àwọn fáìlì tí àkọsílẹ̀ kankan kò lò mọ́ kúrò. Ṣàìṣe yóò mú àwọn àkọsílẹ̀ padà bí wọ́n ti rí.",
     "Fill Down failed: {name}": "Kíkún sísàlẹ̀ kùnà: {name}",
     "Fill Right failed: {name}": "Kíkún sí ọ̀tún kùnà: {name}",
     "Fill colour": "Àwọ̀ ìkún",

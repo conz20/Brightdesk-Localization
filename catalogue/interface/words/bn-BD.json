@@ -1818,7 +1818,7 @@
     "File references are stored locally. Removing a reference never deletes the original file.": "ফাইলের রেফারেন্স স্থানীয়ভাবে রাখা হয়। রেফারেন্স সরালে মূল ফাইল কখনো মোছে না।",
     "File with a password": "পাসওয়ার্ডযুক্ত ফাইল",
     "Files": "ফাইল",
-    "Files that no record uses any more are taken out as well. Undo brings the records back as they were.": "যেসব ফাইল আর কোনো রেকর্ড ব্যবহার করে না সেগুলোও সরিয়ে ফেলা হয়। পূর্বাবস্থায় ফেরালে রেকর্ডগুলো আগের মতো ফিরে আসে।",
+    "Files that no record uses any more are taken out as well. Undo brings the records back as they were.": "যেসব ফাইল আর কোনো রেকর্ড ব্যবহার করে না সেগুলোও সরিয়ে ফেলা হয়। আনডু করলে রেকর্ডগুলো আগের মতো ফিরে আসে।",
     "Fill Down failed: {name}": "নিচে পূরণ ব্যর্থ হয়েছে: {name}",
     "Fill Right failed: {name}": "ডানে পূরণ ব্যর্থ হয়েছে: {name}",
     "Fill colour": "ভরাটের রঙ",
