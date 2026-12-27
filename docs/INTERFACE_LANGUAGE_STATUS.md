@@ -15,40 +15,40 @@ The automatic checks prove that nothing is missing, empty or damaged compared wi
 
 | Language | Code | Menu entries | Window words | Same as English | Review |
 | --- | --- | ---: | ---: | ---: | --- |
-| Amharic | am-ET | 153 | 4402 | 4 | Needs review |
-| Arabic | ar-SA | 153 | 4402 | 2 | Needs review |
-| Bengali | bn-BD | 153 | 4402 | 3 | Needs review |
-| Czech | cs-CZ | 153 | 4402 | 23 | Needs review |
-| German (Germany) | de-DE | 487 | 4402 | 66 | Needs review |
-| Greek | el-GR | 153 | 4402 | 8 | Needs review |
+| Amharic | am-ET | 153 | 5492 | 7 | Needs review |
+| Arabic | ar-SA | 153 | 5492 | 3 | Needs review |
+| Bengali | bn-BD | 153 | 5492 | 4 | Needs review |
+| Czech | cs-CZ | 153 | 5492 | 24 | Needs review |
+| German (Germany) | de-DE | 487 | 5492 | 68 | Needs review |
+| Greek | el-GR | 153 | 5492 | 9 | Needs review |
 | English (Australia) | en-AU | 506 | Source | – | Source language |
-| Spanish (Spain) | es-ES | 487 | 4402 | 25 | Needs review |
-| Persian | fa-IR | 153 | 4402 | 2 | Needs review |
-| Filipino | fil-PH | 153 | 4402 | 192 | Needs review |
-| French (France) | fr-FR | 487 | 4402 | 100 | Needs review |
-| Hausa | ha-NG | 153 | 4402 | 15 | Needs review |
-| Hebrew | he-IL | 153 | 4402 | 5 | Needs review |
-| Hindi | hi-IN | 153 | 4402 | 2 | Needs review |
-| Indonesian | id-ID | 153 | 4402 | 57 | Needs review |
-| Italian | it-IT | 153 | 4402 | 35 | Needs review |
-| Japanese | ja-JP | 153 | 4402 | 2 | Needs review |
-| Korean | ko-KR | 153 | 4402 | 1 | Needs review |
-| Malay | ms-MY | 153 | 4402 | 38 | Needs review |
-| Dutch | nl-NL | 153 | 4402 | 80 | Needs review |
-| Polish | pl-PL | 153 | 4402 | 26 | Needs review |
-| Portuguese (Brazil) | pt-BR | 153 | 4402 | 46 | Needs review |
-| Russian | ru-RU | 153 | 4402 | 1 | Needs review |
-| Swedish | sv-SE | 153 | 4402 | 59 | Needs review |
-| Swahili | sw-KE | 153 | 4402 | 7 | Needs review |
-| Tamil | ta-IN | 153 | 4402 | 3 | Needs review |
-| Thai | th-TH | 153 | 4402 | 4 | Needs review |
-| Turkish | tr-TR | 153 | 4402 | 12 | Needs review |
-| Ukrainian | uk-UA | 153 | 4402 | 5 | Needs review |
-| Urdu | ur-PK | 153 | 4402 | 3 | Needs review |
-| Vietnamese | vi-VN | 153 | 4402 | 9 | Needs review |
-| Yoruba | yo-NG | 153 | 4402 | 8 | Needs review |
-| Chinese (Simplified) | zh-CN | 153 | 4402 | 1 | Needs review |
-| Chinese (Traditional) | zh-TW | 153 | 4402 | 1 | Needs review |
+| Spanish (Spain) | es-ES | 487 | 5492 | 26 | Needs review |
+| Persian | fa-IR | 153 | 5492 | 3 | Needs review |
+| Filipino | fil-PH | 153 | 5492 | 207 | Needs review |
+| French (France) | fr-FR | 487 | 5492 | 104 | Needs review |
+| Hausa | ha-NG | 153 | 5492 | 16 | Needs review |
+| Hebrew | he-IL | 153 | 5492 | 8 | Needs review |
+| Hindi | hi-IN | 153 | 5492 | 3 | Needs review |
+| Indonesian | id-ID | 153 | 5492 | 63 | Needs review |
+| Italian | it-IT | 153 | 5492 | 38 | Needs review |
+| Japanese | ja-JP | 153 | 5492 | 2 | Needs review |
+| Korean | ko-KR | 153 | 5492 | 2 | Needs review |
+| Malay | ms-MY | 153 | 5492 | 43 | Needs review |
+| Dutch | nl-NL | 153 | 5492 | 83 | Needs review |
+| Polish | pl-PL | 153 | 5492 | 27 | Needs review |
+| Portuguese (Brazil) | pt-BR | 153 | 5492 | 49 | Needs review |
+| Russian | ru-RU | 153 | 5492 | 2 | Needs review |
+| Swedish | sv-SE | 153 | 5492 | 61 | Needs review |
+| Swahili | sw-KE | 153 | 5492 | 8 | Needs review |
+| Tamil | ta-IN | 153 | 5492 | 4 | Needs review |
+| Thai | th-TH | 153 | 5492 | 7 | Needs review |
+| Turkish | tr-TR | 153 | 5492 | 14 | Needs review |
+| Ukrainian | uk-UA | 153 | 5492 | 6 | Needs review |
+| Urdu | ur-PK | 153 | 5492 | 4 | Needs review |
+| Vietnamese | vi-VN | 153 | 5492 | 11 | Needs review |
+| Yoruba | yo-NG | 153 | 5492 | 11 | Needs review |
+| Chinese (Simplified) | zh-CN | 153 | 5492 | 1 | Needs review |
+| Chinese (Traditional) | zh-TW | 153 | 5492 | 1 | Needs review |
 
 ## English wording that differs between apps
 
@@ -91,12 +91,23 @@ A difference can be right: "Record" is a database row in Database and a recordin
 
 | English | Languages |
 | --- | --- |
+| 1 thing to look at | ar-SA, de-DE, fr-FR, hi-IN, id-ID, ja-JP, ko-KR, pt-BR, ru-RU, vi-VN, zh-TW |
 | Accessibility | hi-IN, ru-RU |
+| Across the top | ar-SA, de-DE, es-ES, hi-IN, id-ID, ja-JP, ko-KR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
+| Add column | hi-IN |
 | All | ko-KR, pt-BR |
+| Answer | ar-SA, de-DE, es-ES, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
+| Berry | ar-SA, it-IT |
 | Bullets | id-ID |
 | Card | fil-PH |
 | Change the icon | fr-FR, vi-VN |
 | Charts | ar-SA, id-ID |
+| Checked for safety when it was imported, including by {scanner}. | am-ET, bn-BD, cs-CZ, fil-PH, ha-NG, he-IL, ms-MY, pl-PL, sv-SE, sw-KE, ta-IN, uk-UA, ur-PK, yo-NG |
+| Checked for safety when it was imported. No virus scanner on this computer could check it as well. | am-ET, bn-BD, cs-CZ, fa-IR, fil-PH, ha-NG, he-IL, ms-MY, nl-NL, pl-PL, sv-SE, sw-KE, ta-IN, th-TH, uk-UA, ur-PK, yo-NG |
+| Choose a file | id-ID, ja-JP, ko-KR, ru-RU |
+| Choose a picture… | de-DE, hi-IN, ko-KR, ru-RU, vi-VN |
+| Choose all | hi-IN, ja-JP, ko-KR |
+| Choose none | ar-SA, es-ES, ja-JP, ko-KR, pt-BR, ru-RU, vi-VN |
 | Choose the colour | ar-SA, de-DE |
 | Circle | vi-VN |
 | Clear | de-DE |
@@ -114,12 +125,18 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Every day | de-DE, es-ES, fr-FR, id-ID, pt-BR, zh-CN, zh-TW |
 | File with a password | de-DE, zh-CN, zh-TW |
 | Filter | de-DE, es-ES, it-IT, pt-BR, tr-TR, vi-VN |
+| Find templates online | fa-IR, pl-PL, sv-SE, ta-IN, ur-PK, yo-NG |
 | Fit | de-DE, ja-JP, ru-RU, vi-VN, zh-CN, zh-TW |
 | Food | ar-SA, fr-FR, tr-TR |
+| Forest | ar-SA, hi-IN, ja-JP, ko-KR |
 | Funnel | ar-SA, ko-KR |
+| Getting the preview ready… | am-ET, bn-BD, el-GR, fa-IR, he-IL, ms-MY, nl-NL, sv-SE, sw-KE, uk-UA, ur-PK, yo-NG |
 | Glow | it-IT |
+| Go to | ar-SA, id-ID |
 | Health | ar-SA |
 | Heart | zh-CN, zh-TW |
+| Import a template… | bn-BD, nl-NL, sw-KE, ur-PK |
+| Imported from {file} | am-ET, bn-BD, cs-CZ, el-GR, fil-PH, he-IL, pl-PL, sw-KE, ur-PK |
 | Increase indent | ko-KR |
 | Indigo | ja-JP, ko-KR, tr-TR |
 | Keyboard shortcuts | de-DE, it-IT, ko-KR, zh-CN |
@@ -128,6 +145,7 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Line | ar-SA, fr-FR, ja-JP, ko-KR, ru-RU, vi-VN, zh-CN, zh-TW |
 | Lock | ko-KR, ru-RU |
 | Looks for a newer version | zh-CN, zh-TW |
+| Make a table | de-DE, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | Mark | am-ET, cs-CZ, el-GR, fil-PH, ha-NG, sv-SE, ta-IN, ur-PK, yo-NG |
 | Marker | ar-SA, es-ES, fr-FR, it-IT, pt-BR, tr-TR, vi-VN |
 | Media | ar-SA, it-IT, vi-VN |
@@ -135,12 +153,19 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Moderate margins | ar-SA, de-DE, ko-KR, vi-VN, zh-TW |
 | More than 5,000 free icons that work offline | ar-SA, fr-FR, hi-IN, id-ID, ko-KR, ru-RU, tr-TR, vi-VN |
 | Move down | id-ID, ja-JP, vi-VN |
+| Move section down | ar-SA, es-ES, it-IT, ko-KR, ru-RU, vi-VN, zh-CN, zh-TW |
+| Move section up | ar-SA, es-ES, it-IT, ko-KR, ru-RU, vi-VN, zh-CN, zh-TW |
 | Move up | id-ID, ja-JP, vi-VN |
 | Narrow margins | de-DE |
 | New page | es-ES |
+| New section | zh-CN, zh-TW |
+| Next step | it-IT, pt-BR |
 | Normal margins | de-DE, ko-KR |
 | Note | ja-JP, ko-KR, ru-RU, zh-CN, zh-TW |
+| Nothing matches that. | ar-SA, de-DE, es-ES, hi-IN, ja-JP, ko-KR, ru-RU, zh-CN, zh-TW |
 | Numbering | ar-SA, it-IT |
+| Ocean | ar-SA, hi-IN, ja-JP, ko-KR |
+| Opens template websites in your web browser. Download one there, then import it here. | am-ET, bn-BD, cs-CZ, el-GR, fa-IR, fil-PH, ha-NG, he-IL, nl-NL, pl-PL, sv-SE, sw-KE, ta-IN, th-TH, uk-UA, ur-PK, yo-NG |
 | Order | ha-NG |
 | Outline | ar-SA, pt-BR, tr-TR, vi-VN |
 | Page {page} of {pages} | ar-SA, hi-IN, ko-KR |
@@ -149,6 +174,8 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Ready | ko-KR |
 | Record | am-ET, ar-SA, bn-BD, cs-CZ, de-DE, es-ES, fa-IR, fil-PH, fr-FR, ha-NG, he-IL, hi-IN, id-ID, it-IT, ja-JP, ko-KR, ms-MY, nl-NL, pl-PL, pt-BR, sv-SE, ta-IN, th-TH, tr-TR, uk-UA, ur-PK, vi-VN, yo-NG, zh-CN, zh-TW |
 | Rectangle | ja-JP |
+| Remove from your templates | fil-PH, ha-NG, he-IL, pl-PL, th-TH, uk-UA, ur-PK, yo-NG |
+| Remove this template? The file you downloaded is not changed. | am-ET, fa-IR, ha-NG, he-IL, ms-MY, nl-NL, pl-PL, sv-SE, sw-KE, ta-IN, th-TH, uk-UA, ur-PK, yo-NG |
 | Rename | ar-SA |
 | Restore | fr-FR, ja-JP, zh-CN |
 | Ribbon commands | de-DE, hi-IN, vi-VN |
@@ -162,31 +189,42 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Spell check | ar-SA, de-DE, es-ES, fr-FR, id-ID, it-IT, pt-BR, ru-RU, vi-VN |
 | Sport | ar-SA, hi-IN, ko-KR |
 | Start up | de-DE, es-ES, hi-IN, id-ID, ja-JP, ko-KR, vi-VN |
+| Step | ar-SA, de-DE, fr-FR, hi-IN, it-IT, ja-JP, pt-BR, zh-CN, zh-TW |
 | Stock | fa-IR |
 | Strikethrough | hi-IN |
 | Sum | ar-SA, ja-JP, ko-KR |
 | Sun | ar-SA, ja-JP, ko-KR, zh-CN, zh-TW |
 | Sunrise | ar-SA, fr-FR, ko-KR |
+| Template imported | am-ET, bn-BD, cs-CZ, el-GR, ha-NG, sv-SE, sw-KE, ur-PK |
+| Templates you import appear here. They are kept on this device and work without the internet. | am-ET, bn-BD, cs-CZ, el-GR, fa-IR, fil-PH, ha-NG, he-IL, nl-NL, pl-PL, sv-SE, sw-KE, ta-IN, th-TH, ur-PK, yo-NG |
 | The words go into the message | ar-SA, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
+| This file was not imported. | am-ET, bn-BD, el-GR, sw-KE, ur-PK |
+| This picture could not be read. It may be damaged. | hi-IN, ja-JP, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | Timeline | ar-SA, es-ES, zh-CN, zh-TW |
 | To | ta-IN |
+| What Brightdesk changed | bn-BD, fil-PH, ha-NG, sw-KE, th-TH, ur-PK |
+| What may look different | bn-BD, fa-IR, fil-PH, he-IL, th-TH, ur-PK |
 | Wide margins | de-DE |
 | Words | ar-SA, de-DE, es-ES, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | Your own email program opens with a new message. You choose who it goes to and press Send. | ar-SA, de-DE, es-ES, fr-FR, hi-IN, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
+| Your template | bn-BD, fil-PH, ha-NG, ms-MY, th-TH, ur-PK, yo-NG |
+| Your templates | bn-BD, fil-PH, ha-NG, ms-MY, th-TH, ur-PK, yo-NG |
+| Your templates are kept on this device and work without the internet. | am-ET, bn-BD, cs-CZ, el-GR, fa-IR, fil-PH, ha-NG, nl-NL, pl-PL, sv-SE, sw-KE, ta-IN, th-TH, ur-PK, yo-NG |
 | {count} pages | ar-SA, de-DE, es-ES, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, tr-TR, vi-VN, zh-CN, zh-TW |
+| {count} things to look at | ar-SA, de-DE, fr-FR, hi-IN, id-ID, ja-JP, ko-KR, pt-BR, ru-RU, vi-VN, zh-TW |
 
 ## Where the wording came from
 
 | App | Commit |
 | --- | --- |
 | suite | `c5cb58a9bfdec1d233a3e26cb56270fd1235891b` |
-| pages | `c0572f76b248a1d7adf65e61148ea2a3110fa417` |
-| sheets | `57cfda223b6fd0c0b11e8ca83b49ef84343ace8a` |
-| decks | `5cb2c434ba7145c16bf2d6d937c8a1abd6bf8e35` |
-| notes | `b62b35d9c01fb13a25b9848473bc2f486a4e3096` |
-| database | `fdd02aed7d0ad76c86133bd930f2e962a402959e` |
-| forms | `244b18dd2d1b7e7ab01861a1967ca26a76733886` |
-| lists | `7aac71919f51c052a91dadcadaf6353fb36bfecf` |
-| planner | `315af50be95bb12a0c2a3c3eddd02dff87fd1895` |
-| to-do | `7cf245698b7facfa062667bec9317e8e6a482757` |
-| workspace | `f287d4f4ac0c92356840b517e430b8b0b4580cce` |
+| pages | `4afc2e2a6351f0b13c5b924acc6b0b632416e44e` |
+| sheets | `a15fe949f3a078cce72de90739a42b08d0e5993a` |
+| decks | `2f4ea902b8ca651f69612cb526706979aa7f94d7` |
+| notes | `a3d94e4023a2b98333ab5f1c509e80f2d90cf8b1` |
+| database | `710052edf7234a10e215c7bad3fdac60da973485` |
+| forms | `bd4910f2f5a0ffcf032cb4c19bedefbba632d025` |
+| lists | `3b15a4b135137f4290304a72c8a9d0854619b14d` |
+| planner | `f49a9476256a0cacc2fd414dde0ad1f0a3b864b6` |
+| to-do | `71c59f77f66e762dc63e9b0b55e0adf6806d5c75` |
+| workspace | `84b373a9c44780f0a85756052edd3762d937aa0b` |
