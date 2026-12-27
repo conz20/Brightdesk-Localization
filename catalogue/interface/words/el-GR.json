@@ -2028,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "Προετοιμαστείτε για εξετάσεις: θέματα, ημερομηνίες, τα δύσκολα σημεία και όσα πρέπει ακόμα να εξασκήσετε.",
     "Get something new ready and tell people about it": "Ετοιμάστε κάτι νέο και γνωστοποιήστε το",
     "Get the data": "Λήψη των δεδομένων",
-    "Getting the preview ready…": {
-      "shared": "Προετοιμασία προεπισκόπησης…",
-      "products": {
-        "pages": "Ετοιμάζεται η προεπισκόπηση…"
-      }
-    },
+    "Getting the preview ready…": "Προετοιμασία προεπισκόπησης…",
     "Gift ideas": "Ιδέες για δώρα",
     "Gifts": "Δώρα",
     "Gifts by project and address labels": "Δωρεές ανά έργο και ετικέτες διευθύνσεων",
@@ -2252,12 +2247,7 @@
     "Important": "Σημαντικό",
     "Important client or relationship notes": "Σημαντικές σημειώσεις για πελάτες ή σχέσεις",
     "Important numbers": "Σημαντικοί αριθμοί",
-    "Imported from {file}": {
-      "shared": "Εισήχθη από {file}",
-      "products": {
-        "pages": "Εισαγωγή από {file}"
-      }
-    },
+    "Imported from {file}": "Εισήχθη από {file}",
     "Imported {notebooks} notebook(s), {sections} section(s) and {pages} page(s). {files} attachment(s) saved locally.": "Εισήχθησαν {notebooks} σημειωματάρια, {sections} ενότητες και {pages} σελίδες. {files} συνημμένα αποθηκεύτηκαν τοπικά.",
     "Importing notebook {index} of {total}: {name}": "Εισαγωγή σημειωματαρίου {index} από {total}: {name}",
     "In 10 minutes": "Σε 10 λεπτά",
@@ -3170,12 +3160,7 @@
     "Opening times and contact details": "Ώρες λειτουργίας και στοιχεία επικοινωνίας",
     "Opens": "Ανοίγει",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "Ανοίγει σε PowerPoint, LibreOffice και Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "Ανοίγει ιστότοπους προτύπων στο πρόγραμμα περιήγησής σας. Κατεβάστε ένα πρότυπο εκεί και, στη συνέχεια, εισαγάγετέ το εδώ.",
-      "products": {
-        "pages": "Ανοίγει ιστοσελίδες με πρότυπα στο πρόγραμμα περιήγησής σας. Κατεβάστε ένα από εκεί και μετά εισαγάγετέ το εδώ."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "Ανοίγει ιστότοπους προτύπων στο πρόγραμμα περιήγησής σας. Κατεβάστε ένα πρότυπο εκεί και, στη συνέχεια, εισαγάγετέ το εδώ.",
     "Opens the printer settings of this computer": "Ανοίγει τις ρυθμίσεις εκτυπωτή αυτού του υπολογιστή",
     "Operations": "Λειτουργίες",
     "Opposite corners cut": "Απέναντι γωνίες κομμένες",
@@ -4465,22 +4450,12 @@
     "Teeter": "Ταλάντευση",
     "Tell investors or customers your story in seven slides: the problem, your answer, the market, the plan and what you ask for.": "Πείτε την ιστορία σας σε επενδυτές ή πελάτες σε επτά διαφάνειες: το πρόβλημα, τη λύση σας, την αγορά, το πλάνο και τι ζητάτε.",
     "Tell newspapers and websites your news in the order they expect: headline, facts, a quote and who to call.": "Πείτε τα νέα σας σε εφημερίδες και ιστότοπους με τη σειρά που περιμένουν: τίτλος, γεγονότα, μια δήλωση και ποιον να καλέσουν.",
-    "Template imported": {
-      "shared": "Το πρότυπο εισήχθη",
-      "products": {
-        "pages": "Έγινε εισαγωγή του προτύπου"
-      }
-    },
+    "Template imported": "Το πρότυπο εισήχθη",
     "Template saved. You find it under New plan.": "Το πρότυπο αποθηκεύτηκε. Θα το βρείτε στο «Νέο πλάνο».",
     "Templates": "Πρότυπα",
     "Templates are included free and work fully offline.": "Τα πρότυπα περιλαμβάνονται δωρεάν και λειτουργούν πλήρως εκτός σύνδεσης.",
     "Templates with pictures…": "Πρότυπα με εικόνες…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "Τα πρότυπα που εισάγετε εμφανίζονται εδώ. Φυλάσσονται σε αυτήν τη συσκευή και λειτουργούν χωρίς διαδίκτυο.",
-      "products": {
-        "pages": "Εδώ εμφανίζονται τα πρότυπα που εισάγετε. Μένουν σε αυτήν τη συσκευή και λειτουργούν χωρίς διαδίκτυο."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "Τα πρότυπα που εισάγετε εμφανίζονται εδώ. Φυλάσσονται σε αυτήν τη συσκευή και λειτουργούν χωρίς διαδίκτυο.",
     "Ten things most homes need": "Δέκα πράγματα που χρειάζονται τα περισσότερα σπίτια",
     "Tent, kitchen and clothes": "Σκηνή, κουζίνα και ρούχα",
     "Test what people know. The form marks itself and shows the points at the end.": "Ελέγξτε τι γνωρίζουν οι άνθρωποι. Η φόρμα βαθμολογείται μόνη της και εμφανίζει τους βαθμούς στο τέλος.",
@@ -4845,12 +4820,7 @@
     "This file is not a picture Brightdesk can open.": "Αυτό το αρχείο δεν είναι εικόνα που μπορεί να ανοίξει το Brightdesk.",
     "This file is over 50 MB.": "Αυτό το αρχείο ξεπερνά τα 50 MB.",
     "This file is too large for Pages to open. Your current document has not changed.": "Αυτό το αρχείο είναι πολύ μεγάλο για να το ανοίξει το Pages. Το τρέχον έγγραφό σας δεν άλλαξε.",
-    "This file was not imported.": {
-      "shared": "Αυτό το αρχείο δεν εισήχθη.",
-      "products": {
-        "pages": "Δεν έγινε εισαγωγή αυτού του αρχείου."
-      }
-    },
+    "This file was not imported.": "Αυτό το αρχείο δεν εισήχθη.",
     "This formula did not find a match": "Αυτός ο τύπος δεν βρήκε αντιστοιχία",
     "This formula divides by nothing": "Αυτός ο τύπος διαιρεί με το τίποτα",
     "This formula got words where it needs a number": "Αυτός ο τύπος πήρε λέξεις εκεί που χρειάζεται αριθμό",
@@ -5539,12 +5509,7 @@
     "Your story on a line of time": "Η ιστορία σας σε μια γραμμή χρόνου",
     "Your template": "Το πρότυπό σας",
     "Your templates": "Τα πρότυπά σας",
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "Τα πρότυπά σας φυλάσσονται σε αυτήν τη συσκευή και λειτουργούν χωρίς διαδίκτυο.",
-      "products": {
-        "pages": "Τα πρότυπά σας μένουν σε αυτήν τη συσκευή και λειτουργούν χωρίς διαδίκτυο."
-      }
-    },
+    "Your templates are kept on this device and work without the internet.": "Τα πρότυπά σας φυλάσσονται σε αυτήν τη συσκευή και λειτουργούν χωρίς διαδίκτυο.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "Το ταξίδι σας σε μία σελίδα: πού θα κοιμηθείτε, τι θα δείτε και τι να πάρετε μαζί.",
     "Your video is saved": "Το βίντεό σας αποθηκεύτηκε",
     "Your words here": "Οι λέξεις σας εδώ",

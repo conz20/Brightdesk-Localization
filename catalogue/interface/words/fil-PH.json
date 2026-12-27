@@ -1004,18 +1004,8 @@
     "Check for updates": "Tingnan kung may update",
     "Check formulas": "Suriin ang mga formula",
     "Checkbox": "Checkbox",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "Sinuri para sa kaligtasan noong in-import, kasama ng {scanner}.",
-      "products": {
-        "pages": "Sinuri para sa kaligtasan noong ini-import, pati ng {scanner}."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "Sinuri para sa kaligtasan noong in-import. Walang virus scanner sa computer na ito na nakasuri rin dito.",
-      "products": {
-        "pages": "Sinuri para sa kaligtasan noong ini-import. Walang virus scanner sa computer na ito ang nakapagsuri rin nito."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "Sinuri para sa kaligtasan noong in-import, kasama ng {scanner}.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "Sinuri para sa kaligtasan noong in-import. Walang virus scanner sa computer na ito na nakasuri rin dito.",
     "Checking for new fonts…": "Tinitingnan kung may bagong font…",
     "Checking for updates…": "Tinitingnan kung may update…",
     "Checklist": "Checklist",
@@ -2024,7 +2014,7 @@
     "From this slide": "Mula sa slide na ito",
     "Full page slides": "Mga slide na buong pahina",
     "Function library": "Library ng function",
-    "Functions": "Mga function",
+    "Functions": "Mga Function",
     "Fundraiser": "Pangangalap ng pondo",
     "Funnel": "Funnel",
     "Gallery": "Gallery",
@@ -2262,12 +2252,7 @@
     "Important": "Mahalaga",
     "Important client or relationship notes": "Mahahalagang tala tungkol sa kliyente o ugnayan",
     "Important numbers": "Mahahalagang numero",
-    "Imported from {file}": {
-      "shared": "In-import mula sa {file}",
-      "products": {
-        "pages": "Na-import mula sa {file}"
-      }
-    },
+    "Imported from {file}": "In-import mula sa {file}",
     "Imported {notebooks} notebook(s), {sections} section(s) and {pages} page(s). {files} attachment(s) saved locally.": "Na-import ang {notebooks} notebook, {sections} seksiyon at {pages} pahina. {files} attachment ang na-save sa computer na ito.",
     "Importing notebook {index} of {total}: {name}": "Ini-import ang notebook {index} sa {total}: {name}",
     "In 10 minutes": "Sa loob ng 10 minuto",
@@ -3180,12 +3165,7 @@
     "Opening times and contact details": "Oras ng pagbubukas at detalye ng contact",
     "Opens": "Magbubukas",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "Bubukas sa PowerPoint, LibreOffice at Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "Binubuksan ang mga website ng template sa iyong web browser. Mag-download ng isa roon, saka i-import dito.",
-      "products": {
-        "pages": "Binubuksan ang mga website ng template sa web browser mo. Mag-download doon, saka i-import dito."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "Binubuksan ang mga website ng template sa iyong web browser. Mag-download ng isa roon, saka i-import dito.",
     "Opens the printer settings of this computer": "Binubuksan ang mga setting ng printer ng computer na ito",
     "Operations": "Operasyon",
     "Opposite corners cut": "Magkatapat na kantong putol",
@@ -3700,12 +3680,7 @@
     "Remove from Important": "Alisin sa Mahalaga",
     "Remove from compare": "Alisin sa paghahambing",
     "Remove from these cells": "Alisin sa mga cell na ito",
-    "Remove from your templates": {
-      "shared": "Alisin sa iyong mga template",
-      "products": {
-        "pages": "Alisin sa mga template mo"
-      }
-    },
+    "Remove from your templates": "Alisin sa iyong mga template",
     "Remove group": "Alisin ang grupo",
     "Remove it": "Alisin ito",
     "Remove link": "Alisin ang link",
@@ -4490,12 +4465,7 @@
     "Templates": "Mga Template",
     "Templates are included free and work fully offline.": "Libreng kasama ang mga template at gumagana nang ganap na offline.",
     "Templates with pictures…": "Mga template na may larawan…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "Lalabas dito ang mga template na ini-import mo. Nakatago ang mga ito sa device na ito at gumagana nang walang internet.",
-      "products": {
-        "pages": "Dito lalabas ang mga template na ini-import mo. Nananatili ang mga ito sa device na ito at gumagana nang walang internet."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "Lalabas dito ang mga template na ini-import mo. Nakatago ang mga ito sa device na ito at gumagana nang walang internet.",
     "Ten things most homes need": "Sampung bagay na kailangan ng karamihan ng bahay",
     "Tent, kitchen and clothes": "Tolda, kusina at damit",
     "Test what people know. The form marks itself and shows the points at the end.": "Subukin ang alam ng mga tao. Kusang nagmamarka ang form at ipinapakita ang puntos sa dulo.",
@@ -5227,12 +5197,7 @@
     "Weekly timesheet": "Lingguhang timesheet",
     "Welcome, working hours and leave": "Pagtanggap, oras ng trabaho at leave",
     "Well done": "Magaling",
-    "What Brightdesk changed": {
-      "shared": "Mga binago ng Brightdesk",
-      "products": {
-        "pages": "Ano ang binago ng Brightdesk"
-      }
-    },
+    "What Brightdesk changed": "Mga binago ng Brightdesk",
     "What a fair price is": "Ano ang patas na presyo",
     "What a new person has to do and who helps them.": "Ano ang dapat gawin ng bagong tao at sino ang tutulong sa kanya.",
     "What a new person has to do in the first month, and who helps them.": "Ano ang dapat gawin ng bagong tao sa unang buwan, at sino ang tutulong sa kanya.",
@@ -5273,12 +5238,7 @@
     "What it cost and what it is worth now": "Magkano ito noon at ano ang halaga nito ngayon",
     "What it is about": "Tungkol saan ito",
     "What it looks for is not in the list. Look for spelling, or spaces at the end.": "Wala sa listahan ang hinahanap nito. Tingnan ang baybay, o mga espasyo sa dulo.",
-    "What may look different": {
-      "shared": "Mga maaaring magmukhang iba",
-      "products": {
-        "pages": "Ano ang maaaring magmukhang iba"
-      }
-    },
+    "What may look different": "Mga maaaring magmukhang iba",
     "What may others change?": "Ano ang puwedeng baguhin ng iba?",
     "What needs attention stands out": "Namumukod ang kailangang pansinin",
     "What needs to be delivered?": "Ano ang kailangang ihatid?",
@@ -5557,24 +5517,9 @@
     "Your recording is part of the presentation now": "Bahagi na ng presentasyon ang recording mo",
     "Your score for each habit": "Ang iskor mo sa bawat gawi",
     "Your story on a line of time": "Ang kuwento mo sa isang linya ng panahon",
-    "Your template": {
-      "shared": "Iyong template",
-      "products": {
-        "pages": "Template mo"
-      }
-    },
-    "Your templates": {
-      "shared": "Iyong mga template",
-      "products": {
-        "pages": "Mga template mo"
-      }
-    },
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "Nakatago sa device na ito ang iyong mga template at gumagana nang walang internet.",
-      "products": {
-        "pages": "Nananatili ang mga template mo sa device na ito at gumagana nang walang internet."
-      }
-    },
+    "Your template": "Iyong template",
+    "Your templates": "Iyong mga template",
+    "Your templates are kept on this device and work without the internet.": "Nakatago sa device na ito ang iyong mga template at gumagana nang walang internet.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "Ang biyahe mo sa isang pahina: saan ka matutulog, ano ang makikita at ano ang dadalhin.",
     "Your video is saved": "Na-save ang iyong video",
     "Your words here": "Mga salita mo rito",

@@ -1000,12 +1000,7 @@
     "Check formulas": "Formules controleren",
     "Checkbox": "Selectievakje",
     "Checked for safety when it was imported, including by {scanner}.": "Bij het importeren op veiligheid gecontroleerd, ook door {scanner}.",
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "Bij het importeren op veiligheid gecontroleerd. Er was geen virusscanner op deze computer die het ook kon controleren.",
-      "products": {
-        "pages": "Bij het importeren op veiligheid gecontroleerd. Geen virusscanner op deze computer kon het ook controleren."
-      }
-    },
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "Bij het importeren op veiligheid gecontroleerd. Er was geen virusscanner op deze computer die het ook kon controleren.",
     "Checking for new fonts…": "Controleren op nieuwe lettertypen…",
     "Checking for updates…": "Controleren op updates…",
     "Checklist": "Controlelijst",
@@ -2033,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "Bereid je voor op een examen: onderwerpen, data, de lastige onderdelen en wat je nog moet oefenen.",
     "Get something new ready and tell people about it": "Maak iets nieuws klaar en vertel mensen erover",
     "Get the data": "De gegevens ophalen",
-    "Getting the preview ready…": {
-      "shared": "Voorbeeld voorbereiden…",
-      "products": {
-        "pages": "Voorbeeld wordt voorbereid…"
-      }
-    },
+    "Getting the preview ready…": "Voorbeeld voorbereiden…",
     "Gift ideas": "Cadeau-ideeën",
     "Gifts": "Cadeaus",
     "Gifts by project and address labels": "Giften per project en adresetiketten",
@@ -2252,12 +2242,7 @@
     "Images": "Afbeeldingen",
     "Immersive Reader": "Insluitende lezer",
     "Import": "Importeren",
-    "Import a template…": {
-      "shared": "Een sjabloon importeren…",
-      "products": {
-        "pages": "Sjabloon importeren…"
-      }
-    },
+    "Import a template…": "Een sjabloon importeren…",
     "Importance": "Urgentie",
     "Important": "Belangrijk",
     "Important client or relationship notes": "Belangrijke notities over klanten of relaties",
@@ -3170,12 +3155,7 @@
     "Opening times and contact details": "Openingstijden en contactgegevens",
     "Opens": "Opent",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "Opent in PowerPoint, LibreOffice en Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "Opent websites met sjablonen in je webbrowser. Download daar een sjabloon en importeer het hier.",
-      "products": {
-        "pages": "Opent websites met sjablonen in je webbrowser. Download er daar een en importeer die hier."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "Opent websites met sjablonen in je webbrowser. Download daar een sjabloon en importeer het hier.",
     "Opens the printer settings of this computer": "Opent de printerinstellingen van deze computer",
     "Operations": "Bedrijfsvoering",
     "Opposite corners cut": "Tegenoverliggende hoeken afgeknipt",
@@ -3708,12 +3688,7 @@
     "Remove the {name} field and its values from every record?": "Het veld {name} en de waarden uit elk record verwijderen?",
     "Remove the {name} field from {name2}? Its values are lost.": "Het veld {name} uit {name2} verwijderen? De waarden gaan verloren.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "Deze bestandsverwijzing uit Workspace verwijderen? Het oorspronkelijke bestand wordt niet verwijderd.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "Dit sjabloon verwijderen? Het bestand dat je hebt gedownload, wordt niet gewijzigd.",
-      "products": {
-        "pages": "Dit sjabloon verwijderen? Het bestand dat je hebt gedownload, verandert niet."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "Dit sjabloon verwijderen? Het bestand dat je hebt gedownload, wordt niet gewijzigd.",
     "Remove what I rub": "Verwijderen waarover ik wrijf",
     "Remove “{name}” from this page?": "“{name}” van deze pagina verwijderen?",
     "Removed the group. Kept {count} section(s) and all their pages.": "De groep is verwijderd. {count} sectie(s) en alle pagina's daarvan zijn behouden.",
@@ -4480,12 +4455,7 @@
     "Templates": "Sjablonen",
     "Templates are included free and work fully offline.": "Sjablonen zijn gratis inbegrepen en werken volledig offline.",
     "Templates with pictures…": "Sjablonen met afbeeldingen…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "Sjablonen die je importeert, verschijnen hier. Ze worden op dit apparaat bewaard en werken zonder internet.",
-      "products": {
-        "pages": "Sjablonen die je importeert, verschijnen hier. Ze blijven op dit apparaat en werken zonder internet."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "Sjablonen die je importeert, verschijnen hier. Ze worden op dit apparaat bewaard en werken zonder internet.",
     "Ten things most homes need": "Tien dingen die de meeste huishoudens nodig hebben",
     "Tent, kitchen and clothes": "Tent, keuken en kleding",
     "Test what people know. The form marks itself and shows the points at the end.": "Test wat mensen weten. Het formulier kijkt zichzelf na en toont aan het einde de punten.",
@@ -5539,12 +5509,7 @@
     "Your story on a line of time": "Je verhaal op een tijdlijn",
     "Your template": "Je sjabloon",
     "Your templates": "Je sjablonen",
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "Je sjablonen worden op dit apparaat bewaard en werken zonder internet.",
-      "products": {
-        "pages": "Je sjablonen blijven op dit apparaat en werken zonder internet."
-      }
-    },
+    "Your templates are kept on this device and work without the internet.": "Je sjablonen worden op dit apparaat bewaard en werken zonder internet.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "Je reis op één pagina: waar je slaapt, wat je ziet en wat je meeneemt.",
     "Your video is saved": "Je video is opgeslagen",
     "Your words here": "Je tekst hier",

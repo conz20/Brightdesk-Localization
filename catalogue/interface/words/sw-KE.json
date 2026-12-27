@@ -999,18 +999,8 @@
     "Check for updates": "Angalia masasisho",
     "Check formulas": "Kagua fomula",
     "Checkbox": "Kisanduku cha kuteua",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "Imekaguliwa kwa usalama ilipoingizwa, ikiwemo na {scanner}.",
-      "products": {
-        "pages": "Usalama ulikaguliwa kilipoletwa, pia na {scanner}."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "Imekaguliwa kwa usalama ilipoingizwa. Hakuna kichanganuzi cha virusi kwenye kompyuta hii kilichoweza kuikagua pia.",
-      "products": {
-        "pages": "Usalama ulikaguliwa kilipoletwa. Hakuna kikagua virusi kwenye kompyuta hii kilichoweza kukikagua pia."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "Imekaguliwa kwa usalama ilipoingizwa, ikiwemo na {scanner}.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "Imekaguliwa kwa usalama ilipoingizwa. Hakuna kichanganuzi cha virusi kwenye kompyuta hii kilichoweza kuikagua pia.",
     "Checking for new fonts…": "Inaangalia fonti mpya…",
     "Checking for updates…": "Inaangalia masasisho…",
     "Checklist": "Orodha hakiki",
@@ -2019,7 +2009,7 @@
     "From this slide": "Kuanzia slaidi hii",
     "Full page slides": "Slaidi za ukurasa mzima",
     "Function library": "Maktaba ya vitendakazi",
-    "Functions": "Chaguo za kukokotoa",
+    "Functions": "Vitendakazi",
     "Fundraiser": "Harambee",
     "Funnel": "Faneli",
     "Gallery": "Matunzio",
@@ -2038,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "Jiandae kwa mtihani: mada, tarehe, sehemu ngumu na unachohitaji bado kufanyia mazoezi.",
     "Get something new ready and tell people about it": "Andaa kitu kipya na uwajulishe watu",
     "Get the data": "Pata data",
-    "Getting the preview ready…": {
-      "shared": "Inaandaa onyesho la kukagua…",
-      "products": {
-        "pages": "Onyesho la kukagua linaandaliwa…"
-      }
-    },
+    "Getting the preview ready…": "Inaandaa onyesho la kukagua…",
     "Gift ideas": "Mawazo ya zawadi",
     "Gifts": "Zawadi",
     "Gifts by project and address labels": "Michango kwa kila mradi na lebo za anwani",
@@ -2257,22 +2242,12 @@
     "Images": "Picha",
     "Immersive Reader": "Kisomaji makini",
     "Import": "Leta",
-    "Import a template…": {
-      "shared": "Ingiza kiolezo…",
-      "products": {
-        "pages": "Leta kiolezo…"
-      }
-    },
+    "Import a template…": "Ingiza kiolezo…",
     "Importance": "Umuhimu",
     "Important": "Muhimu",
     "Important client or relationship notes": "Maelezo muhimu kuhusu mteja au uhusiano",
     "Important numbers": "Nambari muhimu",
-    "Imported from {file}": {
-      "shared": "Imeingizwa kutoka {file}",
-      "products": {
-        "pages": "Kimeletwa kutoka {file}"
-      }
-    },
+    "Imported from {file}": "Imeingizwa kutoka {file}",
     "Imported {notebooks} notebook(s), {sections} section(s) and {pages} page(s). {files} attachment(s) saved locally.": "Daftari {notebooks}, sehemu {sections} na kurasa {pages} zimeletwa. Viambatisho {files} vimehifadhiwa kwenye kifaa hiki.",
     "Importing notebook {index} of {total}: {name}": "Inaleta daftari {index} kati ya {total}: {name}",
     "In 10 minutes": "Baada ya dakika 10",
@@ -3180,12 +3155,7 @@
     "Opening times and contact details": "Saa za kufungua na maelezo ya mawasiliano",
     "Opens": "Inafunguliwa",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "Hufunguka katika PowerPoint, LibreOffice na Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "Hufungua tovuti za violezo kwenye kivinjari chako. Pakua kimoja huko, kisha ukiingize hapa.",
-      "products": {
-        "pages": "Hufungua tovuti za violezo kwenye kivinjari chako. Pakua kimoja huko, kisha ukilete hapa."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "Hufungua tovuti za violezo kwenye kivinjari chako. Pakua kimoja huko, kisha ukiingize hapa.",
     "Opens the printer settings of this computer": "Hufungua mipangilio ya printa ya kompyuta hii",
     "Operations": "Shughuli",
     "Opposite corners cut": "Kona zinazokabiliana zimekatwa",
@@ -3713,12 +3683,7 @@
     "Remove the {name} field and its values from every record?": "Uondoe sehemu ya {name} na thamani zake kutoka kila rekodi?",
     "Remove the {name} field from {name2}? Its values are lost.": "Uondoe sehemu ya {name} kutoka {name2}? Thamani zake zitapotea.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "Uondoe marejeleo ya faili hii kutoka Workspace? Faili asilia haitafutwa.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "Ungependa kuondoa kiolezo hiki? Faili uliyopakua haibadilishwi.",
-      "products": {
-        "pages": "Uondoe kiolezo hiki? Faili uliyopakua haibadiliki."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "Ungependa kuondoa kiolezo hiki? Faili uliyopakua haibadilishwi.",
     "Remove what I rub": "Ondoa ninachosugua",
     "Remove “{name}” from this page?": "Uondoe “{name}” kwenye ukurasa huu?",
     "Removed the group. Kept {count} section(s) and all their pages.": "Kikundi kimeondolewa. Sehemu {count} na kurasa zake zote zimebaki.",
@@ -4480,22 +4445,12 @@
     "Teeter": "Yumba",
     "Tell investors or customers your story in seven slides: the problem, your answer, the market, the plan and what you ask for.": "Waeleze wawekezaji au wateja habari yako katika slaidi saba: tatizo, suluhisho lako, soko, mpango na unachoomba.",
     "Tell newspapers and websites your news in the order they expect: headline, facts, a quote and who to call.": "Peleka habari zako kwa magazeti na tovuti kwa mpangilio wanaotarajia: kichwa cha habari, ukweli, nukuu na wa kumpigia simu.",
-    "Template imported": {
-      "shared": "Kiolezo kimeingizwa",
-      "products": {
-        "pages": "Kiolezo kimeletwa"
-      }
-    },
+    "Template imported": "Kiolezo kimeingizwa",
     "Template saved. You find it under New plan.": "Kiolezo kimehifadhiwa. Utakipata chini ya Mpango mpya.",
     "Templates": "Violezo",
     "Templates are included free and work fully offline.": "Violezo vimejumuishwa bila malipo na vinafanya kazi kikamilifu nje ya mtandao.",
     "Templates with pictures…": "Violezo vyenye picha…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "Violezo unavyoingiza vinaonekana hapa. Vinahifadhiwa kwenye kifaa hiki na hufanya kazi bila intaneti.",
-      "products": {
-        "pages": "Violezo unavyoleta huonekana hapa. Hubaki kwenye kifaa hiki na hufanya kazi bila intaneti."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "Violezo unavyoingiza vinaonekana hapa. Vinahifadhiwa kwenye kifaa hiki na hufanya kazi bila intaneti.",
     "Ten things most homes need": "Vitu kumi ambavyo nyumba nyingi huhitaji",
     "Tent, kitchen and clothes": "Hema, vifaa vya jikoni na nguo",
     "Test what people know. The form marks itself and shows the points at the end.": "Pima watu wanachojua. Fomu inajisahihisha yenyewe na kuonyesha pointi mwishoni.",
@@ -4860,12 +4815,7 @@
     "This file is not a picture Brightdesk can open.": "Faili hii si picha ambayo Brightdesk inaweza kufungua.",
     "This file is over 50 MB.": "Faili hii inazidi MB 50.",
     "This file is too large for Pages to open. Your current document has not changed.": "Faili hii ni kubwa mno kwa Pages kuifungua. Hati yako ya sasa haijabadilika.",
-    "This file was not imported.": {
-      "shared": "Faili hii haikuingizwa.",
-      "products": {
-        "pages": "Faili hii haikuletwa."
-      }
-    },
+    "This file was not imported.": "Faili hii haikuingizwa.",
     "This formula did not find a match": "Fomula hii haikupata kinacholingana",
     "This formula divides by nothing": "Fomula hii inagawanya kwa kitu kisichopo",
     "This formula got words where it needs a number": "Fomula hii ilipata maneno mahali inapohitaji nambari",
@@ -5232,12 +5182,7 @@
     "Weekly timesheet": "Karatasi ya saa za kazi ya wiki",
     "Welcome, working hours and leave": "Makaribisho, saa za kazi na likizo",
     "Well done": "Hongera",
-    "What Brightdesk changed": {
-      "shared": "Alichobadilisha Brightdesk",
-      "products": {
-        "pages": "Kilichobadilishwa na Brightdesk"
-      }
-    },
+    "What Brightdesk changed": "Alichobadilisha Brightdesk",
     "What a fair price is": "Bei ya haki ni ipi",
     "What a new person has to do and who helps them.": "Anachopaswa kufanya mtu mpya na anayemsaidia.",
     "What a new person has to do in the first month, and who helps them.": "Anachopaswa kufanya mtu mpya katika mwezi wa kwanza, na anayemsaidia.",
@@ -5559,12 +5504,7 @@
     "Your story on a line of time": "Hadithi yako kwenye mstari wa wakati",
     "Your template": "Kiolezo chako",
     "Your templates": "Violezo vyako",
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "Violezo vyako vinahifadhiwa kwenye kifaa hiki na hufanya kazi bila intaneti.",
-      "products": {
-        "pages": "Violezo vyako hubaki kwenye kifaa hiki na hufanya kazi bila intaneti."
-      }
-    },
+    "Your templates are kept on this device and work without the internet.": "Violezo vyako vinahifadhiwa kwenye kifaa hiki na hufanya kazi bila intaneti.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "Safari yako kwenye ukurasa mmoja: utalala wapi, utaona nini na utabeba nini.",
     "Your video is saved": "Video yako imehifadhiwa",
     "Your words here": "Maneno yako hapa",

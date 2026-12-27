@@ -1000,12 +1000,7 @@
     "Check formulas": "ตรวจสอบสูตร",
     "Checkbox": "กล่องกาเครื่องหมาย",
     "Checked for safety when it was imported, including by {scanner}.": "ตรวจสอบความปลอดภัยแล้วเมื่อนำเข้า รวมถึงโดย {scanner}",
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "ตรวจสอบความปลอดภัยแล้วเมื่อนำเข้า ไม่มีโปรแกรมสแกนไวรัสในคอมพิวเตอร์เครื่องนี้ที่ตรวจสอบเพิ่มเติมได้",
-      "products": {
-        "pages": "ตรวจสอบความปลอดภัยแล้วเมื่อนำเข้า แต่ไม่มีโปรแกรมสแกนไวรัสบนคอมพิวเตอร์เครื่องนี้ที่ตรวจเพิ่มได้"
-      }
-    },
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "ตรวจสอบความปลอดภัยแล้วเมื่อนำเข้า ไม่มีโปรแกรมสแกนไวรัสในคอมพิวเตอร์เครื่องนี้ที่ตรวจสอบเพิ่มเติมได้",
     "Checking for new fonts…": "กำลังตรวจหาแบบอักษรใหม่…",
     "Checking for updates…": "กำลังตรวจหาอัปเดต…",
     "Checklist": "รายการตรวจสอบ",
@@ -3160,12 +3155,7 @@
     "Opening times and contact details": "เวลาทำการและข้อมูลติดต่อ",
     "Opens": "เปิดรับ",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "เปิดได้ใน PowerPoint, LibreOffice และ Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "เปิดเว็บไซต์เทมเพลตในเว็บเบราว์เซอร์ของคุณ ดาวน์โหลดเทมเพลตจากที่นั่น แล้วนำเข้าที่นี่",
-      "products": {
-        "pages": "เปิดเว็บไซต์เทมเพลตในเว็บเบราว์เซอร์ของคุณ ดาวน์โหลดจากที่นั่นแล้วนำเข้าที่นี่"
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "เปิดเว็บไซต์เทมเพลตในเว็บเบราว์เซอร์ของคุณ ดาวน์โหลดเทมเพลตจากที่นั่น แล้วนำเข้าที่นี่",
     "Opens the printer settings of this computer": "เปิดการตั้งค่าเครื่องพิมพ์ของคอมพิวเตอร์เครื่องนี้",
     "Operations": "การดำเนินงาน",
     "Opposite corners cut": "ตัดมุมตรงข้าม",
@@ -3680,12 +3670,7 @@
     "Remove from Important": "เอาออกจากรายการสำคัญ",
     "Remove from compare": "นำออกจากการเปรียบเทียบ",
     "Remove from these cells": "เอาออกจากเซลล์เหล่านี้",
-    "Remove from your templates": {
-      "shared": "นำออกจากเทมเพลตของคุณ",
-      "products": {
-        "pages": "เอาออกจากเทมเพลตของคุณ"
-      }
-    },
+    "Remove from your templates": "นำออกจากเทมเพลตของคุณ",
     "Remove group": "เอากลุ่มออก",
     "Remove it": "เอาพื้นหลังออก",
     "Remove link": "เอาลิงก์ออก",
@@ -3703,12 +3688,7 @@
     "Remove the {name} field and its values from every record?": "เอาเขตข้อมูล {name} และค่าของเขตข้อมูลออกจากทุกระเบียนหรือไม่",
     "Remove the {name} field from {name2}? Its values are lost.": "เอาเขตข้อมูล {name} ออกจาก {name2} หรือไม่ ค่าในเขตข้อมูลจะสูญหาย",
     "Remove this file reference from Workspace? The original file will not be deleted.": "เอาการอ้างอิงไฟล์นี้ออกจาก Workspace หรือไม่ ไฟล์ต้นฉบับจะไม่ถูกลบ",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "นำเทมเพลตนี้ออกหรือไม่ ไฟล์ที่คุณดาวน์โหลดไว้จะไม่เปลี่ยนแปลง",
-      "products": {
-        "pages": "เอาเทมเพลตนี้ออกไหม ไฟล์ที่คุณดาวน์โหลดจะไม่เปลี่ยน"
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "นำเทมเพลตนี้ออกหรือไม่ ไฟล์ที่คุณดาวน์โหลดไว้จะไม่เปลี่ยนแปลง",
     "Remove what I rub": "เอาส่วนที่ฉันถูออก",
     "Remove “{name}” from this page?": "เอา “{name}” ออกจากหน้านี้หรือไม่",
     "Removed the group. Kept {count} section(s) and all their pages.": "เอากลุ่มออกแล้ว โดยเก็บส่วน {count} ส่วนและหน้าทั้งหมดไว้",
@@ -4475,12 +4455,7 @@
     "Templates": "เทมเพลต",
     "Templates are included free and work fully offline.": "มีเทมเพลตให้ฟรีและใช้งานออฟไลน์ได้เต็มรูปแบบ",
     "Templates with pictures…": "เทมเพลตพร้อมรูปภาพ…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "เทมเพลตที่คุณนำเข้าจะแสดงที่นี่ โดยจะเก็บไว้ในอุปกรณ์นี้และใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต",
-      "products": {
-        "pages": "เทมเพลตที่คุณนำเข้าจะแสดงที่นี่ โดยเก็บไว้บนอุปกรณ์นี้และใช้ได้โดยไม่ต้องมีอินเทอร์เน็ต"
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "เทมเพลตที่คุณนำเข้าจะแสดงที่นี่ โดยจะเก็บไว้ในอุปกรณ์นี้และใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต",
     "Ten things most homes need": "สิบสิ่งที่บ้านส่วนใหญ่ต้องมี",
     "Tent, kitchen and clothes": "เต็นท์ เครื่องครัว และเสื้อผ้า",
     "Test what people know. The form marks itself and shows the points at the end.": "ทดสอบความรู้ของผู้คน ฟอร์มตรวจให้คะแนนเองและแสดงคะแนนตอนท้าย",
@@ -5212,12 +5187,7 @@
     "Weekly timesheet": "ใบบันทึกเวลารายสัปดาห์",
     "Welcome, working hours and leave": "การต้อนรับ เวลาทำงาน และการลา",
     "Well done": "ทำได้ดีมาก",
-    "What Brightdesk changed": {
-      "shared": "สิ่งที่ Brightdesk เปลี่ยนแปลง",
-      "products": {
-        "pages": "สิ่งที่ Brightdesk เปลี่ยน"
-      }
-    },
+    "What Brightdesk changed": "สิ่งที่ Brightdesk เปลี่ยนแปลง",
     "What a fair price is": "ราคาที่เป็นธรรมคือเท่าไร",
     "What a new person has to do and who helps them.": "คนใหม่ต้องทำอะไรและใครช่วย",
     "What a new person has to do in the first month, and who helps them.": "คนใหม่ต้องทำอะไรในเดือนแรก และใครช่วย",
@@ -5258,12 +5228,7 @@
     "What it cost and what it is worth now": "ราคาที่ซื้อและมูลค่าปัจจุบัน",
     "What it is about": "เกี่ยวกับอะไร",
     "What it looks for is not in the list. Look for spelling, or spaces at the end.": "สิ่งที่หาไม่มีในรายการ ตรวจการสะกดหรือช่องว่างท้ายคำ",
-    "What may look different": {
-      "shared": "สิ่งที่อาจดูแตกต่างไป",
-      "products": {
-        "pages": "สิ่งที่อาจดูต่างไป"
-      }
-    },
+    "What may look different": "สิ่งที่อาจดูแตกต่างไป",
     "What may others change?": "ผู้อื่นเปลี่ยนอะไรได้บ้าง",
     "What needs attention stands out": "สิ่งที่ต้องใส่ใจเด่นชัด",
     "What needs to be delivered?": "ต้องส่งมอบอะไร",
@@ -5542,24 +5507,9 @@
     "Your recording is part of the presentation now": "สิ่งที่คุณบันทึกเป็นส่วนหนึ่งของงานนำเสนอแล้ว",
     "Your score for each habit": "คะแนนของแต่ละกิจวัตร",
     "Your story on a line of time": "เรื่องราวของคุณบนเส้นเวลา",
-    "Your template": {
-      "shared": "เทมเพลตของคุณ",
-      "products": {
-        "pages": "เทมเพลตของคุณเอง"
-      }
-    },
-    "Your templates": {
-      "shared": "เทมเพลตทั้งหมดของคุณ",
-      "products": {
-        "pages": "เทมเพลตของคุณ"
-      }
-    },
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "เทมเพลตของคุณจะเก็บไว้ในอุปกรณ์นี้และใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต",
-      "products": {
-        "pages": "เทมเพลตของคุณเก็บไว้บนอุปกรณ์นี้และใช้ได้โดยไม่ต้องมีอินเทอร์เน็ต"
-      }
-    },
+    "Your template": "เทมเพลตของคุณ",
+    "Your templates": "เทมเพลตทั้งหมดของคุณ",
+    "Your templates are kept on this device and work without the internet.": "เทมเพลตของคุณจะเก็บไว้ในอุปกรณ์นี้และใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต",
     "Your trip on one page: where you sleep, what you see and what to take along.": "ทริปของคุณในหน้าเดียว: พักที่ไหน ดูอะไร และนำอะไรไปด้วย",
     "Your video is saved": "บันทึกวิดีโอของคุณแล้ว",
     "Your words here": "ใส่คำของคุณที่นี่",

@@ -999,18 +999,8 @@
     "Check for updates": "اپ ڈیٹس تلاش کریں",
     "Check formulas": "فارمولے جانچیں",
     "Checkbox": "چیک باکس",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "امپورٹ کرتے وقت حفاظت کے لیے جانچا گیا، بشمول {scanner} کے ذریعے۔",
-      "products": {
-        "pages": "درآمد کے وقت حفاظت کی جانچ کی گئی، {scanner} سے بھی۔"
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "امپورٹ کرتے وقت حفاظت کے لیے جانچا گیا۔ اس کمپیوٹر پر کوئی وائرس اسکینر اسے مزید نہیں جانچ سکا۔",
-      "products": {
-        "pages": "درآمد کے وقت حفاظت کی جانچ کی گئی۔ اس کمپیوٹر پر کوئی وائرس اسکینر اس کی مزید جانچ نہ کر سکا۔"
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "امپورٹ کرتے وقت حفاظت کے لیے جانچا گیا، بشمول {scanner} کے ذریعے۔",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "امپورٹ کرتے وقت حفاظت کے لیے جانچا گیا۔ اس کمپیوٹر پر کوئی وائرس اسکینر اسے مزید نہیں جانچ سکا۔",
     "Checking for new fonts…": "نئے فونٹس کی جانچ ہو رہی ہے…",
     "Checking for updates…": "اپ ڈیٹس تلاش کی جا رہی ہیں…",
     "Checklist": "چیک لسٹ",
@@ -1874,12 +1864,7 @@
     "Find something in one list and give the matching item from another": "ایک فہرست میں کچھ ڈھونڈ کر دوسری سے اس کے مطابق چیز دیتا ہے",
     "Find something in the first column of a table": "ٹیبل کے پہلے کالم میں کچھ ڈھونڈتا ہے",
     "Find tags": "ٹیگز تلاش کریں",
-    "Find templates online": {
-      "shared": "آن لائن ٹیمپلیٹس تلاش کریں",
-      "products": {
-        "pages": "آن لائن سانچے تلاش کریں"
-      }
-    },
+    "Find templates online": "آن لائن ٹیمپلیٹس تلاش کریں",
     "Find the value that gives the answer you want": "وہ قدر تلاش کریں جو مطلوبہ جواب دے",
     "Find what some people could not see, read or use": "وہ چیزیں تلاش کریں جنہیں کچھ لوگ دیکھ، پڑھ یا استعمال نہ کر سکیں",
     "Find where this mistake starts": "معلوم کریں کہ یہ غلطی کہاں سے شروع ہوتی ہے",
@@ -2043,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "امتحان کی تیاری کریں: موضوعات، تاریخیں، مشکل حصے اور جن کی مشق ابھی باقی ہے۔",
     "Get something new ready and tell people about it": "کوئی نئی چیز تیار کریں اور لوگوں کو اس کے بارے میں بتائیں",
     "Get the data": "ڈیٹا حاصل کریں",
-    "Getting the preview ready…": {
-      "shared": "پیش منظر تیار کیا جا رہا ہے…",
-      "products": {
-        "pages": "پیش منظر تیار ہو رہا ہے…"
-      }
-    },
+    "Getting the preview ready…": "پیش منظر تیار کیا جا رہا ہے…",
     "Gift ideas": "تحائف کے خیالات",
     "Gifts": "تحائف",
     "Gifts by project and address labels": "منصوبے کے لحاظ سے عطیات اور پتے کے لیبل",
@@ -2262,22 +2242,12 @@
     "Images": "تصاویر",
     "Immersive Reader": "امرسو ریڈر",
     "Import": "درآمد کریں",
-    "Import a template…": {
-      "shared": "ٹیمپلیٹ امپورٹ کریں…",
-      "products": {
-        "pages": "سانچہ درآمد کریں…"
-      }
-    },
+    "Import a template…": "ٹیمپلیٹ امپورٹ کریں…",
     "Importance": "اہمیت",
     "Important": "اہم",
     "Important client or relationship notes": "کلائنٹ یا تعلقات سے متعلق اہم نوٹس",
     "Important numbers": "اہم نمبر",
-    "Imported from {file}": {
-      "shared": "{file} سے امپورٹ کیا گیا",
-      "products": {
-        "pages": "{file} سے درآمد شدہ"
-      }
-    },
+    "Imported from {file}": "{file} سے امپورٹ کیا گیا",
     "Imported {notebooks} notebook(s), {sections} section(s) and {pages} page(s). {files} attachment(s) saved locally.": "{notebooks} نوٹ بک، {sections} سیکشن اور {pages} صفحات درآمد ہوئے۔ {files} منسلکات اسی کمپیوٹر پر محفوظ ہو گئیں۔",
     "Importing notebook {index} of {total}: {name}": "نوٹ بک {index} از {total} درآمد ہو رہی ہے: {name}",
     "In 10 minutes": "10 منٹ میں",
@@ -3190,12 +3160,7 @@
     "Opening times and contact details": "کھلنے کے اوقات اور رابطے کی تفصیلات",
     "Opens": "کھلتا ہے",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "PowerPoint، LibreOffice اور Brightdesk Decks میں کھلتی ہے",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "آپ کے ویب براؤزر میں ٹیمپلیٹ ویب سائٹس کھولتا ہے۔ وہاں سے ایک ڈاؤن لوڈ کریں، پھر اسے یہاں امپورٹ کریں۔",
-      "products": {
-        "pages": "آپ کے ویب براؤزر میں سانچوں کی ویب سائٹس کھولتا ہے۔ وہاں سے ایک ڈاؤن لوڈ کریں، پھر اسے یہاں درآمد کریں۔"
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "آپ کے ویب براؤزر میں ٹیمپلیٹ ویب سائٹس کھولتا ہے۔ وہاں سے ایک ڈاؤن لوڈ کریں، پھر اسے یہاں امپورٹ کریں۔",
     "Opens the printer settings of this computer": "اس کمپیوٹر کی پرنٹر ترتیبات کھولتا ہے",
     "Operations": "آپریشنز",
     "Opposite corners cut": "مخالف کونے کٹے ہوئے",
@@ -3710,12 +3675,7 @@
     "Remove from Important": "اہم سے ہٹائیں",
     "Remove from compare": "موازنے سے ہٹائیں",
     "Remove from these cells": "ان خانوں سے ہٹائیں",
-    "Remove from your templates": {
-      "shared": "اپنے ٹیمپلیٹس سے ہٹائیں",
-      "products": {
-        "pages": "اپنے سانچوں سے ہٹائیں"
-      }
-    },
+    "Remove from your templates": "اپنے ٹیمپلیٹس سے ہٹائیں",
     "Remove group": "گروپ ہٹائیں",
     "Remove it": "اسے ہٹائیں",
     "Remove link": "لنک ہٹائیں",
@@ -3733,12 +3693,7 @@
     "Remove the {name} field and its values from every record?": "کیا ہر ریکارڈ سے {name} فیلڈ اور اس کی قدریں ہٹائیں؟",
     "Remove the {name} field from {name2}? Its values are lost.": "کیا {name2} سے {name} فیلڈ ہٹائیں؟ اس کی قدریں ضائع ہو جائیں گی۔",
     "Remove this file reference from Workspace? The original file will not be deleted.": "کیا Workspace سے اس فائل کا حوالہ ہٹائیں؟ اصل فائل حذف نہیں ہو گی۔",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "یہ ٹیمپلیٹ ہٹائیں؟ آپ کی ڈاؤن لوڈ کردہ فائل تبدیل نہیں ہوتی۔",
-      "products": {
-        "pages": "یہ سانچہ ہٹائیں؟ آپ کی ڈاؤن لوڈ کردہ فائل نہیں بدلے گی۔"
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "یہ ٹیمپلیٹ ہٹائیں؟ آپ کی ڈاؤن لوڈ کردہ فائل تبدیل نہیں ہوتی۔",
     "Remove what I rub": "جو میں رگڑوں وہ ہٹائیں",
     "Remove “{name}” from this page?": "کیا “{name}” کو اس صفحے سے ہٹائیں؟",
     "Removed the group. Kept {count} section(s) and all their pages.": "گروپ ہٹا دیا گیا۔ {count} سیکشن اور ان کے تمام صفحات برقرار ہیں۔",
@@ -4500,22 +4455,12 @@
     "Teeter": "ڈگمگانا",
     "Tell investors or customers your story in seven slides: the problem, your answer, the market, the plan and what you ask for.": "سرمایہ کاروں یا گاہکوں کو سات سلائیڈز میں اپنی کہانی سنائیں: مسئلہ، آپ کا حل، مارکیٹ، پلان اور آپ کی درخواست۔",
     "Tell newspapers and websites your news in the order they expect: headline, facts, a quote and who to call.": "اخبارات اور ویب سائٹس کو اپنی خبر ان کی متوقع ترتیب میں دیں: سرخی، حقائق، ایک اقتباس اور رابطہ کس سے کریں۔",
-    "Template imported": {
-      "shared": "ٹیمپلیٹ امپورٹ ہو گیا",
-      "products": {
-        "pages": "سانچہ درآمد ہو گیا"
-      }
-    },
+    "Template imported": "ٹیمپلیٹ امپورٹ ہو گیا",
     "Template saved. You find it under New plan.": "سانچہ محفوظ ہو گیا۔ یہ آپ کو نیا پلان کے تحت ملے گا۔",
     "Templates": "سانچے",
     "Templates are included free and work fully offline.": "سانچے مفت شامل ہیں اور مکمل طور پر آف لائن کام کرتے ہیں۔",
     "Templates with pictures…": "تصاویر والے سانچے…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "آپ کے امپورٹ کردہ ٹیمپلیٹس یہاں ظاہر ہوتے ہیں۔ یہ اسی ڈیوائس پر رکھے جاتے ہیں اور انٹرنیٹ کے بغیر کام کرتے ہیں۔",
-      "products": {
-        "pages": "آپ کے درآمد کردہ سانچے یہاں نظر آتے ہیں۔ وہ اس ڈیوائس پر رہتے ہیں اور انٹرنیٹ کے بغیر کام کرتے ہیں۔"
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "آپ کے امپورٹ کردہ ٹیمپلیٹس یہاں ظاہر ہوتے ہیں۔ یہ اسی ڈیوائس پر رکھے جاتے ہیں اور انٹرنیٹ کے بغیر کام کرتے ہیں۔",
     "Ten things most homes need": "دس چیزیں جن کی زیادہ تر گھروں کو ضرورت ہوتی ہے",
     "Tent, kitchen and clothes": "خیمہ، باورچی خانہ اور کپڑے",
     "Test what people know. The form marks itself and shows the points at the end.": "لوگوں کی معلومات پرکھیں۔ فارم خود نمبر لگاتا ہے اور آخر میں حاصل کردہ نمبر دکھاتا ہے۔",
@@ -4880,12 +4825,7 @@
     "This file is not a picture Brightdesk can open.": "یہ فائل ایسی تصویر نہیں جسے Brightdesk کھول سکے۔",
     "This file is over 50 MB.": "یہ فائل 50 MB سے بڑی ہے۔",
     "This file is too large for Pages to open. Your current document has not changed.": "یہ فائل اتنی بڑی ہے کہ Pages اسے نہیں کھول سکتا۔ آپ کی موجودہ دستاویز میں کوئی تبدیلی نہیں ہوئی۔",
-    "This file was not imported.": {
-      "shared": "یہ فائل امپورٹ نہیں ہوئی۔",
-      "products": {
-        "pages": "یہ فائل درآمد نہیں ہوئی۔"
-      }
-    },
+    "This file was not imported.": "یہ فائل امپورٹ نہیں ہوئی۔",
     "This formula did not find a match": "اس فارمولے کو کوئی مطابقت نہیں ملی",
     "This formula divides by nothing": "یہ فارمولا خالی یا صفر سے تقسیم کرتا ہے",
     "This formula got words where it needs a number": "اس فارمولے کو عدد کی جگہ الفاظ ملے",
@@ -5252,12 +5192,7 @@
     "Weekly timesheet": "ہفتہ وار ٹائم شیٹ",
     "Welcome, working hours and leave": "خوش آمدید، اوقاتِ کار اور چھٹی",
     "Well done": "شاباش",
-    "What Brightdesk changed": {
-      "shared": "Brightdesk نے کیا تبدیل کیا",
-      "products": {
-        "pages": "Brightdesk نے کیا بدلا"
-      }
-    },
+    "What Brightdesk changed": "Brightdesk نے کیا تبدیل کیا",
     "What a fair price is": "مناسب قیمت کیا ہے",
     "What a new person has to do and who helps them.": "نئے فرد کو کیا کرنا ہے اور کون ان کی مدد کرتا ہے۔",
     "What a new person has to do in the first month, and who helps them.": "نئے فرد کو پہلے مہینے میں کیا کرنا ہے، اور کون ان کی مدد کرتا ہے۔",
@@ -5298,12 +5233,7 @@
     "What it cost and what it is worth now": "اس کی لاگت کیا تھی اور اب مالیت کیا ہے",
     "What it is about": "یہ کس بارے میں ہے",
     "What it looks for is not in the list. Look for spelling, or spaces at the end.": "جو یہ ڈھونڈ رہا ہے وہ فہرست میں نہیں ہے۔ ہجے، یا آخر میں خالی جگہیں دیکھیں۔",
-    "What may look different": {
-      "shared": "جو مختلف دکھائی دے سکتا ہے",
-      "products": {
-        "pages": "کیا مختلف نظر آ سکتا ہے"
-      }
-    },
+    "What may look different": "جو مختلف دکھائی دے سکتا ہے",
     "What may others change?": "دوسرے کیا تبدیل کر سکتے ہیں؟",
     "What needs attention stands out": "توجہ طلب چیزیں نمایاں ہوتی ہیں",
     "What needs to be delivered?": "کیا چیز فراہم کرنی ہے؟",
@@ -5582,24 +5512,9 @@
     "Your recording is part of the presentation now": "آپ کی ریکارڈنگ اب پیشکش کا حصہ ہے",
     "Your score for each habit": "ہر عادت کا آپ کا اسکور",
     "Your story on a line of time": "آپ کی کہانی وقت کی لکیر پر",
-    "Your template": {
-      "shared": "آپ کا ٹیمپلیٹ",
-      "products": {
-        "pages": "آپ کا سانچہ"
-      }
-    },
-    "Your templates": {
-      "shared": "آپ کے ٹیمپلیٹس",
-      "products": {
-        "pages": "آپ کے سانچے"
-      }
-    },
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "آپ کے ٹیمپلیٹس اسی ڈیوائس پر رکھے جاتے ہیں اور انٹرنیٹ کے بغیر کام کرتے ہیں۔",
-      "products": {
-        "pages": "آپ کے سانچے اس ڈیوائس پر رہتے ہیں اور انٹرنیٹ کے بغیر کام کرتے ہیں۔"
-      }
-    },
+    "Your template": "آپ کا ٹیمپلیٹ",
+    "Your templates": "آپ کے ٹیمپلیٹس",
+    "Your templates are kept on this device and work without the internet.": "آپ کے ٹیمپلیٹس اسی ڈیوائس پر رکھے جاتے ہیں اور انٹرنیٹ کے بغیر کام کرتے ہیں۔",
     "Your trip on one page: where you sleep, what you see and what to take along.": "آپ کا سفر ایک صفحے پر: کہاں ٹھہریں گے، کیا دیکھیں گے اور کیا ساتھ لے جائیں گے۔",
     "Your video is saved": "آپ کی ویڈیو محفوظ ہو گئی",
     "Your words here": "آپ کے الفاظ یہاں",

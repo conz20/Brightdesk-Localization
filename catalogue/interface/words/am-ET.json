@@ -999,18 +999,8 @@
     "Check for updates": "ዝማኔዎችን ፈልግ",
     "Check formulas": "ቀመሮችን ፈትሽ",
     "Checkbox": "ምልክት ሳጥን",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "ሲመጣ ለደኅንነት ተፈትሿል፣ በ{scanner}ም ጭምር።",
-      "products": {
-        "pages": "ሲገባ ለደህንነት ተፈትሿል፣ በ{scanner} ጭምር።"
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "ሲመጣ ለደኅንነት ተፈትሿል። በዚህ ኮምፒውተር ላይ ያለ ምንም የቫይረስ መቃኛ በተጨማሪ ሊፈትሸው አልቻለም።",
-      "products": {
-        "pages": "ሲገባ ለደህንነት ተፈትሿል። በዚህ ኮምፒውተር ላይ ያለ ምንም የቫይረስ መፈተሻ ተጨማሪ ፍተሻ ማድረግ አልቻለም።"
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "ሲመጣ ለደኅንነት ተፈትሿል፣ በ{scanner}ም ጭምር።",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "ሲመጣ ለደኅንነት ተፈትሿል። በዚህ ኮምፒውተር ላይ ያለ ምንም የቫይረስ መቃኛ በተጨማሪ ሊፈትሸው አልቻለም።",
     "Checking for new fonts…": "አዲስ ቅርጸ ቁምፊዎችን በመፈለግ ላይ…",
     "Checking for updates…": "ዝማኔዎች እየተፈለጉ ነው…",
     "Checklist": "የማረጋገጫ ዝርዝር",
@@ -2019,7 +2009,7 @@
     "From this slide": "ከዚህ ስላይድ",
     "Full page slides": "ሙሉ ገጽ ስላይዶች",
     "Function library": "የተግባር ቤተ-መጻሕፍት",
-    "Functions": "ተግባራት",
+    "Functions": "ተግባሮች",
     "Fundraiser": "የገቢ ማሰባሰቢያ",
     "Funnel": "ፈነል",
     "Gallery": "ማዕከለ-ስዕላት",
@@ -2038,12 +2028,7 @@
     "Get ready for an exam: topics, dates, the hard parts and what you still have to practise.": "ለፈተና ይዘጋጁ፦ ርዕሶች፣ ቀናት፣ ከባድ ክፍሎች እና ገና መለማመድ ያለብዎት።",
     "Get something new ready and tell people about it": "አዲስ ነገር አዘጋጅቶ ለሰዎች ማሳወቅ",
     "Get the data": "ውሂቡን አምጣ",
-    "Getting the preview ready…": {
-      "shared": "ቅድመ እይታውን በማዘጋጀት ላይ…",
-      "products": {
-        "pages": "ቅድመ ዕይታው እየተዘጋጀ ነው…"
-      }
-    },
+    "Getting the preview ready…": "ቅድመ እይታውን በማዘጋጀት ላይ…",
     "Gift ideas": "የስጦታ ሐሳቦች",
     "Gifts": "ስጦታዎች",
     "Gifts by project and address labels": "ስጦታዎች በፕሮጀክት እና የአድራሻ መለያዎች",
@@ -2262,12 +2247,7 @@
     "Important": "አስፈላጊ",
     "Important client or relationship notes": "ስለ ደንበኛ ወይም ግንኙነት አስፈላጊ ማስታወሻዎች",
     "Important numbers": "አስፈላጊ ቁጥሮች",
-    "Imported from {file}": {
-      "shared": "ከ{file} የመጣ",
-      "products": {
-        "pages": "ከ{file} የገባ"
-      }
-    },
+    "Imported from {file}": "ከ{file} የመጣ",
     "Imported {notebooks} notebook(s), {sections} section(s) and {pages} page(s). {files} attachment(s) saved locally.": "{notebooks} ማስታወሻ ደብተር(ዎች)፣ {sections} ክፍል(ሎች) እና {pages} ገጽ(ጾች) መጥተዋል። {files} አባሪ(ዎች) በዚህ ኮምፒውተር ተቀምጠዋል።",
     "Importing notebook {index} of {total}: {name}": "ማስታወሻ ደብተር {index} ከ{total} እየመጣ ነው፦ {name}",
     "In 10 minutes": "በ10 ደቂቃ ውስጥ",
@@ -3180,12 +3160,7 @@
     "Opening times and contact details": "የሥራ ሰዓቶች እና የመገናኛ ዝርዝሮች",
     "Opens": "የሚከፈተው",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "በPowerPoint፣ LibreOffice እና Brightdesk Decks ይከፈታል",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "የአብነት ድረ ገጾችን በድር አሳሽዎ ውስጥ ይከፍታል። እዚያ አንዱን ያውርዱ፣ ከዚያ እዚህ ያስመጡት።",
-      "products": {
-        "pages": "የአብነት ድረ ገጾችን በድር አሳሽዎ ውስጥ ይከፍታል። እዚያ አንዱን ያውርዱ፣ ከዚያም እዚህ ያስመጡት።"
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "የአብነት ድረ ገጾችን በድር አሳሽዎ ውስጥ ይከፍታል። እዚያ አንዱን ያውርዱ፣ ከዚያ እዚህ ያስመጡት።",
     "Opens the printer settings of this computer": "የዚህን ኮምፒውተር የአታሚ ቅንብሮች ይከፍታል",
     "Operations": "የሥራ እንቅስቃሴዎች",
     "Opposite corners cut": "ተቃራኒ ማዕዘኖች የተቆረጡ",
@@ -3718,12 +3693,7 @@
     "Remove the {name} field and its values from every record?": "የ{name} መስክ እና እሴቶቹ ከእያንዳንዱ መዝገብ ይወገዱ?",
     "Remove the {name} field from {name2}? Its values are lost.": "የ{name} መስክ ከ{name2} ይወገድ? እሴቶቹ ይጠፋሉ።",
     "Remove this file reference from Workspace? The original file will not be deleted.": "ይህ የፋይል ማጣቀሻ ከWorkspace ይወገድ? የመጀመሪያው ፋይል አይሰረዝም።",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "ይህ አብነት ይወገድ? ያወረዱት ፋይል አይለወጥም።",
-      "products": {
-        "pages": "ይህ አብነት ይወገድ? ያወረዱት ፋይል አይቀየርም።"
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "ይህ አብነት ይወገድ? ያወረዱት ፋይል አይለወጥም።",
     "Remove what I rub": "የምፈገፍገውን አስወግድ",
     "Remove “{name}” from this page?": "“{name}” ከዚህ ገጽ ይወገድ?",
     "Removed the group. Kept {count} section(s) and all their pages.": "ቡድኑ ተወግዷል። {count} ክፍል(ሎች) እና ሁሉም ገጾቻቸው ቀርተዋል።",
@@ -4485,22 +4455,12 @@
     "Teeter": "አወዛውዝ",
     "Tell investors or customers your story in seven slides: the problem, your answer, the market, the plan and what you ask for.": "ታሪክዎን ለባለሀብቶች ወይም ለደንበኞች በሰባት ስላይዶች ይንገሩ፦ ችግሩን፣ መፍትሔዎን፣ ገበያውን፣ ዕቅዱን እና የሚጠይቁትን።",
     "Tell newspapers and websites your news in the order they expect: headline, facts, a quote and who to call.": "ዜናዎን ለጋዜጦችና ለድረ-ገጾች በሚጠብቁት ቅደም ተከተል ይንገሩ፦ ዋና አርዕስት፣ እውነታዎች፣ ጥቅስ እና የሚደወልለት ሰው።",
-    "Template imported": {
-      "shared": "አብነቱ መጥቷል",
-      "products": {
-        "pages": "አብነቱ ገብቷል"
-      }
-    },
+    "Template imported": "አብነቱ መጥቷል",
     "Template saved. You find it under New plan.": "አብነቱ ተቀምጧል። «አዲስ ዕቅድ» ሥር ያገኙታል።",
     "Templates": "አብነቶች",
     "Templates are included free and work fully offline.": "አብነቶች በነጻ የተካተቱ ናቸው፣ ሙሉ በሙሉ ከመስመር ውጭም ይሠራሉ።",
     "Templates with pictures…": "ሥዕል ያላቸው አብነቶች…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "የሚያስመጧቸው አብነቶች እዚህ ይታያሉ። በዚህ መሣሪያ ላይ ይቀመጣሉ እና ያለ በይነመረብ ይሠራሉ።",
-      "products": {
-        "pages": "የሚያስመጧቸው አብነቶች እዚህ ይታያሉ። በዚህ መሣሪያ ላይ ይቀመጣሉ፣ ያለ ኢንተርኔትም ይሠራሉ።"
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "የሚያስመጧቸው አብነቶች እዚህ ይታያሉ። በዚህ መሣሪያ ላይ ይቀመጣሉ እና ያለ በይነመረብ ይሠራሉ።",
     "Ten things most homes need": "አብዛኞቹ ቤቶች የሚያስፈልጓቸው አሥር ነገሮች",
     "Tent, kitchen and clothes": "ድንኳን፣ የወጥ ቤት ዕቃዎች እና ልብሶች",
     "Test what people know. The form marks itself and shows the points at the end.": "ሰዎች የሚያውቁትን ይፈትኑ። ቅጹ ራሱ ያርማል፣ በመጨረሻም ነጥቦቹን ያሳያል።",
@@ -4865,12 +4825,7 @@
     "This file is not a picture Brightdesk can open.": "ይህ ፋይል Brightdesk ሊከፍተው የሚችል ሥዕል አይደለም።",
     "This file is over 50 MB.": "ይህ ፋይል ከ50 MB በላይ ነው።",
     "This file is too large for Pages to open. Your current document has not changed.": "ይህ ፋይል Pages ለመክፈት እጅግ ትልቅ ነው። የአሁኑ ሰነድዎ አልተቀየረም።",
-    "This file was not imported.": {
-      "shared": "ይህ ፋይል አልመጣም።",
-      "products": {
-        "pages": "ይህ ፋይል አልገባም።"
-      }
-    },
+    "This file was not imported.": "ይህ ፋይል አልመጣም።",
     "This formula did not find a match": "ይህ ቀመር የሚዛመድ አላገኘም",
     "This formula divides by nothing": "ይህ ቀመር በባዶ ወይም በዜሮ ያካፍላል",
     "This formula got words where it needs a number": "ይህ ቀመር ቁጥር በሚያስፈልገው ቦታ ቃላት አግኝቷል",
@@ -5559,12 +5514,7 @@
     "Your story on a line of time": "ታሪክዎ በጊዜ መስመር ላይ",
     "Your template": "የእርስዎ አብነት",
     "Your templates": "የእርስዎ አብነቶች",
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "አብነቶችዎ በዚህ መሣሪያ ላይ ይቀመጣሉ እና ያለ በይነመረብ ይሠራሉ።",
-      "products": {
-        "pages": "አብነቶችዎ በዚህ መሣሪያ ላይ ይቀመጣሉ፣ ያለ ኢንተርኔትም ይሠራሉ።"
-      }
-    },
+    "Your templates are kept on this device and work without the internet.": "አብነቶችዎ በዚህ መሣሪያ ላይ ይቀመጣሉ እና ያለ በይነመረብ ይሠራሉ።",
     "Your trip on one page: where you sleep, what you see and what to take along.": "ጉዞዎ በአንድ ገጽ፦ የት እንደሚያድሩ፣ ምን እንደሚያዩ እና ምን ይዘው እንደሚሄዱ።",
     "Your video is saved": "ቪዲዮዎ ተቀምጧል",
     "Your words here": "ቃላትዎ እዚህ",

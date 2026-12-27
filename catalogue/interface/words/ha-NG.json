@@ -999,18 +999,8 @@
     "Check for updates": "Duba sabuntawa",
     "Check formulas": "Duba dabarun lissafi",
     "Checkbox": "Akwatin alama",
-    "Checked for safety when it was imported, including by {scanner}.": {
-      "shared": "An duba lafiyarsa lokacin da aka shigo da shi, har da ta {scanner}.",
-      "products": {
-        "pages": "An duba lafiyarsa lokacin shigowa, har da {scanner}."
-      }
-    },
-    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": {
-      "shared": "An duba lafiyarsa lokacin da aka shigo da shi. Babu wani mai binciken ƙwayar cuta a wannan kwamfuta da ya iya duba shi shi ma.",
-      "products": {
-        "pages": "An duba lafiyarsa lokacin shigowa. Babu na'urar duba ƙwayar cuta a wannan kwamfuta da ta iya ƙara duba shi."
-      }
-    },
+    "Checked for safety when it was imported, including by {scanner}.": "An duba lafiyarsa lokacin da aka shigo da shi, har da ta {scanner}.",
+    "Checked for safety when it was imported. No virus scanner on this computer could check it as well.": "An duba lafiyarsa lokacin da aka shigo da shi. Babu wani mai binciken ƙwayar cuta a wannan kwamfuta da ya iya duba shi shi ma.",
     "Checking for new fonts…": "Ana bincika sababbin font…",
     "Checking for updates…": "Ana duba sabuntawa…",
     "Checklist": "Jerin dubawa",
@@ -3170,12 +3160,7 @@
     "Opening times and contact details": "Lokutan buɗewa da bayanan tuntuɓa",
     "Opens": "Yana buɗewa",
     "Opens in PowerPoint, LibreOffice and Brightdesk Decks": "Yana buɗewa a PowerPoint, LibreOffice da Brightdesk Decks",
-    "Opens template websites in your web browser. Download one there, then import it here.": {
-      "shared": "Yana buɗe gidajen yanar gizo na samfura a burauzarku. Sauke ɗaya a can, sannan ku shigo da shi nan.",
-      "products": {
-        "pages": "Yana buɗe shafukan samfura a burauzarka. Sauke ɗaya a can, sannan ka shigo da shi nan."
-      }
-    },
+    "Opens template websites in your web browser. Download one there, then import it here.": "Yana buɗe gidajen yanar gizo na samfura a burauzarku. Sauke ɗaya a can, sannan ku shigo da shi nan.",
     "Opens the printer settings of this computer": "Yana buɗe saitunan firintar wannan kwamfuta",
     "Operations": "Gudanar da ayyuka",
     "Opposite corners cut": "An yanke kusurwoyi masu fuskantar juna",
@@ -3695,12 +3680,7 @@
     "Remove from Important": "Cire daga Muhimmai",
     "Remove from compare": "Cire daga kwatanta",
     "Remove from these cells": "Cire daga waɗannan sel",
-    "Remove from your templates": {
-      "shared": "Cire daga samfuranku",
-      "products": {
-        "pages": "Cire daga samfuranka"
-      }
-    },
+    "Remove from your templates": "Cire daga samfuranku",
     "Remove group": "Cire rukuni",
     "Remove it": "Cire bangon",
     "Remove link": "Cire mahaɗi",
@@ -3718,12 +3698,7 @@
     "Remove the {name} field and its values from every record?": "A cire filin {name} da ƙimominsa daga kowane rikodi?",
     "Remove the {name} field from {name2}? Its values are lost.": "A cire filin {name} daga {name2}? Ƙimominsa za su ɓace.",
     "Remove this file reference from Workspace? The original file will not be deleted.": "A cire wannan mahaɗin fayil daga Workspace? Ba za a goge ainihin fayil ɗin ba.",
-    "Remove this template? The file you downloaded is not changed.": {
-      "shared": "A cire wannan samfuri? Fayil ɗin da kuka sauke ba zai canza ba.",
-      "products": {
-        "pages": "A cire wannan samfuri? Fayil ɗin da ka sauke ba zai canja ba."
-      }
-    },
+    "Remove this template? The file you downloaded is not changed.": "A cire wannan samfuri? Fayil ɗin da kuka sauke ba zai canza ba.",
     "Remove what I rub": "Cire abin da nake gogawa",
     "Remove “{name}” from this page?": "A cire “{name}” daga wannan shafi?",
     "Removed the group. Kept {count} section(s) and all their pages.": "An cire rukunin. An adana sashe {count} da duk shafukansu.",
@@ -4162,7 +4137,7 @@
     "Slicer added. Hold Ctrl to choose more than one button.": "An ƙara mai yanka bayanai. Riƙe Ctrl don zaɓar maɓalli fiye da ɗaya.",
     "Slicer changed": "An canza mai yanka bayanai",
     "Slicer taken away. The filter stays.": "An cire mai yanka bayanai. Matatar tana nan.",
-    "Slide": "Silaid",
+    "Slide": "Silayid",
     "Slide Show": "Nunin Silayid",
     "Slide Zoom": "Zuƙowar Silayid",
     "Slide Zoom added. Click it in the show to go in": "An ƙara zuƙowar silaid. Danna shi a nunin domin shiga",
@@ -4485,22 +4460,12 @@
     "Teeter": "Tangaɗi",
     "Tell investors or customers your story in seven slides: the problem, your answer, the market, the plan and what you ask for.": "Faɗa wa masu zuba jari ko abokan ciniki labarinka a silayid bakwai: matsalar, mafitarka, kasuwar, tsarin da abin da kake nema.",
     "Tell newspapers and websites your news in the order they expect: headline, facts, a quote and who to call.": "Faɗa wa jaridu da shafukan yanar gizo labarinka a jerin da suke tsammani: kanun labari, hujjoji, ƙauli da wanda za a kira.",
-    "Template imported": {
-      "shared": "An shigo da samfuri",
-      "products": {
-        "pages": "An shigo da samfurin"
-      }
-    },
+    "Template imported": "An shigo da samfuri",
     "Template saved. You find it under New plan.": "An adana samfurin. Za ka same shi a ƙarƙashin Sabon tsari.",
     "Templates": "Samfura",
     "Templates are included free and work fully offline.": "Samfuran suna zuwa kyauta kuma suna aiki gaba ɗaya ba tare da intanet ba.",
     "Templates with pictures…": "Samfura masu hotuna…",
-    "Templates you import appear here. They are kept on this device and work without the internet.": {
-      "shared": "Samfuran da kuka shigo da su suna bayyana a nan. Ana ajiye su a wannan na'ura kuma suna aiki ba tare da intanet ba.",
-      "products": {
-        "pages": "Samfuran da ka shigo da su suna bayyana a nan. Suna zama a wannan na'ura kuma suna aiki ba tare da intanet ba."
-      }
-    },
+    "Templates you import appear here. They are kept on this device and work without the internet.": "Samfuran da kuka shigo da su suna bayyana a nan. Ana ajiye su a wannan na'ura kuma suna aiki ba tare da intanet ba.",
     "Ten things most homes need": "Abubuwa goma da yawancin gidaje suke buƙata",
     "Tent, kitchen and clothes": "Tanti, kayan girki da tufafi",
     "Test what people know. The form marks itself and shows the points at the end.": "Gwada abin da mutane suka sani. Fom ɗin yana ba da maki da kansa kuma yana nuna su a ƙarshe.",
@@ -5232,12 +5197,7 @@
     "Weekly timesheet": "Takardar lokacin aiki ta mako",
     "Welcome, working hours and leave": "Maraba, lokutan aiki da hutu",
     "Well done": "An yi kyau",
-    "What Brightdesk changed": {
-      "shared": "Abin da Brightdesk ya canza",
-      "products": {
-        "pages": "Abin da Brightdesk ya canja"
-      }
-    },
+    "What Brightdesk changed": "Abin da Brightdesk ya canza",
     "What a fair price is": "Menene farashi mai adalci",
     "What a new person has to do and who helps them.": "Abin da sabon mutum zai yi da wanda zai taimaka masa.",
     "What a new person has to do in the first month, and who helps them.": "Abin da sabon mutum zai yi a watan farko, da wanda zai taimaka masa.",
@@ -5557,24 +5517,9 @@
     "Your recording is part of the presentation now": "Naɗarka yanzu wani ɓangare ne na gabatarwar",
     "Your score for each habit": "Makinka ga kowace ɗabi'a",
     "Your story on a line of time": "Labarinka a kan layin lokaci",
-    "Your template": {
-      "shared": "Samfurinku",
-      "products": {
-        "pages": "Samfurinka"
-      }
-    },
-    "Your templates": {
-      "shared": "Samfuranku",
-      "products": {
-        "pages": "Samfuranka"
-      }
-    },
-    "Your templates are kept on this device and work without the internet.": {
-      "shared": "Ana ajiye samfuranku a wannan na'ura kuma suna aiki ba tare da intanet ba.",
-      "products": {
-        "pages": "Samfuranka suna zama a wannan na'ura kuma suna aiki ba tare da intanet ba."
-      }
-    },
+    "Your template": "Samfurinku",
+    "Your templates": "Samfuranku",
+    "Your templates are kept on this device and work without the internet.": "Ana ajiye samfuranku a wannan na'ura kuma suna aiki ba tare da intanet ba.",
     "Your trip on one page: where you sleep, what you see and what to take along.": "Tafiyarka a shafi ɗaya: inda za ka kwana, abin da za ka gani da abin da za ka tafi da shi.",
     "Your video is saved": "An adana bidiyonka",
     "Your words here": "Kalmominka a nan",
