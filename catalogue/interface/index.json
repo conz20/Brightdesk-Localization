@@ -369,7 +369,7 @@
   ],
   "products": {
     "suite": {
-      "revision": "bc06c83cb8988966aa025df91abdecab61f0a2ac",
+      "revision": "96516cb6f4b3549ca9a2209fce5bcfceae867311",
       "keys": [
         {
           "locales": [
@@ -1039,7 +1039,7 @@
       "windowWords": []
     },
     "pages": {
-      "revision": "ed0359f219db6fd4a9aca3e7effeff8876f1a580",
+      "revision": "a92d8e3b1d24fba1f56e2b4d5ee437501b5b58ec",
       "keys": [
         {
           "locales": [
@@ -1846,6 +1846,8 @@
             "Version {name}. Free and independent. Your documents stay on this device.",
             "Drag to change the two halves. Double-click to close the lower one",
             "Stop dictating",
+            "Stays on this computer",
+            "Dictation language",
             "List every source you cited",
             "Drag to change the size",
             "Crop the picture",
@@ -2795,7 +2797,7 @@
       ]
     },
     "sheets": {
-      "revision": "28ab0361bf0ad9da022223efe453a06a52f6aa72",
+      "revision": "79ddd4426ed044f3380f3467a17c9690ae767ad4",
       "keys": [
         {
           "locales": [
@@ -5125,7 +5127,7 @@
       ]
     },
     "decks": {
-      "revision": "4e8beb8be7fa4173a989309c6280f85f8d7eb3a8",
+      "revision": "99c360ac60df2a28bbc89e8df975447a8d94ea92",
       "keys": [
         {
           "locales": [
@@ -7303,7 +7305,7 @@
       ]
     },
     "notes": {
-      "revision": "334bc75e9e27bb083a8edfd8a3562e354777ecae",
+      "revision": "236d26eddfde3ae97e56729faff3ade5098aea5d",
       "keys": [
         {
           "locales": [
@@ -9215,13 +9217,20 @@
             "Show the whole width",
             "Not taking jobs",
             "Sent, but the printer is paused. It prints when the printer starts again.",
-            "Sent, but the printer is offline. It prints when the printer is back."
+            "Sent, but the printer is offline. It prints when the printer is back.",
+            "Pinned pages",
+            "Pin page",
+            "Unpin page",
+            "Page pinned",
+            "Page unpinned",
+            "The page could not be pinned.",
+            "Showing the {count} most recently pinned pages."
           ]
         }
       ]
     },
     "database": {
-      "revision": "aa3385c847f39d24b92092f651bfcbf72ff1c6b9",
+      "revision": "4e26f9e4272dec72b23f8bf73cc23535f99722a7",
       "keys": [
         {
           "locales": [
@@ -10546,7 +10555,7 @@
       ]
     },
     "forms": {
-      "revision": "347ef77c405bb0a592e28d1c22faa923eb9562ed",
+      "revision": "5070c2de92d80dae2679de8c68999340a6cd2ff8",
       "keys": [
         {
           "locales": [
@@ -11723,7 +11732,7 @@
       ]
     },
     "lists": {
-      "revision": "c7b63666a605c16212350b7b65bd1b94cf0dbfb7",
+      "revision": "28202fbc5d79a31dc0ea190a36ff092955552c2d",
       "keys": [
         {
           "locales": [
@@ -12706,7 +12715,7 @@
       ]
     },
     "planner": {
-      "revision": "27fc917793b3a97d9178d589fbe3290eb366fb6f",
+      "revision": "c54424345d0d2c073b06b2a1d32f93b87a302a82",
       "keys": [
         {
           "locales": [
@@ -13698,7 +13707,7 @@
       ]
     },
     "to-do": {
-      "revision": "553307005c204e041a688c14e914f645b67ed397",
+      "revision": "678b7bfbf9309a3b9535faed6ce3f9945b685e17",
       "keys": [
         {
           "locales": [
@@ -14725,7 +14734,7 @@
       ]
     },
     "workspace": {
-      "revision": "4869728c5170f320dec6393bbc4a16faba2a3080",
+      "revision": "e9d9cf44274416ad879512279c22b73090e2b9d5",
       "keys": [
         {
           "locales": [
