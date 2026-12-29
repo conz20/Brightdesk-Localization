@@ -241,15 +241,20 @@
         "suite": "Choose the language of the Suite. Choose a separate proofing language for spelling in your documents."
       }
     },
+    "language.dictationUnavailable": "Dictation in {name} is not available offline yet. Dictation still types English.",
     "language.displayDescription": "Changes the language used for Brightdesk menus, buttons and tools. Changes apply straight away.",
     "language.displayTitle": "Display language",
     "language.eyebrow": "BRIGHTDESK LANGUAGE CENTRE",
+    "language.followComputer": "Use this computer’s language",
+    "language.followComputerHelp": "Menus, spelling, dictation and the typing font are set from this computer’s language and region. Change any of them and your choice is kept.",
+    "language.fontSuggestion": "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.",
     "language.import": "Import language pack",
     "language.importFailed": "Could not import that language pack.",
     "language.importHelp": "You can also install a Brightdesk .bdlang language-pack file from your computer.",
     "language.install": "Install",
     "language.installed": "Installed",
     "language.installedTitle": "Installed language packs",
+    "language.menuFallback": "Menus are shown in English because there is no translation for {name} yet.",
     "language.packImported": "Language pack imported.",
     "language.packInstalled": {
       "shared": "Language pack installed.",
@@ -274,6 +279,9 @@
     "language.selectDisplay": "Choose display language",
     "language.selectProofing": "Choose proofing language",
     "language.title": "Language settings",
+    "language.typingFontDescription": "The font for new text you type. Fonts already on this computer are listed. Other free fonts can be downloaded from the font list when you choose them.",
+    "language.typingFontTitle": "Typing font",
+    "language.typingFontUsual": "Brightdesk’s usual font",
     "manager.chooseDesc": {
       "shared": "Select the tools you want in your workspace. You can change this selection later.",
       "products": {

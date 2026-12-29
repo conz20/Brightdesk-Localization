@@ -369,7 +369,7 @@
   ],
   "products": {
     "suite": {
-      "revision": "96516cb6f4b3549ca9a2209fce5bcfceae867311",
+      "revision": "9933ab0c8e4a418c727ff7b5ed9f8267d1183c1f",
       "keys": [
         {
           "locales": [
@@ -1039,7 +1039,7 @@
       "windowWords": []
     },
     "pages": {
-      "revision": "a92d8e3b1d24fba1f56e2b4d5ee437501b5b58ec",
+      "revision": "5a6bf47cd52e0b4f524dbb4b10abe70d9490c0be",
       "keys": [
         {
           "locales": [
@@ -2791,13 +2791,37 @@
             "Remove from your templates",
             "Your templates are kept on this device and work without the internet.",
             "Your template",
-            "Remove this template? The file you downloaded is not changed."
+            "Remove this template? The file you downloaded is not changed.",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file."
           ]
         }
       ]
     },
     "sheets": {
-      "revision": "79ddd4426ed044f3380f3467a17c9690ae767ad4",
+      "revision": "354465150c23462b8f961e0005b3652559f3c442",
       "keys": [
         {
           "locales": [
@@ -5121,13 +5145,37 @@
             "{count} cells changed.",
             "Turn filters off",
             "Stays on this computer",
-            "Dictation language"
+            "Dictation language",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file."
           ]
         }
       ]
     },
     "decks": {
-      "revision": "99c360ac60df2a28bbc89e8df975447a8d94ea92",
+      "revision": "dd882a71280bac617a886571e944fa66774a9363",
       "keys": [
         {
           "locales": [
@@ -5249,7 +5297,15 @@
             "apps.notesDescription",
             "language.allInstalled",
             "common.zoomIn",
-            "common.zoomOut"
+            "common.zoomOut",
+            "language.typingFontTitle",
+            "language.typingFontDescription",
+            "language.typingFontUsual",
+            "language.followComputer",
+            "language.followComputerHelp",
+            "language.menuFallback",
+            "language.dictationUnavailable",
+            "language.fontSuggestion"
           ]
         },
         {
@@ -5430,7 +5486,15 @@
             "slides.slideEditor",
             "slides.speakerNotes",
             "slides.speakerNotesPlaceholder",
-            "slides.speakerNotesHint"
+            "slides.speakerNotesHint",
+            "language.typingFontTitle",
+            "language.typingFontDescription",
+            "language.typingFontUsual",
+            "language.followComputer",
+            "language.followComputerHelp",
+            "language.menuFallback",
+            "language.dictationUnavailable",
+            "language.fontSuggestion"
           ]
         },
         {
@@ -5615,7 +5679,15 @@
             "slides.slideEditor",
             "slides.speakerNotes",
             "slides.speakerNotesPlaceholder",
-            "slides.speakerNotesHint"
+            "slides.speakerNotesHint",
+            "language.typingFontTitle",
+            "language.typingFontDescription",
+            "language.typingFontUsual",
+            "language.followComputer",
+            "language.followComputerHelp",
+            "language.menuFallback",
+            "language.dictationUnavailable",
+            "language.fontSuggestion"
           ]
         }
       ],
@@ -7299,13 +7371,45 @@
             "Untitled section",
             "Default section",
             "Stays on this computer",
-            "Dictation language"
+            "Dictation language",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file.",
+            "Typing font",
+            "The font for new text you type. Fonts already on this computer are listed. Other free fonts can be downloaded from the font list when you choose them.",
+            "Brightdesk’s usual font",
+            "Use this computer’s language",
+            "Menus, spelling, dictation and the typing font are set from this computer’s language and region. Change any of them and your choice is kept.",
+            "Menus are shown in English because there is no translation for {name} yet.",
+            "Dictation in {name} is not available offline yet. Dictation still types English.",
+            "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it."
           ]
         }
       ]
     },
     "notes": {
-      "revision": "236d26eddfde3ae97e56729faff3ade5098aea5d",
+      "revision": "91561a800c8742c3c9ca5da1815a35cf8bdbac65",
       "keys": [
         {
           "locales": [
@@ -9043,6 +9147,8 @@
             "Category",
             "Save a PDF, then open your email program so you can attach it",
             "Stop dictating",
+            "Stays on this computer",
+            "Dictation language",
             "Save PDF",
             "Copies:",
             "Makes a file you can keep or send",
@@ -9224,13 +9330,37 @@
             "Page pinned",
             "Page unpinned",
             "The page could not be pinned.",
-            "Showing the {count} most recently pinned pages."
+            "Showing the {count} most recently pinned pages.",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file."
           ]
         }
       ]
     },
     "database": {
-      "revision": "4e26f9e4272dec72b23f8bf73cc23535f99722a7",
+      "revision": "84102b1d42ce7186f89c209966bbfe7eccfda433",
       "keys": [
         {
           "locales": [
@@ -10549,13 +10679,37 @@
             "Your template",
             "Remove this template? The file you downloaded is not changed.",
             "Stays on this computer",
-            "Dictation language"
+            "Dictation language",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file."
           ]
         }
       ]
     },
     "forms": {
-      "revision": "5070c2de92d80dae2679de8c68999340a6cd2ff8",
+      "revision": "3bd935652806b6e9c3ca815b2a4d5aa6f7634ff1",
       "keys": [
         {
           "locales": [
@@ -10677,7 +10831,15 @@
             "apps.notesDescription",
             "language.allInstalled",
             "common.zoomIn",
-            "common.zoomOut"
+            "common.zoomOut",
+            "language.typingFontTitle",
+            "language.typingFontDescription",
+            "language.typingFontUsual",
+            "language.followComputer",
+            "language.followComputerHelp",
+            "language.menuFallback",
+            "language.dictationUnavailable",
+            "language.fontSuggestion"
           ]
         },
         {
@@ -10844,7 +11006,15 @@
             "language.allInstalled",
             "common.words",
             "common.zoomIn",
-            "common.zoomOut"
+            "common.zoomOut",
+            "language.typingFontTitle",
+            "language.typingFontDescription",
+            "language.typingFontUsual",
+            "language.followComputer",
+            "language.followComputerHelp",
+            "language.menuFallback",
+            "language.dictationUnavailable",
+            "language.fontSuggestion"
           ]
         },
         {
@@ -11015,7 +11185,15 @@
             "apps.lists",
             "apps.planner",
             "apps.todo",
-            "apps.loop"
+            "apps.loop",
+            "language.typingFontTitle",
+            "language.typingFontDescription",
+            "language.typingFontUsual",
+            "language.followComputer",
+            "language.followComputerHelp",
+            "language.menuFallback",
+            "language.dictationUnavailable",
+            "language.fontSuggestion"
           ]
         }
       ],
@@ -11726,13 +11904,45 @@
             "Remove from your templates",
             "Your templates are kept on this device and work without the internet.",
             "Your template",
-            "Remove this template? The file you downloaded is not changed."
+            "Remove this template? The file you downloaded is not changed.",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file.",
+            "Typing font",
+            "The font for new text you type. Fonts already on this computer are listed. Other free fonts can be downloaded from the font list when you choose them.",
+            "Brightdesk’s usual font",
+            "Use this computer’s language",
+            "Menus, spelling, dictation and the typing font are set from this computer’s language and region. Change any of them and your choice is kept.",
+            "Menus are shown in English because there is no translation for {name} yet.",
+            "Dictation in {name} is not available offline yet. Dictation still types English.",
+            "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it."
           ]
         }
       ]
     },
     "lists": {
-      "revision": "28202fbc5d79a31dc0ea190a36ff092955552c2d",
+      "revision": "c7e3c0066fd86c059684ebea4efed258c6690067",
       "keys": [
         {
           "locales": [
@@ -11854,7 +12064,15 @@
             "apps.notesDescription",
             "language.allInstalled",
             "common.zoomIn",
-            "common.zoomOut"
+            "common.zoomOut",
+            "language.typingFontTitle",
+            "language.typingFontDescription",
+            "language.typingFontUsual",
+            "language.followComputer",
+            "language.followComputerHelp",
+            "language.menuFallback",
+            "language.dictationUnavailable",
+            "language.fontSuggestion"
           ]
         },
         {
@@ -12025,7 +12243,15 @@
             "language.allInstalled",
             "common.words",
             "common.zoomIn",
-            "common.zoomOut"
+            "common.zoomOut",
+            "language.typingFontTitle",
+            "language.typingFontDescription",
+            "language.typingFontUsual",
+            "language.followComputer",
+            "language.followComputerHelp",
+            "language.menuFallback",
+            "language.dictationUnavailable",
+            "language.fontSuggestion"
           ]
         }
       ],
@@ -12709,13 +12935,45 @@
             "Your template",
             "Remove this template? The file you downloaded is not changed.",
             "Stays on this computer",
-            "Dictation language"
+            "Dictation language",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file.",
+            "Typing font",
+            "The font for new text you type. Fonts already on this computer are listed. Other free fonts can be downloaded from the font list when you choose them.",
+            "Brightdesk’s usual font",
+            "Use this computer’s language",
+            "Menus, spelling, dictation and the typing font are set from this computer’s language and region. Change any of them and your choice is kept.",
+            "Menus are shown in English because there is no translation for {name} yet.",
+            "Dictation in {name} is not available offline yet. Dictation still types English.",
+            "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it."
           ]
         }
       ]
     },
     "planner": {
-      "revision": "c54424345d0d2c073b06b2a1d32f93b87a302a82",
+      "revision": "2e158a42ca9f21d4e18cd670541cbc0c69f986ee",
       "keys": [
         {
           "locales": [
@@ -13701,13 +13959,37 @@
             "Your template",
             "Remove this template? The file you downloaded is not changed.",
             "Stays on this computer",
-            "Dictation language"
+            "Dictation language",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file."
           ]
         }
       ]
     },
     "to-do": {
-      "revision": "678b7bfbf9309a3b9535faed6ce3f9945b685e17",
+      "revision": "7da914d8a9b52587d93d8fb934bdbfe6f42e703a",
       "keys": [
         {
           "locales": [
@@ -14728,13 +15010,37 @@
             "Your template",
             "Remove this template? The file you downloaded is not changed.",
             "Stays on this computer",
-            "Dictation language"
+            "Dictation language",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file."
           ]
         }
       ]
     },
     "workspace": {
-      "revision": "e9d9cf44274416ad879512279c22b73090e2b9d5",
+      "revision": "47cae5e771f3ac0628fbbc883cb4974bd5959933",
       "keys": [
         {
           "locales": [
@@ -15905,7 +16211,31 @@
             "Remove from your templates",
             "Your templates are kept on this device and work without the internet.",
             "Your template",
-            "Remove this template? The file you downloaded is not changed."
+            "Remove this template? The file you downloaded is not changed.",
+            "A part inside the file has no name.",
+            "A part inside the file tries to reach outside the file.",
+            "A part inside the file unpacks to far more than its size, which is how harmful files hide.",
+            "ActiveX controls were removed. Brightdesk never runs them.",
+            "Choose a file to import.",
+            "Links that would fetch something from the internet or another computer were removed. Ordinary web links stay.",
+            "Macros were removed. Brightdesk never runs macros.",
+            "Objects from other programs were removed, because they can carry programs.",
+            "Template file turned into an ordinary file Brightdesk can open as a starting point.",
+            "The file has a program hidden inside it.",
+            "The file holds far more parts than an Office file needs.",
+            "The file is damaged or incomplete.",
+            "The file is empty.",
+            "The file is over the 50 MB limit.",
+            "The file unpacks to more than 200 MB.",
+            "The file uses XML features that Office files never need and harmful files do.",
+            "The sizes inside the file could not be read.",
+            "This file is locked with a password or saved in an old format. Open it in its own program, remove the password and save it again, then import it.",
+            "This template could not be found.",
+            "The part {name} is too large to check.",
+            "This file is not really a {name1} file, even though its name ends in .{name2}.",
+            "This file is not really a .{name} file.",
+            "{name} found something harmful in this file, so it was not imported.",
+            "This kind of file cannot be a template here. Choose a {name} file."
           ]
         }
       ]
