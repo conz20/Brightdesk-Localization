@@ -221,4 +221,4 @@ No translation-language or localisation-runtime support claim should be made unt
 
 ## Development toolchain
 
-Brightdesk Localization uses Node.js **26.14.0 LTS** for validation, dictionary-candidate generation and GitHub-hosted CI. This is a developer/build requirement only. Customers receive signed Brightdesk language resources through the approved Brightdesk delivery path, not through this repository's developer environment.
+Brightdesk Localization uses Node.js **26.15.1 LTS** for validation, dictionary-candidate generation and GitHub-hosted CI. This is a developer/build requirement only. Customers receive signed Brightdesk language resources through the approved Brightdesk delivery path, not through this repository's developer environment.
