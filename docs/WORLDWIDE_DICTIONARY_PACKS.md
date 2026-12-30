@@ -120,7 +120,7 @@ The current 92-entry catalogue is the starting baseline, not a claim to cover ev
 
 ## Validation
 
-Use Node.js **26.14.0**:
+Use Node.js **26.15.1**:
 
 - **npm run check:catalogue** validates the pinned source catalogue and the full 92-entry availability index.
 - **npm test** validates unique IDs/locales, pinned source revisions, official-only distribution, licence alignment and the rule that unverified packs cannot be downloaded.
