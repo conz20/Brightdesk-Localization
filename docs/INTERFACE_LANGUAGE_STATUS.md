@@ -15,58 +15,58 @@ The automatic checks prove that nothing is missing, empty or damaged compared wi
 
 | Language | Code | Menu entries | Window words | Same as English | Review |
 | --- | --- | ---: | ---: | ---: | --- |
-| Amharic | am-ET | 161 | 5531 | 7 | Needs review |
-| Arabic | ar-SA | 161 | 5531 | 3 | Needs review |
-| Bengali | bn-BD | 161 | 5531 | 4 | Needs review |
-| Czech | cs-CZ | 161 | 5531 | 24 | Needs review |
-| Danish | da-DK | 161 | 5531 | 80 | Needs review |
-| German (Germany) | de-DE | 495 | 5531 | 68 | Needs review |
-| Greek | el-GR | 161 | 5531 | 9 | Needs review |
+| Amharic | am-ET | 161 | 5578 | 7 | Needs review |
+| Arabic | ar-SA | 161 | 5578 | 3 | Needs review |
+| Bengali | bn-BD | 161 | 5578 | 4 | Needs review |
+| Czech | cs-CZ | 161 | 5578 | 24 | Needs review |
+| Danish | da-DK | 161 | 5578 | 80 | Needs review |
+| German (Germany) | de-DE | 495 | 5578 | 68 | Needs review |
+| Greek | el-GR | 161 | 5578 | 9 | Needs review |
 | English (Australia) | en-AU | 514 | Source | – | Source language |
-| Spanish (Spain) | es-ES | 495 | 5531 | 26 | Needs review |
-| Persian | fa-IR | 161 | 5531 | 3 | Needs review |
-| Finnish | fi-FI | 161 | 5531 | 17 | Needs review |
-| Filipino | fil-PH | 161 | 5531 | 207 | Needs review |
-| French (France) | fr-FR | 495 | 5531 | 104 | Needs review |
-| Gujarati | gu-IN | 161 | 5531 | 4 | Needs review |
-| Hausa | ha-NG | 161 | 5531 | 16 | Needs review |
-| Hebrew | he-IL | 161 | 5531 | 8 | Needs review |
-| Hindi | hi-IN | 161 | 5531 | 3 | Needs review |
-| Hungarian | hu-HU | 161 | 5531 | 17 | Needs review |
-| Indonesian | id-ID | 161 | 5531 | 63 | Needs review |
-| Igbo | ig-NG | 161 | 5531 | 26 | Needs review |
-| Italian | it-IT | 161 | 5531 | 38 | Needs review |
-| Japanese | ja-JP | 161 | 5531 | 2 | Needs review |
-| Khmer | km-KH | 161 | 5531 | 10 | Needs review |
-| Kannada | kn-IN | 161 | 5531 | 3 | Needs review |
-| Korean | ko-KR | 161 | 5531 | 2 | Needs review |
-| Malayalam | ml-IN | 161 | 5531 | 4 | Needs review |
-| Marathi | mr-IN | 161 | 5531 | 5 | Needs review |
-| Malay | ms-MY | 161 | 5531 | 43 | Needs review |
-| Burmese | my-MM | 161 | 5531 | 12 | Needs review |
-| Norwegian | nb-NO | 161 | 5531 | 46 | Needs review |
-| Nepali | ne-NP | 161 | 5531 | 4 | Needs review |
-| Dutch | nl-NL | 161 | 5531 | 83 | Needs review |
-| Punjabi | pa-IN | 161 | 5531 | 4 | Needs review |
-| Polish | pl-PL | 161 | 5531 | 27 | Needs review |
-| Portuguese (Brazil) | pt-BR | 161 | 5531 | 49 | Needs review |
-| Romanian | ro-RO | 161 | 5531 | 67 | Needs review |
-| Russian | ru-RU | 161 | 5531 | 2 | Needs review |
-| Sinhala | si-LK | 161 | 5531 | 6 | Needs review |
-| Slovak | sk-SK | 161 | 5531 | 26 | Needs review |
-| Swedish | sv-SE | 161 | 5531 | 61 | Needs review |
-| Swahili | sw-KE | 161 | 5531 | 8 | Needs review |
-| Tamil | ta-IN | 161 | 5531 | 4 | Needs review |
-| Telugu | te-IN | 161 | 5531 | 4 | Needs review |
-| Thai | th-TH | 161 | 5531 | 7 | Needs review |
-| Turkish | tr-TR | 161 | 5531 | 14 | Needs review |
-| Ukrainian | uk-UA | 161 | 5531 | 6 | Needs review |
-| Urdu | ur-PK | 161 | 5531 | 4 | Needs review |
-| Vietnamese | vi-VN | 161 | 5531 | 11 | Needs review |
-| Yoruba | yo-NG | 161 | 5531 | 11 | Needs review |
-| Chinese (Simplified) | zh-CN | 161 | 5531 | 1 | Needs review |
-| Chinese (Traditional) | zh-TW | 161 | 5531 | 1 | Needs review |
-| Zulu | zu-ZA | 161 | 5531 | 6 | Needs review |
+| Spanish (Spain) | es-ES | 495 | 5578 | 26 | Needs review |
+| Persian | fa-IR | 161 | 5578 | 3 | Needs review |
+| Finnish | fi-FI | 161 | 5578 | 17 | Needs review |
+| Filipino | fil-PH | 161 | 5578 | 207 | Needs review |
+| French (France) | fr-FR | 495 | 5578 | 104 | Needs review |
+| Gujarati | gu-IN | 161 | 5578 | 4 | Needs review |
+| Hausa | ha-NG | 161 | 5578 | 16 | Needs review |
+| Hebrew | he-IL | 161 | 5578 | 8 | Needs review |
+| Hindi | hi-IN | 161 | 5578 | 3 | Needs review |
+| Hungarian | hu-HU | 161 | 5578 | 17 | Needs review |
+| Indonesian | id-ID | 161 | 5578 | 63 | Needs review |
+| Igbo | ig-NG | 161 | 5578 | 26 | Needs review |
+| Italian | it-IT | 161 | 5578 | 38 | Needs review |
+| Japanese | ja-JP | 161 | 5578 | 2 | Needs review |
+| Khmer | km-KH | 161 | 5578 | 10 | Needs review |
+| Kannada | kn-IN | 161 | 5578 | 3 | Needs review |
+| Korean | ko-KR | 161 | 5578 | 2 | Needs review |
+| Malayalam | ml-IN | 161 | 5578 | 4 | Needs review |
+| Marathi | mr-IN | 161 | 5578 | 5 | Needs review |
+| Malay | ms-MY | 161 | 5578 | 43 | Needs review |
+| Burmese | my-MM | 161 | 5578 | 12 | Needs review |
+| Norwegian | nb-NO | 161 | 5578 | 46 | Needs review |
+| Nepali | ne-NP | 161 | 5578 | 4 | Needs review |
+| Dutch | nl-NL | 161 | 5578 | 83 | Needs review |
+| Punjabi | pa-IN | 161 | 5578 | 4 | Needs review |
+| Polish | pl-PL | 161 | 5578 | 27 | Needs review |
+| Portuguese (Brazil) | pt-BR | 161 | 5578 | 49 | Needs review |
+| Romanian | ro-RO | 161 | 5578 | 67 | Needs review |
+| Russian | ru-RU | 161 | 5578 | 2 | Needs review |
+| Sinhala | si-LK | 161 | 5578 | 6 | Needs review |
+| Slovak | sk-SK | 161 | 5578 | 26 | Needs review |
+| Swedish | sv-SE | 161 | 5578 | 61 | Needs review |
+| Swahili | sw-KE | 161 | 5578 | 8 | Needs review |
+| Tamil | ta-IN | 161 | 5578 | 4 | Needs review |
+| Telugu | te-IN | 161 | 5578 | 4 | Needs review |
+| Thai | th-TH | 161 | 5578 | 7 | Needs review |
+| Turkish | tr-TR | 161 | 5578 | 14 | Needs review |
+| Ukrainian | uk-UA | 161 | 5578 | 6 | Needs review |
+| Urdu | ur-PK | 161 | 5578 | 4 | Needs review |
+| Vietnamese | vi-VN | 161 | 5578 | 11 | Needs review |
+| Yoruba | yo-NG | 161 | 5578 | 11 | Needs review |
+| Chinese (Simplified) | zh-CN | 161 | 5578 | 1 | Needs review |
+| Chinese (Traditional) | zh-TW | 161 | 5578 | 1 | Needs review |
+| Zulu | zu-ZA | 161 | 5578 | 6 | Needs review |
 
 ## English wording that differs between apps
 
@@ -220,14 +220,14 @@ A difference can be right: "Record" is a database row in Database and a recordin
 
 | App | Commit |
 | --- | --- |
-| suite | `9933ab0c8e4a418c727ff7b5ed9f8267d1183c1f` |
-| pages | `5a6bf47cd52e0b4f524dbb4b10abe70d9490c0be` |
-| sheets | `354465150c23462b8f961e0005b3652559f3c442` |
-| decks | `dd882a71280bac617a886571e944fa66774a9363` |
-| notes | `91561a800c8742c3c9ca5da1815a35cf8bdbac65` |
-| database | `84102b1d42ce7186f89c209966bbfe7eccfda433` |
-| forms | `3bd935652806b6e9c3ca815b2a4d5aa6f7634ff1` |
-| lists | `c7e3c0066fd86c059684ebea4efed258c6690067` |
-| planner | `2e158a42ca9f21d4e18cd670541cbc0c69f986ee` |
-| to-do | `7da914d8a9b52587d93d8fb934bdbfe6f42e703a` |
-| workspace | `47cae5e771f3ac0628fbbc883cb4974bd5959933` |
+| suite | `1a26776b007aedecfdeeeca33d0ba7de4869f0f3` |
+| pages | `a393e946b3dcb7ee221d06d131b5aa7d5119c102` |
+| sheets | `b69dea56a70a7bcccb6f2ee6c0524010b9a59594` |
+| decks | `690b5303d2ab1ddf52a32c8c103c61326e83d2fb` |
+| notes | `a69a55fb01c4ded81f5fbf8e0e2173d97c424651` |
+| database | `7a3d866454ad6200cb0cbfff01290d5cf2db60d9` |
+| forms | `5879e911af03a8141a7ea07cf6acee66ea560ba6` |
+| lists | `6482eb42ff3e1ebfde8804c735308248975a9534` |
+| planner | `9b3e0e05bf12924cf9cfa5c91cceac91fcf10b94` |
+| to-do | `35e559cd883bc2373d7621200e269ed6dce4dd8e` |
+| workspace | `9ac3ea955d513415ad920c57c3d0200f67ab60b4` |
