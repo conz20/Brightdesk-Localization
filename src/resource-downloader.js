@@ -27,10 +27,19 @@ function assertSafeFileName(value) {
   }
 }
 
+function requireExactKeys(value, allowed, label) {
+  for (const key of Object.keys(value)) {
+    if (!allowed.includes(key)) {
+      throw new Error('The resource manifest contains an unsupported ' + label + ' property: ' + key + '.');
+    }
+  }
+}
+
 function validateManifest(manifest) {
   if (!manifest || typeof manifest !== 'object' || Array.isArray(manifest)) {
     throw new Error('The resource manifest must be a JSON object.');
   }
+  requireExactKeys(manifest, ['schemaVersion', 'repository', 'channel', 'releaseTag', 'resources'], 'manifest');
   if (manifest.schemaVersion !== 1 ||
       manifest.repository !== OFFICIAL_RELEASE_REPOSITORY ||
       manifest.channel !== OFFICIAL_RELEASE_CHANNEL) {
@@ -53,6 +62,7 @@ function validateManifest(manifest) {
         ids.has(resource.id)) {
       throw new Error('The resource manifest contains an invalid or duplicate resource ID.');
     }
+    requireExactKeys(resource, ['id', 'fileName', 'size', 'sha256'], 'resource');
     assertSafeFileName(resource.fileName);
     if (names.has(resource.fileName)) {
       throw new Error('The resource manifest contains a duplicate file name.');
