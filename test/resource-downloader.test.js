@@ -282,3 +282,24 @@ test('signing helper creates a verifiable resource manifest without exposing a k
   });
   assert.equal(verified.resources[0].size, payload.length);
 });
+
+
+test('rejects unrecognised top-level signed manifest properties', () => {
+  const signed = signedManifest({ unexpectedField: 'must-not-be-ignored' });
+  assert.throws(() => verifySignedManifest({
+    manifestBytes: signed.manifestBytes,
+    signatureBase64: signed.signatureBase64,
+    publicKeyPem
+  }), /unsupported manifest property/i);
+});
+
+test('rejects unrecognised signed resource properties', () => {
+  const base = signedManifest();
+  const resource = { ...base.manifest.resources[0], downloadMirror: 'https://example.invalid/file' };
+  const signed = signedManifest({ resources: [resource] });
+  assert.throws(() => verifySignedManifest({
+    manifestBytes: signed.manifestBytes,
+    signatureBase64: signed.signatureBase64,
+    publicKeyPem
+  }), /unsupported resource property/i);
+});
