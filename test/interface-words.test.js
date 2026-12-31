@@ -308,7 +308,7 @@ test("the checked-in catalogue is valid and covers the Suite and all ten product
   assert.deepEqual(Object.keys(catalogue.index.products), INTERFACE_PRODUCTS);
   assert.equal(INTERFACE_PRODUCTS.length, 11);
   const summary = summarizeInterfaceWords(catalogue);
-  assert.equal(summary.locales.length, 52);
+  assert.equal(summary.locales.length, 59);
   const rightToLeft = ["ar-SA", "fa-IR", "he-IL", "ur-PK"];
   for (const locale of summary.locales) {
     assert.equal(
