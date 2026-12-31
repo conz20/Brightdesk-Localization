@@ -45,6 +45,16 @@ test('catalogue validation rejects duplicate language IDs and locale tags', () =
   assert.throws(() => validateDictionaryCatalogue(duplicateLocale), /duplicate locale/i);
 });
 
+test('catalogue validation rejects non-canonical BCP 47 locale casing', () => {
+  const nonCanonicalRegion = structuredClone(catalogue);
+  nonCanonicalRegion.entries.find(entry => entry.id === 'en-au').locale = 'en-au';
+  assert.throws(() => validateDictionaryCatalogue(nonCanonicalRegion), /canonical BCP 47 casing/i);
+
+  const nonCanonicalLanguage = structuredClone(catalogue);
+  nonCanonicalLanguage.entries.find(entry => entry.id === 'en-au').locale = 'EN-AU';
+  assert.throws(() => validateDictionaryCatalogue(nonCanonicalLanguage), /canonical BCP 47 casing/i);
+});
+
 test('catalogue validation rejects an unpinned upstream revision', () => {
   const unpinned = { ...catalogue, catalogueRevision: 'main' };
   assert.throws(() => validateDictionaryCatalogue(unpinned), /40-character commit SHA/i);
