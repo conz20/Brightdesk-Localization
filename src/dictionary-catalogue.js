@@ -139,6 +139,17 @@ function validateDictionaryCatalogue(catalogue) {
     if (typeof entry.locale !== 'string' || !/^[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$/.test(entry.locale)) {
       throw new Error(prefix + ' has an invalid BCP 47 locale tag.');
     }
+    let canonicalLocale;
+    try {
+      const canonical = Intl.getCanonicalLocales(entry.locale);
+      if (canonical.length !== 1) throw new Error('Expected one locale.');
+      canonicalLocale = canonical[0];
+    } catch {
+      throw new Error(prefix + ' has an invalid BCP 47 locale tag.');
+    }
+    if (canonicalLocale !== entry.locale) {
+      throw new Error(prefix + ' locale must use canonical BCP 47 casing; expected ' + canonicalLocale + '.');
+    }
     const localeKey = entry.locale.toLowerCase();
     if (locales.has(localeKey)) throw new Error('Catalogue contains duplicate locale: ' + entry.locale + '.');
     locales.add(localeKey);
