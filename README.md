@@ -60,6 +60,8 @@ The follow-up review has also recorded 27 additional primary-language candidates
 
 The static engine review against the pinned `nspell 2.1.5` feature table is in `catalogue/dictionary-engine-review.json`. Fourteen of the 27 additional candidates have no documented unsupported directive beyond `SET`; 13 contain at least one further unsupported feature. This is not an engine test: **zero candidates have verified engine compatibility**, and no candidate is cleared for distribution.
 
+Seven word lists that Electron publishes (French, Italian, Russian, Dutch, Swedish, Persian and Romanian) are added to the products themselves. [What was checked](docs/licence-reviews/bundled-word-lists.md) records their licences, and their source files are in `resources/spelling-sources`. They are not packs of the catalogue above.
+
 ## Official resource downloader
 
 The shared HTTPS downloader and release-manifest signer are documented in [Official resource downloads](docs/RESOURCE_DOWNLOADS.md). They retrieve and verify the latest detached Ed25519 manifest from the official Brightdesk-Localization release channel, verify resource size and SHA-256, and install verified files safely. They do not make unbuilt or uncleared dictionaries downloadable. Production use remains blocked until a public signing key is pinned into customer builds, approved assets are published and the ten products are integrated and verified.
