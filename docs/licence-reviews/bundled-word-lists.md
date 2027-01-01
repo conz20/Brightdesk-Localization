@@ -3,10 +3,10 @@
 On 1 January 2027 the project owner approved adding spelling languages on the strength of the open-source licences their
 makers state, without a lawyer's review. This page records what was checked. It is not legal advice.
 
-The lists are the files Electron 45.8.2 publishes, like the English ones already in the products. They are separate from the
-92-entry catalogue and its downloadable packs, which all stay `not-built`.
+Seven lists are the files Electron 45.8.2 publishes, like the English ones already in the products, and six are converted.
+The downloadable packs of the 92-entry catalogue are something else and all stay `not-built`.
 
-## Added
+## Added from Electron's lists
 
 | Language | File | Licence stated by the makers |
 | --- | --- | --- |
@@ -22,15 +22,24 @@ Each licence fits the one in `catalogue/dictionary-licence-evidence.json`. For I
 version 3 recorded there. The makers' notes, licence texts and source files are in `resources/spelling-sources`, taken from
 [Chromium's dictionary collection](https://chromium.googlesource.com/chromium/deps/hunspell_dictionaries/+/7829d0c2864eb4a17d3d28e09160621ed1f76728).
 
-## Left out, because the note and the record do not agree clearly
+## Added from the files of the 92-entry catalogue
 
-| Language | What was found |
-| --- | --- |
-| German | The note says LGPL. The record says GPL-2.0 or GPL-3.0. |
-| Hebrew | The note says GPL without a version. The record says AGPL-3.0. |
-| Turkish | The note is about a newer list than the one Electron 45.8.2 uses. The record says MIT, and the note Apache-2.0. |
-| Spanish, Greek | The note says GPL without a version. The record gives versions and other choices. |
-| Danish | The note names no licence. |
+Electron's own lists for these six had licence notes that did not clearly agree with the record. The lists of the catalogue
+are other editions, whose licence files state their terms. Their licence and rules files are byte for byte the ones recorded
+in `catalogue/dictionary-licence-evidence.json`.
+
+| Language | File | Licence stated by the makers |
+| --- | --- | --- |
+| German (`de`) | `de-DE-3-0.bdic` | GPL-2.0-only OR GPL-3.0-only |
+| Spanish (`es`) | `es-ES-3-0.bdic` | GPL-3.0-or-later OR LGPL-3.0-or-later OR MPL-1.1-or-later |
+| Turkish (`tr`) | `tr-TR-4-0.bdic` | MIT |
+| Greek (`el`) | `el-GR-3-0.bdic` | MPL-1.1 OR GPL-2.0 OR LGPL-2.1 |
+| Hebrew (`he`) | `he-IL-3-0.bdic` | AGPL-3.0-only |
+| Danish (`da`) | `da-DK-3-0.bdic` | GPL-2.0 OR LGPL-2.1 OR MPL-1.1 |
+
+They are converted with Chromium's own tool, and [how they are made](../../resources/spelling-sources/HOW-THEY-ARE-MADE.md)
+says how. The Danish list loses its grammar notes, and no words. Hebrew is under the AGPL and German under the GPL only, so
+these lists must stay separate files with their source available.
 
 ## Not good enough yet
 
