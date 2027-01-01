@@ -41,6 +41,30 @@ They are converted with Chromium's own tool, and [how they are made](../../resou
 says how. The Danish list loses its grammar notes, and no words. Hebrew is under the AGPL and German under the GPL only, so
 these lists must stay separate files with their source available.
 
+## Added from the packages of Ubuntu 24.04
+
+The notes of these nine in the record leave something open, such as a version or a name. The packages of Debian and Ubuntu
+have a copyright file that people there have reviewed. It names the makers and the licence of each list, and it is what the
+products rely on. No lawyer has checked it.
+
+| Language | File | Licence in the copyright file | Package |
+| --- | --- | --- | --- |
+| Czech (`cs`) | `cs-CZ-3-0.bdic` | GPL-2.0 | hunspell-cs 1:24.2.1-1 |
+| Indonesian (`id`) | `id-ID-3-0.bdic` | LGPL-3.0 | hunspell-id 1:24.2.1-1 |
+| Korean (`ko`) | `ko-3-0.bdic` | GPL-3.0-or-later | hunspell-ko 0.7.94-2 |
+| Norwegian (`nb`) | `nb-NO-3-0.bdic` | GPL-2.0 | hunspell-no 1:24.2.1-1 |
+| Polish (`pl`) | `pl-PL-3-0.bdic` | GPL OR LGPL OR MPL OR Apache-2.0 OR CC-SA-1.0 | hunspell-pl 1:24.2.1-1 |
+| Brazilian Portuguese (`pt-BR`) | `pt-BR-3-0.bdic` | LGPL-3.0 OR MPL | hunspell-pt-br 1:24.2.1-1 |
+| Slovak (`sk`) | `sk-SK-3-0.bdic` | GPL-2.0 OR LGPL-2.1 OR MPL-1.1 | hunspell-sk 1:24.2.1-1 |
+| Ukrainian (`uk`) | `uk-UA-5-0.bdic` | GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1 | hunspell-uk 1:24.2.1-1 |
+| Vietnamese (`vi`) | `vi-VN-3-0.bdic` | GPL-2.0 | hunspell-vi 1:24.2.1-1 |
+
+Measured on Brightdesk's own wording, which is right, 1% to 4% of the words were marked in Czech, Polish, Brazilian
+Portuguese, Slovak and Ukrainian, and 7% to 11% in Indonesian, Korean, Norwegian and Vietnamese. Most are product names,
+English terms and joined words.
+
+Measured the same way and left out on 1 January 2027: Tamil (84% marked), Hindi (30%) and Hungarian (18%).
+
 ## Not good enough yet
 
 Vietnamese, Hindi and Tamil. On 1 January 2027 their lists marked many right words as wrong, such as "là" and "và" in
