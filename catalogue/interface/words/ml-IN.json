@@ -2790,7 +2790,12 @@
     "Many documents": "നിരവധി ഡോക്യുമെന്റുകൾ",
     "Map": "മാപ്പ്",
     "Margins": "മാർജിനുകൾ",
-    "Mark": "അടയാളം",
+    "Mark": {
+      "shared": "അടയാളം",
+      "products": {
+        "forms": "മാർക്ക്"
+      }
+    },
     "Mark as Important": "പ്രധാനപ്പെട്ടതായി അടയാളപ്പെടുത്തുക",
     "Mark as completed": "പൂർത്തിയായതായി അടയാളപ്പെടുത്തുക",
     "Mark as done or not done": "ചെയ്തതായോ ചെയ്യാത്തതായോ അടയാളപ്പെടുത്തുക",
@@ -4626,7 +4631,13 @@
     "Summary of the hard parts": "ബുദ്ധിമുട്ടുള്ള ഭാഗങ്ങളുടെ സംഗ്രഹം",
     "Summary with key figures": "പ്രധാന കണക്കുകളോടെ സംഗ്രഹം",
     "Summing junction": "സമ്മിംഗ് ജംഗ്ഷൻ",
-    "Sun": "സൂര്യൻ",
+    "Sun": {
+      "shared": "സൂര്യൻ",
+      "products": {
+        "lists": "ഞായർ",
+        "planner": "ഞായർ"
+      }
+    },
     "Sunburst": "സൺബർസ്റ്റ്",
     "Sunny": "വെയിലുള്ള",
     "Sunrise": "സൂര്യോദയം",
@@ -5286,7 +5297,12 @@
     "Titles by subject": "വിഷയം അനുസരിച്ച് തലക്കെട്ടുകൾ",
     "Titles on every page": "ഓരോ പേജിലും തലക്കെട്ടുകൾ",
     "Titles, borrowers and loans": "തലക്കെട്ടുകൾ, വായ്പയെടുക്കുന്നവർ, വായ്പകൾ",
-    "To": "സ്വീകർത്താവ്",
+    "To": {
+      "shared": "സ്വീകർത്താവ്",
+      "products": {
+        "forms": "വരെ"
+      }
+    },
     "To Do": "ചെയ്യേണ്ടവ",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "അപ്പോൾ To Do നിങ്ങളുടെ കമ്പ്യൂട്ടറിനൊപ്പം തുടങ്ങി അറിയിപ്പ് ഏരിയയിൽ കാത്തിരിക്കും. എല്ലാ ടാസ്കുകൾക്കും ഇത് ഒരുപോലെയാണ്.",
     "To the back": "പിന്നിലേക്ക്",

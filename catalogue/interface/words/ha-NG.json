@@ -4591,7 +4591,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Matakai, zagaye, taswirar ƙungiya da ƙari daga jerin kalmomi",
     "Steps, cycles, organisation charts and more, made from a list": "Matakai, zagaye, taswirar ƙungiya da ƙari, daga jeri",
     "Stickers": "Sitika",
-    "Stock": "Kayan ajiya",
+    "Stock": {
+      "shared": "Kayan ajiya",
+      "products": {
+        "sheets": "Hannun jari"
+      }
+    },
     "Stock and supplies": "Kayan ajiya da kayan buƙata",
     "Stock list": "Jerin kayan ajiya",
     "Stone": "Dutse",
@@ -4640,7 +4645,13 @@
     "Summary of the hard parts": "Taƙaitaccen bayanin sassan masu wahala",
     "Summary with key figures": "Taƙaitawa da muhimman alƙaluma",
     "Summing junction": "Mahaɗar tarawa",
-    "Sun": "Rana",
+    "Sun": {
+      "shared": "Rana",
+      "products": {
+        "lists": "Lah",
+        "planner": "Lah"
+      }
+    },
     "Sunburst": "Zanen da'irori",
     "Sunny": "Mai rana",
     "Sunrise": "Fitowar rana",
@@ -4677,7 +4688,13 @@
     "Table styles": "Salon teburi",
     "Tables": "Teburai",
     "Tables, one on each line": "Tebura, ɗaya a kowane layi",
-    "Tabs": "Shafuka",
+    "Tabs": {
+      "shared": "Shafuka",
+      "products": {
+        "pages": "Wuraren tsayawar Tab",
+        "database": "Tab-tab"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Shafukan da ke buɗe fom-fom, rahotanni da tambayoyin bayananka a wuri ɗaya",
     "Tags": "Alamun rukuni",
     "Tags, reminder, files and links to this page": "Alamun rukuni, tunatarwa, fayiloli da hanyoyin haɗi zuwa wannan shafin",

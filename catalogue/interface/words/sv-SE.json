@@ -4571,7 +4571,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Steg, cykler, organisationsscheman med mera från en lista med ord",
     "Steps, cycles, organisation charts and more, made from a list": "Steg, cykler, organisationsscheman med mera, skapade av en lista",
     "Stickers": "Klistermärken",
-    "Stock": "Lager",
+    "Stock": {
+      "shared": "Lager",
+      "products": {
+        "sheets": "Börs"
+      }
+    },
     "Stock and supplies": "Lager och förråd",
     "Stock list": "Lagerlista",
     "Stone": "Sten",
@@ -4620,7 +4625,13 @@
     "Summary of the hard parts": "Sammanfattning av de svåra delarna",
     "Summary with key figures": "Sammanfattning med nyckeltal",
     "Summing junction": "Summeringspunkt",
-    "Sun": "Sön",
+    "Sun": {
+      "shared": "Sol",
+      "products": {
+        "lists": "sön",
+        "planner": "sön"
+      }
+    },
     "Sunburst": "Solfjäder",
     "Sunny": "Soligt",
     "Sunrise": "Soluppgång",
@@ -4657,7 +4668,12 @@
     "Table styles": "Tabellformat",
     "Tables": "Tabeller",
     "Tables, one on each line": "Tabeller, en på varje rad",
-    "Tabs": "Flikar",
+    "Tabs": {
+      "shared": "Flikar",
+      "products": {
+        "pages": "Tabbar"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Flikar som öppnar dina formulär, rapporter och frågor på ett ställe",
     "Tags": "Taggar",
     "Tags, reminder, files and links to this page": "Taggar, påminnelse, filer och länkar till den här sidan",

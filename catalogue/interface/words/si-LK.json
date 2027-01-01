@@ -1002,7 +1002,7 @@
     "Chance, both sides": "සම්භාවිතාව, දෙපැත්ත",
     "Chance, one side": "සම්භාවිතාව, එක් පැත්තක්",
     "Change": "වෙනස් කරන්න",
-    "Change case": "අකුරු ප්‍රමාණය වෙනස් කරන්න",
+    "Change case": "ලොකු කුඩා අකුරු මාරු කරන්න",
     "Change comment": "අදහස වෙනස් කරන්න",
     "Change icon": "නිරූපකය වෙනස් කරන්න",
     "Change it so that it does not point at itself, also not through other cells.": "එය තමාටම යොමු නොවන ලෙස වෙනස් කරන්න, වෙනත් කොටු හරහාද නොවේ.",
@@ -2122,7 +2122,12 @@
     "Frame slides": "විනිවිදකවලට රාමු දමන්න",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "{name} සඳහා නොමිලේ අකුරු අකුරු ලැයිස්තුවේ ඇත, උදාහරණයක් ලෙස {name2}. අකුරු බාගත වන්නේ ඔබ එය තෝරා ගත් විට පමණි.",
     "Freeze": "කැටි කරන්න",
-    "From": "වෙතින්",
+    "From": {
+      "shared": "වෙතින්",
+      "products": {
+        "forms": "සිට"
+      }
+    },
     "From (you can leave this empty)": "වෙතින් (ඔබට මෙය හිස්ව තැබිය හැක)",
     "From CSV or Excel": "CSV හෝ Excel වෙතින්",
     "From a Word file…": "Word ගොනුවකින්…",
@@ -2790,7 +2795,12 @@
     "Many documents": "ලේඛන රැසක්",
     "Map": "සිතියම",
     "Margins": "මායිම්",
-    "Mark": "ලකුණ",
+    "Mark": {
+      "shared": "ලකුණ",
+      "products": {
+        "forms": "ලකුණු"
+      }
+    },
     "Mark as Important": "වැදගත් ලෙස සලකුණු කරන්න",
     "Mark as completed": "සම්පූර්ණ කළ ලෙස සලකුණු කරන්න",
     "Mark as done or not done": "නිම කළ හෝ නිම නොකළ ලෙස සලකුණු කරන්න",
@@ -2812,7 +2822,7 @@
     "Master": "ප්‍රධාන සැකිල්ල",
     "Masthead with issue and date": "කලාපය සහ දිනය සහිත ශීර්ෂ නාමය",
     "Match capital letters": "කැපිටල් අකුරු ගළපන්න",
-    "Match case": "අකුරු ප්‍රමාණය ගළපන්න",
+    "Match case": "ලොකු කුඩා අකුරු ගළපන්න",
     "Match my computer": "මගේ පරිගණකයට ගළපන්න",
     "Matches the Modern resume": "නවීන ජීව දත්ත පත්‍රයට ගැළපේ",
     "Material and a trial run": "ද්‍රව්‍ය සහ අත්හදා බැලීමක්",
@@ -4566,7 +4576,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "වචන ලැයිස්තුවකින් පියවර, චක්‍ර, සංවිධාන සටහන් සහ තවත්",
     "Steps, cycles, organisation charts and more, made from a list": "ලැයිස්තුවකින් සාදන ලද පියවර, චක්‍ර, සංවිධාන සටහන් සහ තවත්",
     "Stickers": "ස්ටිකර්",
-    "Stock": "තොගය",
+    "Stock": {
+      "shared": "තොගය",
+      "products": {
+        "sheets": "කොටස් මිල"
+      }
+    },
     "Stock and supplies": "තොගය සහ සැපයුම්",
     "Stock list": "තොග ලැයිස්තුව",
     "Stone": "ගල්",
@@ -4615,7 +4630,13 @@
     "Summary of the hard parts": "දුෂ්කර කොටස්වල සාරාංශය",
     "Summary with key figures": "ප්‍රධාන සංඛ්‍යා සහිත සාරාංශය",
     "Summing junction": "එකතු කිරීමේ සන්ධිය",
-    "Sun": "ඉරිදා",
+    "Sun": {
+      "shared": "හිරු",
+      "products": {
+        "lists": "ඉරිදා",
+        "planner": "ඉරිදා"
+      }
+    },
     "Sunburst": "සූර්ය කිරණ",
     "Sunny": "අව්ව සහිත",
     "Sunrise": "හිරු උදාව",
@@ -5275,7 +5296,12 @@
     "Titles by subject": "විෂයය අනුව මාතෘකා",
     "Titles on every page": "සෑම පිටුවකම මාතෘකා",
     "Titles, borrowers and loans": "මාතෘකා, ණයට ගන්නන් සහ ණය දීම්",
-    "To": "වෙත",
+    "To": {
+      "shared": "වෙත",
+      "products": {
+        "forms": "දක්වා"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "ඉන්පසු To Do ඔබේ පරිගණකය සමඟ ආරම්භ වී දැනුම්දීම් ප්‍රදේශයේ රැඳී සිටී. මෙය සෑම කාර්යයකටම එක සමානයි.",
     "To the back": "පිටුපසට",

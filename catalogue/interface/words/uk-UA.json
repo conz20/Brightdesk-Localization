@@ -2795,7 +2795,12 @@
     "Many documents": "Кілька документів",
     "Map": "Карта",
     "Margins": "Поля",
-    "Mark": "Позначити",
+    "Mark": {
+      "shared": "Позначити",
+      "products": {
+        "forms": "Бали"
+      }
+    },
     "Mark as Important": "Позначити як важливе",
     "Mark as completed": {
       "shared": "Позначити як завершене",
@@ -4586,7 +4591,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Кроки, цикли, організаційні діаграми тощо зі списку слів",
     "Steps, cycles, organisation charts and more, made from a list": "Кроки, цикли, організаційні діаграми тощо зі списку",
     "Stickers": "Наліпки",
-    "Stock": "Запаси",
+    "Stock": {
+      "shared": "Запаси",
+      "products": {
+        "sheets": "Біржова"
+      }
+    },
     "Stock and supplies": "Запаси та витратні матеріали",
     "Stock list": "Список запасів",
     "Stone": "Камінь",
@@ -4635,7 +4645,13 @@
     "Summary of the hard parts": "Підсумок складних місць",
     "Summary with key figures": "Підсумок із ключовими показниками",
     "Summing junction": "Суматор",
-    "Sun": "Нд",
+    "Sun": {
+      "shared": "Сонце",
+      "products": {
+        "lists": "нд",
+        "planner": "нд"
+      }
+    },
     "Sunburst": "Сонячні промені",
     "Sunny": "Сонячно",
     "Sunrise": "Схід сонця",
@@ -4672,7 +4688,12 @@
     "Table styles": "Стилі таблиць",
     "Tables": "Таблиці",
     "Tables, one on each line": "Таблиці, кожна в окремому рядку",
-    "Tabs": "Вкладки",
+    "Tabs": {
+      "shared": "Вкладки",
+      "products": {
+        "pages": "Табуляція"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Вкладки, що відкривають ваші форми, звіти й запити в одному місці",
     "Tags": "Теги",
     "Tags, reminder, files and links to this page": "Теги, нагадування, файли та посилання на цю сторінку",
@@ -5295,7 +5316,12 @@
     "Titles by subject": "Назви за темами",
     "Titles on every page": "Заголовки на кожній сторінці",
     "Titles, borrowers and loans": "Назви, читачі та видачі",
-    "To": "Кому",
+    "To": {
+      "shared": "Кому",
+      "products": {
+        "forms": "До"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "Тоді To Do запускатиметься разом із комп’ютером і чекатиме в області сповіщень. Це стосується всіх завдань.",
     "To the back": "На задній план",

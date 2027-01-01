@@ -2117,7 +2117,13 @@
     "Frame slides": "சட்டக ஸ்லைடுகள்",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "{name} மொழிக்கான இலவச எழுத்துருக்கள் எழுத்துருப் பட்டியலில் உள்ளன, எடுத்துக்காட்டாக {name2}. நீங்கள் தேர்ந்தெடுத்தால் மட்டுமே எழுத்துரு பதிவிறக்கப்படும்.",
     "Freeze": "உறையவை",
-    "From": "அனுப்புநர்",
+    "From": {
+      "shared": "அனுப்புநர்",
+      "products": {
+        "forms": "இருந்து",
+        "database": "மூலம்"
+      }
+    },
     "From (you can leave this empty)": "அனுப்புநர் (இதைக் காலியாக விடலாம்)",
     "From CSV or Excel": "CSV அல்லது Excel இலிருந்து",
     "From a Word file…": "Word கோப்பிலிருந்து…",
@@ -4572,7 +4578,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "சொற்பட்டியலிலிருந்து படிகள், சுழற்சிகள், நிறுவன விளக்கப்படங்கள் மற்றும் பல",
     "Steps, cycles, organisation charts and more, made from a list": "பட்டியலிலிருந்து உருவாக்கப்படும் படிகள், சுழற்சிகள், நிறுவன விளக்கப்படங்கள் மற்றும் பல",
     "Stickers": "ஒட்டிகள்",
-    "Stock": "இருப்பு",
+    "Stock": {
+      "shared": "இருப்பு",
+      "products": {
+        "sheets": "பங்கு விலை"
+      }
+    },
     "Stock and supplies": "இருப்பும் பொருட்களும்",
     "Stock list": "இருப்புப் பட்டியல்",
     "Stone": "கல்",
@@ -4621,7 +4632,13 @@
     "Summary of the hard parts": "கடினமான பகுதிகளின் சுருக்கம்",
     "Summary with key figures": "முக்கிய எண்களுடன் சுருக்கம்",
     "Summing junction": "கூட்டல் சந்திப்பு",
-    "Sun": "சூரியன்",
+    "Sun": {
+      "shared": "சூரியன்",
+      "products": {
+        "lists": "ஞாயி.",
+        "planner": "ஞாயி."
+      }
+    },
     "Sunburst": "சூரியக்கதிர் விளக்கப்படம்",
     "Sunny": "வெயில்",
     "Sunrise": "சூரிய உதயம்",

@@ -4626,7 +4626,13 @@
     "Summary of the hard parts": "Àkópọ̀ àwọn apá tó le",
     "Summary with key figures": "Àkópọ̀ pẹ̀lú àwọn òǹkà pàtàkì",
     "Summing junction": "Ìsopọ̀ àròpọ̀",
-    "Sun": "Àìkú",
+    "Sun": {
+      "shared": "Oòrùn",
+      "products": {
+        "lists": "Àìkú",
+        "planner": "Àìkú"
+      }
+    },
     "Sunburst": "Ṣáàtì ìtànṣán oòrùn",
     "Sunny": "Olóòrùn",
     "Sunrise": "Ìlà oòrùn",
@@ -5286,7 +5292,12 @@
     "Titles by subject": "Àwọn àkọlé ìwé ní ìsọ̀rí kókó ọ̀rọ̀",
     "Titles on every page": "Àwọn àkọlé lórí ojú-ewé kọ̀ọ̀kan",
     "Titles, borrowers and loans": "Àwọn àkọlé ìwé, àwọn ayáwèé àti yíyá",
-    "To": "Sí",
+    "To": {
+      "shared": "Sí",
+      "products": {
+        "forms": "Dé"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do yóò wá bẹ̀rẹ̀ pẹ̀lú kọ̀ǹpútà rẹ, yóò sì dúró ní agbègbè ìfitónilétí. Èyí jẹ́ ọ̀kan náà fún gbogbo iṣẹ́.",
     "To the back": "Sí ẹ̀yìn",
@@ -5424,7 +5435,7 @@
     "Up to": "Títí dé",
     "Up to 1 file, {size} MB each. Files stay on this device.": "Kò ju fáìlì 1 lọ, {size} MB ọ̀kọ̀ọ̀kan. Àwọn fáìlì wà lórí ẹ̀rọ yìí.",
     "Up to {count} files, {size} MB each. Files stay on this device.": "Kò ju fáìlì {count} lọ, {size} MB ọ̀kọ̀ọ̀kan. Àwọn fáìlì wà lórí ẹ̀rọ yìí.",
-    "Update": "Ṣàtúnṣe",
+    "Update": "Ṣe ìmúdójúìwọ̀n",
     "Update check failed: {name}": "Àyẹ̀wò ìmúdójúìwọ̀n kùnà: {name}",
     "Update checks are not configured yet.": "A kò tíì ṣètò àyẹ̀wò ìmúdójúìwọ̀n.",
     "Update records": "Ṣàtúnṣe àwọn àkọsílẹ̀",

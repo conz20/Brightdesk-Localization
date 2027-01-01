@@ -2785,7 +2785,12 @@
     "Many documents": "Meerdere documenten",
     "Map": "Kaart",
     "Margins": "Marges",
-    "Mark": "Markeren",
+    "Mark": {
+      "shared": "Markeren",
+      "products": {
+        "forms": "Punten"
+      }
+    },
     "Mark as Important": "Markeren als belangrijk",
     "Mark as completed": "Markeren als voltooid",
     "Mark as done or not done": "Markeren als klaar of niet klaar",
@@ -4561,7 +4566,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Stappen, cycli, organigrammen en meer uit een lijst woorden",
     "Steps, cycles, organisation charts and more, made from a list": "Stappen, cycli, organigrammen en meer, gemaakt van een lijst",
     "Stickers": "Stickers",
-    "Stock": "Voorraad",
+    "Stock": {
+      "shared": "Voorraad",
+      "products": {
+        "sheets": "Koers"
+      }
+    },
     "Stock and supplies": "Voorraad en benodigdheden",
     "Stock list": "Voorraadlijst",
     "Stone": "Steen",
@@ -4610,7 +4620,13 @@
     "Summary of the hard parts": "Samenvatting van de moeilijke onderdelen",
     "Summary with key figures": "Samenvatting met kerncijfers",
     "Summing junction": "Optelpunt",
-    "Sun": "Zon",
+    "Sun": {
+      "shared": "Zon",
+      "products": {
+        "lists": "zo",
+        "planner": "zo"
+      }
+    },
     "Sunburst": "Zonnestraal",
     "Sunny": "Zonnig",
     "Sunrise": "Zonsopgang",
@@ -4647,7 +4663,12 @@
     "Table styles": "Tabelstijlen",
     "Tables": "Tabellen",
     "Tables, one on each line": "Tabellen, één per regel",
-    "Tabs": "Tabbladen",
+    "Tabs": {
+      "shared": "Tabbladen",
+      "products": {
+        "pages": "Tabstops"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Tabbladen waarmee je formulieren, rapporten en query's op één plek opent",
     "Tags": "Labels",
     "Tags, reminder, files and links to this page": "Labels, herinnering, bestanden en koppelingen naar deze pagina",
@@ -5270,7 +5291,12 @@
     "Titles by subject": "Titels per onderwerp",
     "Titles on every page": "Titels op elke pagina",
     "Titles, borrowers and loans": "Titels, leners en uitleningen",
-    "To": "Aan",
+    "To": {
+      "shared": "Aan",
+      "products": {
+        "forms": "Tot"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do start dan samen met je computer en wacht in het systeemvak. Dit geldt voor elke taak.",
     "To the back": "Naar achteren",

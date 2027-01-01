@@ -2122,7 +2122,13 @@
     "Frame slides": "Mga slide na may frame",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "May mga libreng font para sa {name} sa listahan ng font, halimbawa {name2}. Dina-download lang ang font kapag pinili mo ito.",
     "Freeze": "I-freeze",
-    "From": "Mula kay",
+    "From": {
+      "shared": "Mula kay",
+      "products": {
+        "forms": "Mula sa",
+        "database": "Mula sa"
+      }
+    },
     "From (you can leave this empty)": "Mula sa (maaari itong iwanang blangko)",
     "From CSV or Excel": "Mula sa CSV o Excel",
     "From a Word file…": "Mula sa Word file…",
@@ -4625,7 +4631,13 @@
     "Summary of the hard parts": "Buod ng mahihirap na bahagi",
     "Summary with key figures": "Buod na may mahahalagang numero",
     "Summing junction": "Dugtungan ng kabuuan",
-    "Sun": "Lin",
+    "Sun": {
+      "shared": "Araw",
+      "products": {
+        "lists": "Lin",
+        "planner": "Lin"
+      }
+    },
     "Sunburst": "Sunburst",
     "Sunny": "Maaraw",
     "Sunrise": "Pagsikat ng araw",
@@ -5285,7 +5297,12 @@
     "Titles by subject": "Mga pamagat ayon sa paksa",
     "Titles on every page": "Mga pamagat sa bawat pahina",
     "Titles, borrowers and loans": "Mga pamagat, nanghiram at hiram",
-    "To": "Para kay",
+    "To": {
+      "shared": "Para kay",
+      "products": {
+        "forms": "Hanggang sa"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "Magsisimula ang To Do kasabay ng computer mo at maghihintay sa notification area. Pareho ito para sa bawat gawain.",
     "To the back": "Sa likod",

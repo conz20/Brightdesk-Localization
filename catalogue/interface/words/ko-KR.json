@@ -2156,7 +2156,12 @@
     "Frame slides": "슬라이드 테두리",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "{name}용 무료 글꼴은 글꼴 목록에 있습니다(예: {name2}). 글꼴은 선택할 때만 다운로드됩니다.",
     "Freeze": "고정",
-    "From": "원본",
+    "From": {
+      "shared": "원본",
+      "products": {
+        "forms": "시작"
+      }
+    },
     "From (you can leave this empty)": "보내는 사람(비워 두어도 됨)",
     "From CSV or Excel": "CSV 또는 Excel에서",
     "From a Word file…": "Word 파일에서…",
@@ -2860,7 +2865,12 @@
     "Many documents": "여러 문서",
     "Map": "지도",
     "Margins": "여백",
-    "Mark": "표시",
+    "Mark": {
+      "shared": "표시",
+      "products": {
+        "forms": "점수"
+      }
+    },
     "Mark as Important": "중요로 표시",
     "Mark as completed": {
       "shared": "완료로 표시",
@@ -3291,7 +3301,15 @@
     "Notebook permissions": "전자 필기장 권한",
     "Notebook sections": "전자 필기장 구역",
     "Notebooks": "전자 필기장",
-    "Notes": "주석",
+    "Notes": {
+      "shared": "주석",
+      "products": {
+        "decks": "메모",
+        "lists": "메모",
+        "planner": "메모",
+        "workspace": "메모"
+      }
+    },
     "Notes below slides": "슬라이드 아래에 노트",
     "Notes editor": "메모 편집기",
     "Notes from every talk": "대화마다 남긴 메모",
@@ -4729,7 +4747,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "단어 목록으로 만드는 단계, 순환, 조직도 등",
     "Steps, cycles, organisation charts and more, made from a list": "목록으로 만드는 단계, 순환, 조직도 등",
     "Stickers": "스티커",
-    "Stock": "주식형",
+    "Stock": {
+      "shared": "주식형",
+      "products": {
+        "database": "재고"
+      }
+    },
     "Stock and supplies": "재고 및 소모품",
     "Stock list": "재고 목록",
     "Stone": "돌",
@@ -4784,11 +4807,10 @@
     "Summary with key figures": "핵심 수치가 있는 요약",
     "Summing junction": "합계 접합",
     "Sun": {
-      "shared": "선",
+      "shared": "해",
       "products": {
-        "pages": "해",
-        "sheets": "해",
-        "decks": "해"
+        "lists": "일",
+        "planner": "일"
       }
     },
     "Sunburst": "선버스트",
@@ -5462,7 +5484,12 @@
     "Titles by subject": "주제별 도서",
     "Titles on every page": "페이지마다 제목",
     "Titles, borrowers and loans": "도서, 대출자, 대출",
-    "To": "받는 사람",
+    "To": {
+      "shared": "받는 사람",
+      "products": {
+        "forms": "끝"
+      }
+    },
     "To Do": "할 일",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "그러면 To Do가 컴퓨터와 함께 시작되어 알림 영역에서 대기합니다. 모든 작업에 똑같이 적용됩니다.",
     "To the back": "맨 뒤로",

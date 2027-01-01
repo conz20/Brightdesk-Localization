@@ -2135,7 +2135,12 @@
     "Frame slides": "给幻灯片加框",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "字体列表中有适用于{name}的免费字体，例如 {name2}。只有在你选择字体时才会下载。",
     "Freeze": "冻结",
-    "From": "来自",
+    "From": {
+      "shared": "来自",
+      "products": {
+        "forms": "从"
+      }
+    },
     "From (you can leave this empty)": "寄件人（可留空）",
     "From CSV or Excel": "从 CSV 或 Excel",
     "From a Word file…": "从 Word 文件…",
@@ -2831,7 +2836,12 @@
     "Many documents": "多文档",
     "Map": "地图",
     "Margins": "页边距",
-    "Mark": "标记",
+    "Mark": {
+      "shared": "标记",
+      "products": {
+        "forms": "分数"
+      }
+    },
     "Mark as Important": "标记为重要",
     "Mark as completed": "标记为已完成",
     "Mark as done or not done": "标记为已完成或未完成",
@@ -3247,7 +3257,15 @@
     "Notebook permissions": "笔记本权限",
     "Notebook sections": "笔记本分区",
     "Notebooks": "笔记本",
-    "Notes": "注释",
+    "Notes": {
+      "shared": "注释",
+      "products": {
+        "decks": "备注",
+        "lists": "备注",
+        "planner": "备注",
+        "workspace": "备注"
+      }
+    },
     "Notes below slides": "备注在幻灯片下",
     "Notes editor": "笔记编辑器",
     "Notes from every talk": "每次沟通的笔记",
@@ -3464,7 +3482,12 @@
     "PERSONAL WORKSPACES": "个人工作区",
     "Packing for a trip": "旅行打包",
     "Packing list and costs that add up": "行李清单和自动累加的费用",
-    "Page": "分页",
+    "Page": {
+      "shared": "分页",
+      "products": {
+        "notes": "页面"
+      }
+    },
     "Page attachments": "页面附件",
     "Page background": "页面背景",
     "Page border": "页面边框",
@@ -4671,7 +4694,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "由一组文字生成步骤、循环、组织结构图等",
     "Steps, cycles, organisation charts and more, made from a list": "由一个列表生成步骤、循环、组织结构图等",
     "Stickers": "贴纸",
-    "Stock": "股价图",
+    "Stock": {
+      "shared": "股价图",
+      "products": {
+        "database": "库存"
+      }
+    },
     "Stock and supplies": "库存与用品",
     "Stock list": "库存清单",
     "Stone": "岩石",
@@ -4725,7 +4753,9 @@
       "products": {
         "pages": "太阳形",
         "sheets": "太阳形",
-        "decks": "太阳形"
+        "decks": "太阳形",
+        "lists": "周日",
+        "planner": "周日"
       }
     },
     "Sunburst": "旭日图",
@@ -4764,7 +4794,12 @@
     "Table styles": "表格样式",
     "Tables": "表格",
     "Tables, one on each line": "表格，每行一个",
-    "Tabs": "制表位",
+    "Tabs": {
+      "shared": "制表位",
+      "products": {
+        "database": "选项卡"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "在一处打开窗体、报表和查询的选项卡",
     "Tags": "标记",
     "Tags, reminder, files and links to this page": "此页面的标记、提醒、文件和链接",
@@ -5404,7 +5439,12 @@
     "Titles by subject": "按主题的书目",
     "Titles on every page": "每页的标题",
     "Titles, borrowers and loans": "书目、借阅人和借阅",
-    "To": "收件人",
+    "To": {
+      "shared": "收件人",
+      "products": {
+        "forms": "到"
+      }
+    },
     "To Do": "待办事项",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "这样 To Do 会随电脑启动，并在通知区域等待。所有任务都一样。",
     "To the back": "置于底层",

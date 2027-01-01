@@ -2810,7 +2810,12 @@
     "Many documents": "Banyak dokumen",
     "Map": "Peta",
     "Margins": "Margin",
-    "Mark": "Tandai",
+    "Mark": {
+      "shared": "Tandai",
+      "products": {
+        "forms": "Nilai"
+      }
+    },
     "Mark as Important": "Tandai sebagai penting",
     "Mark as completed": "Tandai selesai",
     "Mark as done or not done": "Tandai selesai atau belum",
@@ -4639,7 +4644,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Langkah, siklus, bagan organisasi, dan lainnya dari daftar kata",
     "Steps, cycles, organisation charts and more, made from a list": "Langkah, siklus, bagan organisasi, dan lainnya, dibuat dari daftar",
     "Stickers": "Stiker",
-    "Stock": "Saham",
+    "Stock": {
+      "shared": "Saham",
+      "products": {
+        "database": "Stok"
+      }
+    },
     "Stock and supplies": "Stok dan persediaan",
     "Stock list": "Daftar stok",
     "Stone": "Batu",
@@ -4688,7 +4698,13 @@
     "Summary of the hard parts": "Ringkasan bagian yang sulit",
     "Summary with key figures": "Ringkasan dengan angka utama",
     "Summing junction": "Titik penjumlahan",
-    "Sun": "Matahari",
+    "Sun": {
+      "shared": "Matahari",
+      "products": {
+        "lists": "Min",
+        "planner": "Min"
+      }
+    },
     "Sunburst": "Sunburst",
     "Sunny": "Cerah",
     "Sunrise": "Matahari terbit",
@@ -5355,7 +5371,12 @@
     "Titles by subject": "Judul per subjek",
     "Titles on every page": "Judul di tiap halaman",
     "Titles, borrowers and loans": "Judul, peminjam, dan pinjaman",
-    "To": "Kepada",
+    "To": {
+      "shared": "Kepada",
+      "products": {
+        "forms": "Sampai"
+      }
+    },
     "To Do": "Tugas",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do lalu mulai bersama komputer Anda dan menunggu di area pemberitahuan. Ini sama untuk setiap tugas.",
     "To the back": "Ke belakang",

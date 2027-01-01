@@ -2785,7 +2785,12 @@
     "Many documents": "Hati nyingi",
     "Map": "Ramani",
     "Margins": "Pambizo",
-    "Mark": "Weka alama",
+    "Mark": {
+      "shared": "Weka alama",
+      "products": {
+        "forms": "Alama"
+      }
+    },
     "Mark as Important": "Weka alama kuwa Muhimu",
     "Mark as completed": "Weka alama kuwa imekamilika",
     "Mark as done or not done": "Weka alama kuwa imefanyika au haijafanyika",
@@ -4556,7 +4561,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Hatua, mizunguko, chati za muundo wa shirika na zaidi kutoka orodha ya maneno",
     "Steps, cycles, organisation charts and more, made from a list": "Hatua, mizunguko, chati za muundo wa shirika na zaidi, vilivyotengenezwa kutoka orodha",
     "Stickers": "Vibandiko",
-    "Stock": "Bidhaa ghalani",
+    "Stock": {
+      "shared": "Bidhaa ghalani",
+      "products": {
+        "sheets": "Hisa"
+      }
+    },
     "Stock and supplies": "Bidhaa na vifaa",
     "Stock list": "Orodha ya bidhaa ghalani",
     "Stone": "Jiwe",
@@ -4605,7 +4615,13 @@
     "Summary of the hard parts": "Muhtasari wa sehemu ngumu",
     "Summary with key figures": "Muhtasari wenye takwimu muhimu",
     "Summing junction": "Kiungo cha jumla",
-    "Sun": "Jua",
+    "Sun": {
+      "shared": "Jua",
+      "products": {
+        "lists": "Jumapili",
+        "planner": "Jumapili"
+      }
+    },
     "Sunburst": "Chati ya miale ya jua",
     "Sunny": "Jua kali",
     "Sunrise": "Macheo",
@@ -5265,7 +5281,12 @@
     "Titles by subject": "Vitabu kwa mada",
     "Titles on every page": "Vichwa kwenye kila ukurasa",
     "Titles, borrowers and loans": "Vitabu, waazimaji na maazimo",
-    "To": "Kwa",
+    "To": {
+      "shared": "Kwa",
+      "products": {
+        "forms": "Hadi"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "Kisha To Do huanza pamoja na kompyuta yako na kusubiri katika eneo la arifa. Ni vivyo hivyo kwa kila jukumu.",
     "To the back": "Nyuma kabisa",

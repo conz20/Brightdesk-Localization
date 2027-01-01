@@ -2140,7 +2140,12 @@
     "Frame slides": "為投影片加框",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "字型清單中有適用於{name}的免費字型，例如 {name2}。只有在您選取字型時才會下載。",
     "Freeze": "凍結",
-    "From": "來自",
+    "From": {
+      "shared": "來自",
+      "products": {
+        "forms": "從"
+      }
+    },
     "From (you can leave this empty)": "寄件者（可留空）",
     "From CSV or Excel": "從 CSV 或 Excel",
     "From a Word file…": "從 Word 檔案…",
@@ -2830,7 +2835,12 @@
     "Many documents": "多重文件",
     "Map": "地圖",
     "Margins": "邊界",
-    "Mark": "標記",
+    "Mark": {
+      "shared": "標記",
+      "products": {
+        "forms": "分數"
+      }
+    },
     "Mark as Important": "標示為重要",
     "Mark as completed": "標示為已完成",
     "Mark as done or not done": "標示為已完成或未完成",
@@ -3251,7 +3261,15 @@
     "Notebook permissions": "筆記本權限",
     "Notebook sections": "筆記本章節",
     "Notebooks": "筆記本",
-    "Notes": "附註",
+    "Notes": {
+      "shared": "附註",
+      "products": {
+        "decks": "備註",
+        "lists": "備註",
+        "planner": "備註",
+        "workspace": "備註"
+      }
+    },
     "Notes below slides": "備忘稿在投影片下",
     "Notes editor": "筆記編輯器",
     "Notes from every talk": "每次洽談的筆記",
@@ -3468,7 +3486,12 @@
     "PERSONAL WORKSPACES": "個人工作區",
     "Packing for a trip": "旅行打包",
     "Packing list and costs that add up": "行李清單和自動加總的費用",
-    "Page": "分頁",
+    "Page": {
+      "shared": "分頁",
+      "products": {
+        "notes": "頁面"
+      }
+    },
     "Page attachments": "頁面附件",
     "Page background": "頁面背景",
     "Page border": "頁面框線",
@@ -4660,7 +4683,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "由一串文字產生步驟、循環、組織圖等",
     "Steps, cycles, organisation charts and more, made from a list": "由清單產生步驟、循環、組織圖等",
     "Stickers": "貼圖",
-    "Stock": "股票圖",
+    "Stock": {
+      "shared": "股票圖",
+      "products": {
+        "database": "庫存"
+      }
+    },
     "Stock and supplies": "庫存與用品",
     "Stock list": "庫存清單",
     "Stone": "岩石",
@@ -4714,7 +4742,9 @@
       "products": {
         "pages": "太陽",
         "sheets": "太陽",
-        "decks": "太陽"
+        "decks": "太陽",
+        "lists": "週日",
+        "planner": "週日"
       }
     },
     "Sunburst": "放射環狀圖",
@@ -4753,7 +4783,12 @@
     "Table styles": "表格樣式",
     "Tables": "表格",
     "Tables, one on each line": "表格，每行一個",
-    "Tabs": "定位點",
+    "Tabs": {
+      "shared": "定位點",
+      "products": {
+        "database": "索引標籤"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "在一處開啟表單、報表和查詢的索引標籤",
     "Tags": "標籤",
     "Tags, reminder, files and links to this page": "此頁面的標籤、提醒、檔案和連結",
@@ -5393,7 +5428,12 @@
     "Titles by subject": "按主題的書目",
     "Titles on every page": "每頁的標題",
     "Titles, borrowers and loans": "書目、借閱人和借閱",
-    "To": "收件者",
+    "To": {
+      "shared": "收件者",
+      "products": {
+        "forms": "到"
+      }
+    },
     "To Do": "待辦事項",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "這樣 To Do 會隨電腦啟動，並在通知區域等候。所有工作都一樣。",
     "To the back": "移到最下層",

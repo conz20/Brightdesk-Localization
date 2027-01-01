@@ -2785,7 +2785,12 @@
     "Many documents": "หลายเอกสาร",
     "Map": "แผนที่",
     "Margins": "ระยะขอบ",
-    "Mark": "ทำเครื่องหมาย",
+    "Mark": {
+      "shared": "ทำเครื่องหมาย",
+      "products": {
+        "forms": "คะแนน"
+      }
+    },
     "Mark as Important": "ทำเครื่องหมายว่าสำคัญ",
     "Mark as completed": {
       "shared": "ทำเครื่องหมายว่าเสร็จสมบูรณ์",
@@ -4576,7 +4581,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "ขั้นตอน วัฏจักร ผังองค์กร และอื่น ๆ จากรายการคำ",
     "Steps, cycles, organisation charts and more, made from a list": "ขั้นตอน วัฏจักร ผังองค์กร และอื่น ๆ สร้างจากรายการ",
     "Stickers": "สติกเกอร์",
-    "Stock": "สต็อก",
+    "Stock": {
+      "shared": "สต็อก",
+      "products": {
+        "sheets": "หุ้น"
+      }
+    },
     "Stock and supplies": "สต็อกและวัสดุสิ้นเปลือง",
     "Stock list": "รายการสต็อก",
     "Stone": "หิน",
@@ -4625,7 +4635,13 @@
     "Summary of the hard parts": "สรุปส่วนที่ยาก",
     "Summary with key figures": "สรุปพร้อมตัวเลขสำคัญ",
     "Summing junction": "จุดรวมผล",
-    "Sun": "อา.",
+    "Sun": {
+      "shared": "ดวงอาทิตย์",
+      "products": {
+        "lists": "อาทิตย์",
+        "planner": "อาทิตย์"
+      }
+    },
     "Sunburst": "แผนภูมิซันเบิร์สต์",
     "Sunny": "แดดจ้า",
     "Sunrise": "พระอาทิตย์ขึ้น",

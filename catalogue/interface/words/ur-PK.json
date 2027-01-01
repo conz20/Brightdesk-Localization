@@ -2117,7 +2117,13 @@
     "Frame slides": "فریم والی سلائیڈز",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "{name} کے لیے مفت فونٹ فونٹ کی فہرست میں ہیں، مثلاً {name2}۔ فونٹ صرف تب ڈاؤن لوڈ ہوتا ہے جب آپ اسے منتخب کریں۔",
     "Freeze": "منجمد کریں",
-    "From": "منجانب",
+    "From": {
+      "shared": "منجانب",
+      "products": {
+        "forms": "سے",
+        "database": "ماخذ"
+      }
+    },
     "From (you can leave this empty)": "منجانب (آپ اسے خالی چھوڑ سکتے ہیں)",
     "From CSV or Excel": "CSV یا Excel سے",
     "From a Word file…": "Word فائل سے…",
@@ -4620,7 +4626,13 @@
     "Summary of the hard parts": "مشکل حصوں کا خلاصہ",
     "Summary with key figures": "اہم اعداد و شمار کے ساتھ خلاصہ",
     "Summing junction": "جمع کا جنکشن",
-    "Sun": "اتوار",
+    "Sun": {
+      "shared": "سورج",
+      "products": {
+        "lists": "اتوار",
+        "planner": "اتوار"
+      }
+    },
     "Sunburst": "سن برسٹ",
     "Sunny": "دھوپ والا",
     "Sunrise": "طلوعِ آفتاب",
@@ -5280,7 +5292,12 @@
     "Titles by subject": "موضوع کے لحاظ سے عنوانات",
     "Titles on every page": "ہر صفحے پر عنوانات",
     "Titles, borrowers and loans": "عنوانات، مستعار لینے والے اور اجرا",
-    "To": "بنام",
+    "To": {
+      "shared": "بنام",
+      "products": {
+        "forms": "تک"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "پھر To Do آپ کے کمپیوٹر کے ساتھ شروع ہوتا ہے اور نوٹیفکیشن ایریا میں انتظار کرتا ہے۔ یہ ہر کام کے لیے یکساں ہے۔",
     "To the back": "پیچھے بھیجیں",

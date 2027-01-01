@@ -2406,8 +2406,8 @@
     "In {cell}. Rows are the same when every ticked column is the same. The first one is kept.": "{cell} ਵਿੱਚ। ਕਤਾਰਾਂ ਉਦੋਂ ਇੱਕੋ ਹੁੰਦੀਆਂ ਹਨ ਜਦੋਂ ਨਿਸ਼ਾਨ ਲੱਗਿਆ ਹਰ ਕਾਲਮ ਇੱਕੋ ਹੋਵੇ। ਪਹਿਲੀ ਰੱਖੀ ਜਾਂਦੀ ਹੈ।",
     "Income and spending, planned and real": "ਆਮਦਨ ਅਤੇ ਖਰਚਾ, ਯੋਜਨਾਬੱਧ ਅਤੇ ਅਸਲ",
     "Income, costs and profit for four quarters": "ਚਾਰ ਤਿਮਾਹੀਆਂ ਦੀ ਆਮਦਨ, ਖਰਚੇ ਅਤੇ ਮੁਨਾਫ਼ਾ",
-    "Increase indent": "ਹਾਸ਼ੀਆ ਵਧਾਓ",
-    "Indent": "ਹਾਸ਼ੀਆ",
+    "Increase indent": "ਇੰਡੈਂਟ ਵਧਾਓ",
+    "Indent": "ਇੰਡੈਂਟ",
     "Index": "ਤਤਕਰਾ",
     "Indigo": "ਗੂੜ੍ਹਾ ਨੀਲਾ",
     "Info": "ਜਾਣਕਾਰੀ",
@@ -4631,7 +4631,13 @@
     "Summary of the hard parts": "ਔਖੇ ਹਿੱਸਿਆਂ ਦਾ ਸਾਰ",
     "Summary with key figures": "ਮੁੱਖ ਅੰਕੜਿਆਂ ਸਮੇਤ ਸਾਰ",
     "Summing junction": "ਜੋੜ ਜੰਕਸ਼ਨ",
-    "Sun": "ਸੂਰਜ",
+    "Sun": {
+      "shared": "ਸੂਰਜ",
+      "products": {
+        "lists": "ਐਤ",
+        "planner": "ਐਤ"
+      }
+    },
     "Sunburst": "ਸਨਬਰਸਟ",
     "Sunny": "ਧੁੱਪ ਵਾਲਾ",
     "Sunrise": "ਸੂਰਜ ਚੜ੍ਹਨਾ",
@@ -5291,7 +5297,12 @@
     "Titles by subject": "ਵਿਸ਼ੇ ਅਨੁਸਾਰ ਸਿਰਲੇਖ",
     "Titles on every page": "ਹਰ ਪੰਨੇ 'ਤੇ ਸਿਰਲੇਖ",
     "Titles, borrowers and loans": "ਸਿਰਲੇਖ, ਉਧਾਰ ਲੈਣ ਵਾਲੇ ਅਤੇ ਉਧਾਰ",
-    "To": "ਨੂੰ",
+    "To": {
+      "shared": "ਨੂੰ",
+      "products": {
+        "forms": "ਤੱਕ"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "ਫਿਰ To Do ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਸੂਚਨਾ ਖੇਤਰ ਵਿੱਚ ਉਡੀਕ ਕਰਦਾ ਹੈ। ਇਹ ਹਰ ਕਾਰਜ ਲਈ ਇੱਕੋ ਜਿਹਾ ਹੈ।",
     "To the back": "ਸਭ ਤੋਂ ਪਿੱਛੇ",

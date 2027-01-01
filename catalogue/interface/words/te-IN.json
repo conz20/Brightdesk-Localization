@@ -2785,7 +2785,12 @@
     "Many documents": "అనేక డాక్యుమెంట్‌లు",
     "Map": "మ్యాప్",
     "Margins": "అంచులు",
-    "Mark": "గుర్తించు",
+    "Mark": {
+      "shared": "గుర్తించు",
+      "products": {
+        "forms": "మార్కులు"
+      }
+    },
     "Mark as Important": "ముఖ్యమైనదిగా గుర్తించు",
     "Mark as completed": "పూర్తయినట్లు గుర్తించు",
     "Mark as done or not done": "పూర్తయినట్లు లేదా పూర్తి కానట్లు గుర్తించు",
@@ -4620,7 +4625,13 @@
     "Summary of the hard parts": "కష్టమైన భాగాల సారాంశం",
     "Summary with key figures": "కీలక గణాంకాలతో సారాంశం",
     "Summing junction": "సంకలన కూడలి",
-    "Sun": "సూర్యుడు",
+    "Sun": {
+      "shared": "సూర్యుడు",
+      "products": {
+        "lists": "ఆది",
+        "planner": "ఆది"
+      }
+    },
     "Sunburst": "సన్‌బర్స్ట్",
     "Sunny": "ఎండగా",
     "Sunrise": "సూర్యోదయం",

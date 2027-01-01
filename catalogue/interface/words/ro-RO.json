@@ -2790,7 +2790,12 @@
     "Many documents": "Mai multe documente",
     "Map": "Hartă",
     "Margins": "Margini",
-    "Mark": "Marcare",
+    "Mark": {
+      "shared": "Marcare",
+      "products": {
+        "forms": "Punctaj"
+      }
+    },
     "Mark as Important": "Marcare ca importantă",
     "Mark as completed": "Marcare ca finalizată",
     "Mark as done or not done": "Marcare ca terminată sau neterminată",
@@ -4576,7 +4581,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Pași, cicluri, organigrame și altele dintr-o listă de cuvinte",
     "Steps, cycles, organisation charts and more, made from a list": "Pași, cicluri, organigrame și altele, create dintr-o listă",
     "Stickers": "Autocolante",
-    "Stock": "Bursier",
+    "Stock": {
+      "shared": "Bursier",
+      "products": {
+        "database": "Stoc"
+      }
+    },
     "Stock and supplies": "Stoc și consumabile",
     "Stock list": "Listă de stoc",
     "Stone": "Piatră",
@@ -4625,7 +4635,13 @@
     "Summary of the hard parts": "Rezumatul părților dificile",
     "Summary with key figures": "Rezumat cu cifre cheie",
     "Summing junction": "Joncțiune de însumare",
-    "Sun": "Soare",
+    "Sun": {
+      "shared": "Soare",
+      "products": {
+        "lists": "dum.",
+        "planner": "dum."
+      }
+    },
     "Sunburst": "Rază de soare",
     "Sunny": "Însorit",
     "Sunrise": "Răsărit",
@@ -4662,7 +4678,12 @@
     "Table styles": "Stiluri de tabel",
     "Tables": "Tabele",
     "Tables, one on each line": "Tabele, câte unul pe rând",
-    "Tabs": "File",
+    "Tabs": {
+      "shared": "File",
+      "products": {
+        "pages": "Tabulatori"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "File care deschid formularele, rapoartele și interogările dvs. într-un singur loc",
     "Tags": "Etichete",
     "Tags, reminder, files and links to this page": "Etichete, memento, fișiere și linkuri către această pagină",
@@ -5285,7 +5306,12 @@
     "Titles by subject": "Titluri după subiect",
     "Titles on every page": "Titluri pe fiecare pagină",
     "Titles, borrowers and loans": "Titluri, cititori și împrumuturi",
-    "To": "Către",
+    "To": {
+      "shared": "Către",
+      "products": {
+        "forms": "Până la"
+      }
+    },
     "To Do": "De făcut",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do pornește apoi odată cu computerul și așteaptă în zona de notificare. Același lucru este valabil pentru fiecare activitate.",
     "To the back": "În spate",

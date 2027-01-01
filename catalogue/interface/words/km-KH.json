@@ -2790,7 +2790,12 @@
     "Many documents": "ឯកសារច្រើន",
     "Map": "ផែនទី",
     "Margins": "រឹម",
-    "Mark": "សម្គាល់",
+    "Mark": {
+      "shared": "សម្គាល់",
+      "products": {
+        "forms": "ពិន្ទុ"
+      }
+    },
     "Mark as Important": "សម្គាល់ថាសំខាន់",
     "Mark as completed": "សម្គាល់ថាបានបញ្ចប់",
     "Mark as done or not done": "សម្គាល់ថារួចរាល់ ឬមិនទាន់រួចរាល់",
@@ -4615,7 +4620,13 @@
     "Summary of the hard parts": "សេចក្ដីសង្ខេបនៃផ្នែកពិបាកៗ",
     "Summary with key figures": "សេចក្ដីសង្ខេបជាមួយតួលេខសំខាន់ៗ",
     "Summing junction": "ចំណុចប្រមូលផលបូក",
-    "Sun": "ព្រះអាទិត្យ",
+    "Sun": {
+      "shared": "ព្រះអាទិត្យ",
+      "products": {
+        "lists": "អាទិត្យ",
+        "planner": "អាទិត្យ"
+      }
+    },
     "Sunburst": "គំនូសតាងពន្លឺព្រះអាទិត្យ",
     "Sunny": "មានថ្ងៃ",
     "Sunrise": "ថ្ងៃរះ",
@@ -5275,7 +5286,12 @@
     "Titles by subject": "ចំណងជើងតាមប្រធានបទ",
     "Titles on every page": "ចំណងជើងលើគ្រប់ទំព័រ",
     "Titles, borrowers and loans": "ចំណងជើង អ្នកខ្ចី និងការខ្ចី",
-    "To": "ជូន",
+    "To": {
+      "shared": "ជូន",
+      "products": {
+        "forms": "ដល់"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "បន្ទាប់មក To Do ចាប់ផ្ដើមជាមួយកុំព្យូទ័ររបស់អ្នក ហើយរង់ចាំនៅក្នុងតំបន់ជូនដំណឹង។ នេះដូចគ្នាសម្រាប់គ្រប់កិច្ចការ។",
     "To the back": "ទៅខាងក្រោយ",

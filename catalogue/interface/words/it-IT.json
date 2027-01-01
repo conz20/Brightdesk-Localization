@@ -2791,7 +2791,12 @@
     "Many documents": "Più documenti",
     "Map": "Mappa",
     "Margins": "Margini",
-    "Mark": "Segna",
+    "Mark": {
+      "shared": "Segna",
+      "products": {
+        "forms": "Punti"
+      }
+    },
     "Mark as Important": "Segna come importante",
     "Mark as completed": "Segna come completata",
     "Mark as done or not done": "Segna come completata o no",
@@ -3892,7 +3897,7 @@
     "References": "Riferimenti",
     "References at the end": "Bibliografia alla fine",
     "References on their own page": "La bibliografia su una pagina a parte",
-    "Refresh": "Ricalcola",
+    "Refresh": "Aggiorna",
     "Regression": "Regressione",
     "Regression of": "Regressione di",
     "Rehearse and record": "Prova e registra",
@@ -4619,7 +4624,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Passaggi, cicli, organigrammi e altro da un elenco di parole",
     "Steps, cycles, organisation charts and more, made from a list": "Passaggi, cicli, organigrammi e altro, creati da un elenco",
     "Stickers": "Adesivi",
-    "Stock": "Azionario",
+    "Stock": {
+      "shared": "Azionario",
+      "products": {
+        "database": "Magazzino"
+      }
+    },
     "Stock and supplies": "Scorte e forniture",
     "Stock list": "Elenco scorte",
     "Stone": "Pietra",
@@ -4668,7 +4678,13 @@
     "Summary of the hard parts": "Riepilogo delle parti difficili",
     "Summary with key figures": "Sintesi con cifre chiave",
     "Summing junction": "Giunzione di somma",
-    "Sun": "Sole",
+    "Sun": {
+      "shared": "Sole",
+      "products": {
+        "lists": "dom",
+        "planner": "dom"
+      }
+    },
     "Sunburst": "Raggiera",
     "Sunny": "Soleggiato",
     "Sunrise": "Alba",
@@ -4705,7 +4721,12 @@
     "Table styles": "Stili tabella",
     "Tables": "Tabelle",
     "Tables, one on each line": "Tabelle, una per riga",
-    "Tabs": "Tabulazioni",
+    "Tabs": {
+      "shared": "Tabulazioni",
+      "products": {
+        "database": "Schede"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Schede che aprono maschere, report e query in un unico posto",
     "Tags": "Tag",
     "Tags, reminder, files and links to this page": "Tag, promemoria, file e link a questa pagina",

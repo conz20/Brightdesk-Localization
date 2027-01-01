@@ -2522,7 +2522,12 @@
     "Frame slides": "Folien umrahmen",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "Kostenlose Schriftarten für {name} finden Sie in der Schriftartenliste, zum Beispiel {name2}. Eine Schriftart wird nur heruntergeladen, wenn Sie sie auswählen.",
     "Freeze": "Fixieren",
-    "From": "Aus",
+    "From": {
+      "shared": "Aus",
+      "products": {
+        "forms": "Von"
+      }
+    },
     "From (you can leave this empty)": "Absender (kann leer bleiben)",
     "From CSV or Excel": "Aus CSV oder Excel",
     "From a Word file…": "Aus einer Word-Datei…",
@@ -3201,7 +3206,12 @@
     "Many documents": "Mehrere Dokumente",
     "Map": "Karte",
     "Margins": "Seitenränder",
-    "Mark": "Markieren",
+    "Mark": {
+      "shared": "Markieren",
+      "products": {
+        "forms": "Punkte"
+      }
+    },
     "Mark as Important": "Als wichtig markieren",
     "Mark as completed": "Als erledigt markieren",
     "Mark as done or not done": "Als erledigt oder nicht erledigt markieren",
@@ -4297,7 +4307,7 @@
     "References": "Verweise",
     "References at the end": "Literatur am Ende",
     "References on their own page": "Literatur auf einer eigenen Seite",
-    "Refresh": "Neu berechnen",
+    "Refresh": "Aktualisieren",
     "Regression": "Regression",
     "Regression of": "Regression von",
     "Rehearse and record": "Proben und aufnehmen",
@@ -5052,7 +5062,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Schritte, Kreisläufe, Organigramme und mehr aus einer Liste von Wörtern",
     "Steps, cycles, organisation charts and more, made from a list": "Schritte, Kreisläufe, Organigramme und mehr, aus einer Liste erstellt",
     "Stickers": "Sticker",
-    "Stock": "Kurs",
+    "Stock": {
+      "shared": "Kurs",
+      "products": {
+        "database": "Lagerbestand"
+      }
+    },
     "Stock and supplies": "Bestand und Vorräte",
     "Stock list": "Lagerliste",
     "Stone": "Stein",
@@ -5101,7 +5116,13 @@
     "Summary of the hard parts": "Zusammenfassung der schwierigen Teile",
     "Summary with key figures": "Zusammenfassung mit Kennzahlen",
     "Summing junction": "Summierstelle",
-    "Sun": "Sonne",
+    "Sun": {
+      "shared": "Sonne",
+      "products": {
+        "lists": "So",
+        "planner": "So"
+      }
+    },
     "Sunburst": "Sunburst",
     "Sunny": "Sonnig",
     "Sunrise": "Sonnenaufgang",
@@ -5138,7 +5159,12 @@
     "Table styles": "Tabellenformatvorlagen",
     "Tables": "Tabellen",
     "Tables, one on each line": "Tabellen, eine pro Zeile",
-    "Tabs": "Tabstopps",
+    "Tabs": {
+      "shared": "Tabstopps",
+      "products": {
+        "database": "Registerkarten"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Registerkarten, die Ihre Formulare, Berichte und Abfragen an einem Ort öffnen",
     "Tags": "Tags",
     "Tags, reminder, files and links to this page": "Tags, Erinnerung, Dateien und Links zu dieser Seite",
@@ -5761,7 +5787,12 @@
     "Titles by subject": "Titel nach Thema",
     "Titles on every page": "Titel auf jeder Seite",
     "Titles, borrowers and loans": "Titel, Ausleihende und Ausleihen",
-    "To": "An",
+    "To": {
+      "shared": "An",
+      "products": {
+        "forms": "Bis"
+      }
+    },
     "To Do": "Aufgabe",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do startet dann mit Ihrem Computer und wartet im Infobereich. Das gilt für alle Aufgaben.",
     "To the back": "Ganz nach hinten",
