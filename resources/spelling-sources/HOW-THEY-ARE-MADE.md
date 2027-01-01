@@ -14,3 +14,11 @@ sed -E 's/[ \t]+[a-z]{2}:.*$//' da_DK.dic
 ```
 
 `more-languages.json` has the SHA-256 of every result. The other seven lists are the files Electron publishes.
+
+Czech, Indonesian, Korean, Norwegian, Polish, Brazilian Portuguese, Slovak, Ukrainian and Vietnamese are converted the same
+way from the packages of Ubuntu 24.04 that `more-languages.json` names. The converter cannot read the `IGNORE` line of the
+Ukrainian rules, so it is left out first:
+
+```bash
+sed '/^IGNORE/d' uk_UA.aff
+```

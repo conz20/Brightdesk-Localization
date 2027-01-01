@@ -60,7 +60,7 @@ The follow-up review has also recorded 27 additional primary-language candidates
 
 The static engine review against the pinned `nspell 2.1.5` feature table is in `catalogue/dictionary-engine-review.json`. Fourteen of the 27 additional candidates have no documented unsupported directive beyond `SET`; 13 contain at least one further unsupported feature. This is not an engine test: **zero candidates have verified engine compatibility**, and no candidate is cleared for distribution.
 
-Spelling lists for 13 languages (French, German, Spanish, Italian, Russian, Turkish, Dutch, Swedish, Greek, Persian, Hebrew, Romanian and Danish) are added to the products themselves. [What was checked](docs/licence-reviews/bundled-word-lists.md) records their licences, and their source files are in `resources/spelling-sources`. They are not packs of the catalogue above.
+Spelling lists for 22 languages (French, German, Spanish, Italian, Russian, Turkish, Dutch, Swedish, Greek, Persian, Hebrew, Romanian, Danish, Czech, Indonesian, Korean, Norwegian, Polish, Brazilian Portuguese, Slovak, Ukrainian and Vietnamese) are added to the products themselves. [What was checked](docs/licence-reviews/bundled-word-lists.md) records their licences, and their source files are in `resources/spelling-sources`. They are not packs of the catalogue above.
 
 ## Official resource downloader
 
