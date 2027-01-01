@@ -63,7 +63,24 @@ Measured on Brightdesk's own wording, which is right, 1% to 4% of the words were
 Portuguese, Slovak and Ukrainian, and 7% to 11% in Indonesian, Korean, Norwegian and Vietnamese. Most are product names,
 English terms and joined words.
 
-Measured the same way and left out on 1 January 2027: Tamil (84% marked), Hindi (30%) and Hungarian (18%).
+Left out of the converted lists: Hungarian, because the converter loses many of its word forms.
+
+## Checked with Hunspell itself
+
+The products also carry Hunspell 1.7.3 (MPL-1.1, GPL-2.0 or LGPL-2.1; built by `@farscrl/hunspell-wasm` 1.0.1, MIT) for
+languages the built-in checker has no good list for. It reads the makers' own files, so the products carry the source
+itself, in `src/own-spelling/`. No lawyer has checked these licences.
+
+| Language | Licence in the copyright file | Package | Right words marked |
+| --- | --- | --- | --- |
+| Arabic (`ar`) | GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1 | hunspell-ar 3.2-1.2 | 0.4% |
+| Hungarian (`hu`) | GPL-3.0-or-later OR LGPL-3.0-or-later OR MPL-2.0 | hunspell-hu 1:24.2.1-1 | 0.4% |
+| Filipino (`fil`) | GPL-2.0-or-later | myspell-tl 0.4-0-22 | 4.4% |
+
+Measured the same way on 1 January 2027 and not good enough, as a share of Brightdesk's own wording: Sinhala 9%, Swahili
+10%, Hindi 13%, Kannada 17%, Marathi 22%, Nepali 24%, Gujarati 25%, Zulu 31%, Bengali 34%, Punjabi 40%, Telugu 41%,
+Malayalam 44%, Amharic 60% and Tamil 65%. Thai marks only 1%, but often marks the wrong part of a word, because Thai has
+no spaces between words, and then offers the wrong correction.
 
 ## Not good enough yet
 
