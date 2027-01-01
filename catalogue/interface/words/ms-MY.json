@@ -2790,7 +2790,12 @@
     "Many documents": "Banyak dokumen",
     "Map": "Peta",
     "Margins": "Margin",
-    "Mark": "Tanda",
+    "Mark": {
+      "shared": "Tanda",
+      "products": {
+        "forms": "Markah"
+      }
+    },
     "Mark as Important": "Tandakan sebagai Penting",
     "Mark as completed": "Tandakan sebagai selesai",
     "Mark as done or not done": "Tandakan sebagai siap atau belum",
@@ -4566,7 +4571,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Langkah, kitaran, carta organisasi dan banyak lagi daripada senarai perkataan",
     "Steps, cycles, organisation charts and more, made from a list": "Langkah, kitaran, carta organisasi dan banyak lagi, dibina daripada senarai",
     "Stickers": "Pelekat",
-    "Stock": "Stok",
+    "Stock": {
+      "shared": "Stok",
+      "products": {
+        "sheets": "Saham"
+      }
+    },
     "Stock and supplies": "Stok dan bekalan",
     "Stock list": "Senarai stok",
     "Stone": "Batu",
@@ -4615,7 +4625,13 @@
     "Summary of the hard parts": "Ringkasan bahagian yang sukar",
     "Summary with key figures": "Ringkasan dengan angka utama",
     "Summing junction": "Simpang penjumlahan",
-    "Sun": "Matahari",
+    "Sun": {
+      "shared": "Matahari",
+      "products": {
+        "lists": "Ahd",
+        "planner": "Ahd"
+      }
+    },
     "Sunburst": "Pancaran matahari",
     "Sunny": "Cerah",
     "Sunrise": "Matahari terbit",
@@ -5275,7 +5291,12 @@
     "Titles by subject": "Judul mengikut subjek",
     "Titles on every page": "Tajuk pada setiap halaman",
     "Titles, borrowers and loans": "Judul, peminjam dan pinjaman",
-    "To": "Kepada",
+    "To": {
+      "shared": "Kepada",
+      "products": {
+        "forms": "Hingga"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do kemudian bermula bersama komputer anda dan menunggu dalam kawasan pemberitahuan. Ini sama untuk setiap tugasan.",
     "To the back": "Ke belakang",

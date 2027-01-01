@@ -153,6 +153,7 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Fit | de-DE, ja-JP, ru-RU, vi-VN, zh-CN, zh-TW |
 | Food | ar-SA, fr-FR, tr-TR |
 | Forest | ar-SA, hi-IN, ja-JP, ko-KR |
+| From | de-DE, es-ES, fi-FI, fil-PH, he-IL, hu-HU, ja-JP, ko-KR, ne-NP, ru-RU, si-LK, ta-IN, tr-TR, ur-PK, zh-CN, zh-TW |
 | Funnel | ar-SA, ko-KR |
 | Glow | it-IT |
 | Go to | ar-SA, id-ID |
@@ -168,7 +169,7 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Lock | ko-KR, ru-RU |
 | Looks for a newer version | zh-CN, zh-TW |
 | Make a table | de-DE, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
-| Mark | am-ET, cs-CZ, el-GR, fil-PH, gu-IN, ha-NG, mr-IN, pa-IN, sv-SE, ta-IN, ur-PK, yo-NG |
+| Mark | am-ET, ar-SA, bn-BD, cs-CZ, da-DK, de-DE, el-GR, es-ES, fa-IR, fi-FI, fil-PH, fr-FR, gu-IN, ha-NG, he-IL, hi-IN, hu-HU, id-ID, it-IT, ja-JP, km-KH, kn-IN, ko-KR, ml-IN, mr-IN, ms-MY, my-MM, nb-NO, ne-NP, nl-NL, pa-IN, pl-PL, pt-BR, ro-RO, ru-RU, si-LK, sk-SK, sv-SE, sw-KE, ta-IN, te-IN, th-TH, tr-TR, uk-UA, ur-PK, vi-VN, yo-NG, zh-CN, zh-TW, zu-ZA |
 | Mark as completed | ar-SA, el-GR, fil-PH, fr-FR, ha-NG, hi-IN, ig-NG, ja-JP, ko-KR, mr-IN, my-MM, ne-NP, ru-RU, th-TH, uk-UA, ur-PK, vi-VN, yo-NG |
 | Marker | ar-SA, es-ES, fr-FR, it-IT, pt-BR, tr-TR, vi-VN |
 | Media | ar-SA, it-IT, vi-VN |
@@ -186,11 +187,13 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Next step | it-IT, pt-BR |
 | Normal margins | de-DE, ko-KR |
 | Note | ja-JP, ko-KR, ru-RU, zh-CN, zh-TW |
+| Notes | ar-SA, ja-JP, ko-KR, ru-RU, zh-CN, zh-TW |
 | Nothing matches that. | ar-SA, de-DE, es-ES, hi-IN, ja-JP, ko-KR, ru-RU, zh-CN, zh-TW |
 | Numbering | ar-SA, it-IT |
 | Ocean | ar-SA, hi-IN, ja-JP, ko-KR |
-| Order | ha-NG |
+| Order | am-ET, ha-NG, pl-PL |
 | Outline | ar-SA, pt-BR, tr-TR, vi-VN |
+| Page | zh-CN, zh-TW |
 | Page {page} of {pages} | ar-SA, hi-IN, ko-KR |
 | Pen | hi-IN, zh-CN |
 | Preview | pt-BR, ru-RU |
@@ -212,15 +215,16 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Start up | de-DE, es-ES, hi-IN, id-ID, ja-JP, ko-KR, vi-VN |
 | Stays on this computer | gu-IN, ig-NG, ml-IN, mr-IN, my-MM, pa-IN |
 | Step | ar-SA, de-DE, fr-FR, hi-IN, it-IT, ja-JP, pt-BR, zh-CN, zh-TW |
-| Stock | fa-IR |
+| Stock | am-ET, ar-SA, cs-CZ, da-DK, de-DE, el-GR, es-ES, fa-IR, fi-FI, fr-FR, ha-NG, he-IL, hu-HU, id-ID, it-IT, ja-JP, kn-IN, ko-KR, mr-IN, ms-MY, my-MM, nb-NO, ne-NP, nl-NL, pl-PL, pt-BR, ro-RO, ru-RU, si-LK, sk-SK, sv-SE, sw-KE, ta-IN, th-TH, tr-TR, uk-UA, vi-VN, zh-CN, zh-TW |
 | Strikethrough | hi-IN |
 | Sum | ar-SA, ja-JP, ko-KR |
-| Sun | ar-SA, ja-JP, ko-KR, zh-CN, zh-TW |
+| Sun | am-ET, ar-SA, bn-BD, cs-CZ, da-DK, de-DE, el-GR, es-ES, fa-IR, fi-FI, fil-PH, fr-FR, gu-IN, ha-NG, he-IL, hi-IN, hu-HU, id-ID, ig-NG, it-IT, ja-JP, km-KH, kn-IN, ko-KR, ml-IN, mr-IN, ms-MY, my-MM, nb-NO, ne-NP, nl-NL, pa-IN, pl-PL, pt-BR, ro-RO, ru-RU, si-LK, sk-SK, sv-SE, sw-KE, ta-IN, te-IN, th-TH, tr-TR, uk-UA, ur-PK, vi-VN, yo-NG, zh-CN, zh-TW, zu-ZA |
 | Sunrise | ar-SA, fr-FR, ko-KR |
+| Tabs | ar-SA, cs-CZ, da-DK, de-DE, el-GR, es-ES, fi-FI, fr-FR, ha-NG, hu-HU, it-IT, nb-NO, nl-NL, pl-PL, pt-BR, ro-RO, ru-RU, sk-SK, sv-SE, uk-UA, zh-CN, zh-TW |
 | The words go into the message | ar-SA, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | This picture could not be read. It may be damaged. | hi-IN, ja-JP, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | Timeline | ar-SA, es-ES, zh-CN, zh-TW |
-| To | ta-IN |
+| To | am-ET, bn-BD, cs-CZ, de-DE, el-GR, es-ES, fi-FI, fil-PH, gu-IN, he-IL, hi-IN, hu-HU, id-ID, ig-NG, ja-JP, km-KH, kn-IN, ko-KR, ml-IN, mr-IN, ms-MY, my-MM, nl-NL, pa-IN, pt-BR, ro-RO, ru-RU, si-LK, sk-SK, sw-KE, ta-IN, tr-TR, uk-UA, ur-PK, yo-NG, zh-CN, zh-TW |
 | Wide margins | de-DE |
 | Words | ar-SA, de-DE, es-ES, fr-FR, hi-IN, id-ID, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
 | Your own email program opens with a new message. You choose who it goes to and press Send. | ar-SA, de-DE, es-ES, fr-FR, hi-IN, it-IT, ja-JP, ko-KR, pt-BR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |

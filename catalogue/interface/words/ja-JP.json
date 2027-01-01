@@ -2150,7 +2150,12 @@
     "Frame slides": "スライドに枠を付ける",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "{name} 用の無料フォントはフォント一覧にあります（例: {name2}）。フォントは選んだときだけダウンロードされます。",
     "Freeze": "固定",
-    "From": "対象",
+    "From": {
+      "shared": "対象",
+      "products": {
+        "forms": "開始"
+      }
+    },
     "From (you can leave this empty)": "差出人 (空のままでもかまいません)",
     "From CSV or Excel": "CSV または Excel から",
     "From a Word file…": "Word ファイルから…",
@@ -2833,7 +2838,12 @@
     "Many documents": "複数の書類",
     "Map": "地図",
     "Margins": "余白",
-    "Mark": "登録",
+    "Mark": {
+      "shared": "登録",
+      "products": {
+        "forms": "得点"
+      }
+    },
     "Mark as Important": "重要としてマーク",
     "Mark as completed": {
       "shared": "完了にする",
@@ -3256,7 +3266,15 @@
     "Notebook permissions": "ノートブックのアクセス許可",
     "Notebook sections": "ノートブックのセクション",
     "Notebooks": "ノートブック",
-    "Notes": "注釈",
+    "Notes": {
+      "shared": "注釈",
+      "products": {
+        "decks": "メモ",
+        "lists": "メモ",
+        "planner": "メモ",
+        "workspace": "メモ"
+      }
+    },
     "Notes below slides": "スライドの下にノート",
     "Notes editor": "ノート エディター",
     "Notes from every talk": "毎回の打ち合わせのメモ",
@@ -3948,7 +3966,7 @@
     "References": "参考資料",
     "References at the end": "最後に参考文献",
     "References on their own page": "参考文献は別ページに",
-    "Refresh": "再計算",
+    "Refresh": "更新",
     "Regression": "回帰分析",
     "Regression of": "回帰の対象",
     "Rehearse and record": "リハーサルと記録",
@@ -4694,7 +4712,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "単語のリストから作るステップ、循環、組織図など",
     "Steps, cycles, organisation charts and more, made from a list": "リストから作るステップ、循環、組織図など",
     "Stickers": "ステッカー",
-    "Stock": "株価",
+    "Stock": {
+      "shared": "株価",
+      "products": {
+        "database": "在庫"
+      }
+    },
     "Stock and supplies": "在庫と備品",
     "Stock list": "在庫リスト",
     "Stone": "石",
@@ -4749,11 +4772,10 @@
     "Summary with key figures": "主要な数値付きの概要",
     "Summing junction": "和接合",
     "Sun": {
-      "shared": "サン",
+      "shared": "太陽",
       "products": {
-        "pages": "太陽",
-        "sheets": "太陽",
-        "decks": "太陽"
+        "lists": "日",
+        "planner": "日"
       }
     },
     "Sunburst": "サンバースト",
@@ -5427,7 +5449,12 @@
     "Titles by subject": "分野別の書名",
     "Titles on every page": "各ページに入れるタイトル",
     "Titles, borrowers and loans": "書名、借りた人、貸出",
-    "To": "宛先",
+    "To": {
+      "shared": "宛先",
+      "products": {
+        "forms": "終了"
+      }
+    },
     "To Do": "タスク",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do はコンピューターと一緒に起動し、通知領域で待機します。これはすべてのタスクで同じです。",
     "To the back": "最背面へ",

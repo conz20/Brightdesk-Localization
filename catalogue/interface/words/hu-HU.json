@@ -2117,7 +2117,12 @@
     "Frame slides": "Diák keretezése",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "{name} nyelvhez ingyenes betűtípusok találhatók a betűtípuslistában, például {name2}. Egy betűtípus csak akkor töltődik le, ha kiválasztja.",
     "Freeze": "Rögzítés",
-    "From": "Kezdete",
+    "From": {
+      "shared": "Kezdete",
+      "products": {
+        "database": "Forrás"
+      }
+    },
     "From (you can leave this empty)": "Feladó (üresen hagyható)",
     "From CSV or Excel": "CSV- vagy Excel-fájlból",
     "From a Word file…": "Word-fájlból…",
@@ -2790,7 +2795,12 @@
     "Many documents": "Több dokumentum",
     "Map": "Térkép",
     "Margins": "Margók",
-    "Mark": "Jelölés",
+    "Mark": {
+      "shared": "Jelölés",
+      "products": {
+        "forms": "Pont"
+      }
+    },
     "Mark as Important": "Megjelölés fontosként",
     "Mark as completed": "Megjelölés befejezettként",
     "Mark as done or not done": "Megjelölés készként vagy nem készként",
@@ -4576,7 +4586,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Lépések, ciklusok, szervezeti diagramok és még sok más egy szólistából",
     "Steps, cycles, organisation charts and more, made from a list": "Lépések, ciklusok, szervezeti diagramok és még sok más, egy listából készítve",
     "Stickers": "Matricák",
-    "Stock": "Készlet",
+    "Stock": {
+      "shared": "Készlet",
+      "products": {
+        "sheets": "Árfolyam"
+      }
+    },
     "Stock and supplies": "Készlet és kellékek",
     "Stock list": "Készletlista",
     "Stone": "Kő",
@@ -4625,7 +4640,13 @@
     "Summary of the hard parts": "A nehéz részek összefoglalója",
     "Summary with key figures": "Összefoglaló kulcsszámokkal",
     "Summing junction": "Összegző csomópont",
-    "Sun": "Nap",
+    "Sun": {
+      "shared": "Nap",
+      "products": {
+        "lists": "V",
+        "planner": "V"
+      }
+    },
     "Sunburst": "Napkitörés",
     "Sunny": "Napos",
     "Sunrise": "Napfelkelte",
@@ -4662,7 +4683,12 @@
     "Table styles": "Táblázatstílusok",
     "Tables": "Táblázatok",
     "Tables, one on each line": "Táblázatok, soronként egy",
-    "Tabs": "Lapfülek",
+    "Tabs": {
+      "shared": "Lapfülek",
+      "products": {
+        "pages": "Tabulátorok"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Lapfülek, amelyek egy helyen nyitják meg az űrlapokat, jelentéseket és lekérdezéseket",
     "Tags": "Címkék",
     "Tags, reminder, files and links to this page": "Címkék, emlékeztető, fájlok és hivatkozások erre az oldalra",
@@ -5285,7 +5311,12 @@
     "Titles by subject": "Címek tantárgy szerint",
     "Titles on every page": "Címek minden oldalon",
     "Titles, borrowers and loans": "Címek, kölcsönzők és kölcsönzések",
-    "To": "Címzett",
+    "To": {
+      "shared": "Címzett",
+      "products": {
+        "forms": "Vége"
+      }
+    },
     "To Do": "Teendők",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "A To Do ezután a számítógéppel együtt indul, és az értesítési területen várakozik. Ez minden feladatra ugyanígy érvényes.",
     "To the back": "Hátra",

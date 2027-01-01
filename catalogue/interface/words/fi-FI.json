@@ -2117,7 +2117,13 @@
     "Frame slides": "Kehystä diat",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "Ilmaisia fontteja kielelle {name} on fonttiluettelossa, esimerkiksi {name2}. Fontti ladataan vain, kun valitset sen.",
     "Freeze": "Kiinnitä",
-    "From": "Lähettäjä",
+    "From": {
+      "shared": "Lähettäjä",
+      "products": {
+        "forms": "Alkaen",
+        "database": "Lähde"
+      }
+    },
     "From (you can leave this empty)": "Lähettäjä (voit jättää tyhjäksi)",
     "From CSV or Excel": "CSV- tai Excel-tiedostosta",
     "From a Word file…": "Word-tiedostosta…",
@@ -2785,7 +2791,12 @@
     "Many documents": "Monta asiakirjaa",
     "Map": "Kartta",
     "Margins": "Reunukset",
-    "Mark": "Merkitse",
+    "Mark": {
+      "shared": "Merkitse",
+      "products": {
+        "forms": "Pisteet"
+      }
+    },
     "Mark as Important": "Merkitse tärkeäksi",
     "Mark as completed": "Merkitse valmiiksi",
     "Mark as done or not done": "Merkitse valmiiksi tai keskeneräiseksi",
@@ -4561,7 +4572,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Vaiheita, kiertoja, organisaatiokaavioita ja muuta sanaluettelosta",
     "Steps, cycles, organisation charts and more, made from a list": "Vaiheita, kiertoja, organisaatiokaavioita ja muuta luettelosta luotuna",
     "Stickers": "Tarrat",
-    "Stock": "Varasto",
+    "Stock": {
+      "shared": "Varasto",
+      "products": {
+        "sheets": "Pörssi"
+      }
+    },
     "Stock and supplies": "Varasto ja tarvikkeet",
     "Stock list": "Varastoluettelo",
     "Stone": "Kivi",
@@ -4610,7 +4626,13 @@
     "Summary of the hard parts": "Yhteenveto vaikeista kohdista",
     "Summary with key figures": "Yhteenveto ja tunnusluvut",
     "Summing junction": "Summausliitos",
-    "Sun": "Aurinko",
+    "Sun": {
+      "shared": "Aurinko",
+      "products": {
+        "lists": "su",
+        "planner": "su"
+      }
+    },
     "Sunburst": "Auringonsäde",
     "Sunny": "Aurinkoinen",
     "Sunrise": "Auringonnousu",
@@ -4647,7 +4669,12 @@
     "Table styles": "Taulukkotyylit",
     "Tables": "Taulukot",
     "Tables, one on each line": "Taulukot, yksi kullakin rivillä",
-    "Tabs": "Välilehdet",
+    "Tabs": {
+      "shared": "Välilehdet",
+      "products": {
+        "pages": "Sarkaimet"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Välilehdet, jotka avaavat lomakkeet, raportit ja kyselyt yhteen paikkaan",
     "Tags": "Tunnisteet",
     "Tags, reminder, files and links to this page": "Tunnisteet, muistutus, tiedostot ja linkit tälle sivulle",
@@ -5270,7 +5297,12 @@
     "Titles by subject": "Nimikkeet aiheittain",
     "Titles on every page": "Otsikot joka sivulla",
     "Titles, borrowers and loans": "Nimikkeet, lainaajat ja lainat",
-    "To": "Vastaanottaja",
+    "To": {
+      "shared": "Vastaanottaja",
+      "products": {
+        "forms": "Asti"
+      }
+    },
     "To Do": "Tehtävät",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do käynnistyy silloin tietokoneen mukana ja odottaa ilmoitusalueella. Tämä koskee kaikkia tehtäviä.",
     "To the back": "Vie taakse",

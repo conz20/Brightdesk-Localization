@@ -2122,7 +2122,13 @@
     "Frame slides": "שקופיות במסגרת",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "ברשימת הגופנים יש גופנים חינמיים ל{name}, למשל {name2}. גופן מורד רק כשבוחרים בו.",
     "Freeze": "הקפאה",
-    "From": "מאת",
+    "From": {
+      "shared": "מאת",
+      "products": {
+        "forms": "החל מ־",
+        "database": "מתוך"
+      }
+    },
     "From (you can leave this empty)": "מאת (אפשר להשאיר ריק)",
     "From CSV or Excel": "מ-CSV או מ-Excel",
     "From a Word file…": "מקובץ Word…",
@@ -2790,7 +2796,12 @@
     "Many documents": "מסמכים מרובים",
     "Map": "מפה",
     "Margins": "שוליים",
-    "Mark": "סימון",
+    "Mark": {
+      "shared": "סימון",
+      "products": {
+        "forms": "ניקוד"
+      }
+    },
     "Mark as Important": "סימון כחשוב",
     "Mark as completed": "סימון כהושלם",
     "Mark as done or not done": "סימון כבוצע או כלא בוצע",
@@ -4566,7 +4577,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "שלבים, מחזורים, תרשימים ארגוניים ועוד מתוך רשימת מילים",
     "Steps, cycles, organisation charts and more, made from a list": "שלבים, מחזורים, תרשימים ארגוניים ועוד, שנוצרים מרשימה",
     "Stickers": "מדבקות",
-    "Stock": "מלאי",
+    "Stock": {
+      "shared": "מלאי",
+      "products": {
+        "sheets": "מניות"
+      }
+    },
     "Stock and supplies": "מלאי ואספקה",
     "Stock list": "רשימת מלאי",
     "Stone": "אבן",
@@ -4615,7 +4631,13 @@
     "Summary of the hard parts": "סיכום החלקים הקשים",
     "Summary with key figures": "סיכום עם נתוני מפתח",
     "Summing junction": "צומת סכימה",
-    "Sun": "שמש",
+    "Sun": {
+      "shared": "שמש",
+      "products": {
+        "lists": "יום א׳",
+        "planner": "יום א׳"
+      }
+    },
     "Sunburst": "תרשים קרני שמש",
     "Sunny": "שמשי",
     "Sunrise": "זריחה",
@@ -5275,7 +5297,12 @@
     "Titles by subject": "כותרים לפי נושא",
     "Titles on every page": "כותרות בכל עמוד",
     "Titles, borrowers and loans": "כותרים, שואלים והשאלות",
-    "To": "אל",
+    "To": {
+      "shared": "אל",
+      "products": {
+        "forms": "עד"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "כך To Do מופעל עם המחשב וממתין באזור ההודעות. זה נכון לכל המשימות.",
     "To the back": "לרקע, מאחורי הכול",

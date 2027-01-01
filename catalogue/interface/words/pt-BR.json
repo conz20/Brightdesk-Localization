@@ -2792,7 +2792,12 @@
     "Many documents": "Vários documentos",
     "Map": "Mapa",
     "Margins": "Margens",
-    "Mark": "Marcar",
+    "Mark": {
+      "shared": "Marcar",
+      "products": {
+        "forms": "Pontos"
+      }
+    },
     "Mark as Important": "Marcar como importante",
     "Mark as completed": "Marcar como concluída",
     "Mark as done or not done": "Marcar como concluída ou não",
@@ -3883,7 +3888,7 @@
     "References": "Referências",
     "References at the end": "Referências no final",
     "References on their own page": "Referências em uma página própria",
-    "Refresh": "Recalcular",
+    "Refresh": "Atualizar",
     "Regression": "Regressão",
     "Regression of": "Regressão de",
     "Rehearse and record": "Ensaiar e gravar",
@@ -4614,7 +4619,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Etapas, ciclos, organogramas e mais a partir de uma lista de palavras",
     "Steps, cycles, organisation charts and more, made from a list": "Etapas, ciclos, organogramas e mais, feitos a partir de uma lista",
     "Stickers": "Adesivos",
-    "Stock": "Ações",
+    "Stock": {
+      "shared": "Ações",
+      "products": {
+        "database": "Estoque"
+      }
+    },
     "Stock and supplies": "Estoque e suprimentos",
     "Stock list": "Lista de estoque",
     "Stone": "Pedra",
@@ -4663,7 +4673,13 @@
     "Summary of the hard parts": "Resumo das partes difíceis",
     "Summary with key figures": "Resumo com números principais",
     "Summing junction": "Junção de soma",
-    "Sun": "Sol",
+    "Sun": {
+      "shared": "Sol",
+      "products": {
+        "lists": "dom.",
+        "planner": "dom."
+      }
+    },
     "Sunburst": "Explosão solar",
     "Sunny": "Ensolarado",
     "Sunrise": "Nascer do sol",
@@ -4700,7 +4716,12 @@
     "Table styles": "Estilos de tabela",
     "Tables": "Tabelas",
     "Tables, one on each line": "Tabelas, uma por linha",
-    "Tabs": "Tabulações",
+    "Tabs": {
+      "shared": "Tabulações",
+      "products": {
+        "database": "Guias"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Guias que abrem seus formulários, relatórios e consultas em um só lugar",
     "Tags": "Marcas",
     "Tags, reminder, files and links to this page": "Marcas, lembrete, arquivos e links para esta página",
@@ -5330,7 +5351,12 @@
     "Titles by subject": "Títulos por assunto",
     "Titles on every page": "Títulos em cada página",
     "Titles, borrowers and loans": "Títulos, leitores e empréstimos",
-    "To": "Para",
+    "To": {
+      "shared": "Para",
+      "products": {
+        "forms": "Até"
+      }
+    },
     "To Do": "Tarefa",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "O To Do então inicia com o computador e aguarda na área de notificação. Vale para todas as tarefas.",
     "To the back": "Para trás",

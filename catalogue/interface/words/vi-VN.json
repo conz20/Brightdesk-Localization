@@ -1760,7 +1760,7 @@
     "Each person on a new page": "Mỗi người trên một trang mới",
     "Earlier": "Sớm hơn",
     "Easy to read for people and machines": "Dễ đọc với cả người và máy",
-    "Edit": "Sửa ô",
+    "Edit": "Sửa",
     "Edit active filter for column {name}": "Sửa bộ lọc đang dùng của cột {name}",
     "Edit cells": "Sửa ô",
     "Edit data": "Sửa dữ liệu",
@@ -2821,7 +2821,12 @@
     "Many documents": "Nhiều tài liệu",
     "Map": "Bản đồ",
     "Margins": "Lề",
-    "Mark": "Đánh dấu",
+    "Mark": {
+      "shared": "Đánh dấu",
+      "products": {
+        "forms": "Điểm"
+      }
+    },
     "Mark as Important": "Đánh dấu là quan trọng",
     "Mark as completed": {
       "shared": "Đánh dấu đã hoàn thành",
@@ -4692,7 +4697,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Bước, chu trình, sơ đồ tổ chức và nhiều hơn nữa từ một danh sách từ",
     "Steps, cycles, organisation charts and more, made from a list": "Bước, chu trình, sơ đồ tổ chức và nhiều hơn nữa, tạo từ một danh sách",
     "Stickers": "Nhãn dán",
-    "Stock": "Chứng khoán",
+    "Stock": {
+      "shared": "Chứng khoán",
+      "products": {
+        "database": "Kho hàng"
+      }
+    },
     "Stock and supplies": "Kho và vật tư",
     "Stock list": "Danh sách hàng tồn",
     "Stone": "Đá",
@@ -4741,7 +4751,13 @@
     "Summary of the hard parts": "Tóm tắt các phần khó",
     "Summary with key figures": "Tóm tắt với số liệu chính",
     "Summing junction": "Điểm cộng",
-    "Sun": "Mặt trời",
+    "Sun": {
+      "shared": "Mặt trời",
+      "products": {
+        "lists": "CN",
+        "planner": "CN"
+      }
+    },
     "Sunburst": "Tia mặt trời",
     "Sunny": "Nắng",
     "Sunrise": "Bình minh",

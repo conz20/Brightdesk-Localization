@@ -2051,8 +2051,8 @@
     "Fonts": "फॉन्ट",
     "Food": "अन्न",
     "Food and other needs": "अन्न आणि इतर गरजा",
-    "Footer": "तळटीप",
-    "Footer and number": "तळटीप आणि क्रमांक",
+    "Footer": "चरणलेख",
+    "Footer and number": "चरणलेख आणि क्रमांक",
     "Footnote": "तळटीप",
     "Footnote added": "तळटीप जोडली",
     "Footnote deleted": "तळटीप हटवली",
@@ -2259,12 +2259,12 @@
     "Handwriting": "हस्ताक्षर",
     "Happy face": "हसरा चेहरा",
     "Header": "शीर्षलेख",
-    "Header & Footer": "शीर्षलेख आणि तळटीप",
-    "Header and footer": "शीर्षलेख आणि तळटीप",
-    "Header and footer saved": "शीर्षलेख आणि तळटीप जतन केले",
-    "Header and footer saved. You can see them on the Print page.": "शीर्षलेख आणि तळटीप जतन केले. तुम्ही ते मुद्रण पृष्ठावर पाहू शकता.",
+    "Header & Footer": "शीर्षलेख आणि चरणलेख",
+    "Header and footer": "शीर्षलेख आणि चरणलेख",
+    "Header and footer saved": "शीर्षलेख आणि चरणलेख जतन केले",
+    "Header and footer saved. You can see them on the Print page.": "शीर्षलेख आणि चरणलेख जतन केले. तुम्ही ते मुद्रण पृष्ठावर पाहू शकता.",
     "Header row": "शीर्षक पंक्ती",
-    "Header, footer and page numbers": "शीर्षलेख, तळटीप आणि पृष्ठ क्रमांक",
+    "Header, footer and page numbers": "शीर्षलेख, चरणलेख आणि पृष्ठ क्रमांक",
     "Heading": "शीर्षक",
     "Heading 1": "शीर्षक 1",
     "Heading 2": "शीर्षक 2",
@@ -2401,8 +2401,8 @@
     "In {cell}. Rows are the same when every ticked column is the same. The first one is kept.": "{cell} मध्ये. खूण केलेला प्रत्येक स्तंभ सारखा असताना पंक्ती सारख्या असतात. पहिली ठेवली जाते.",
     "Income and spending, planned and real": "उत्पन्न आणि खर्च, नियोजित आणि प्रत्यक्ष",
     "Income, costs and profit for four quarters": "चार तिमाहींचे उत्पन्न, खर्च आणि नफा",
-    "Increase indent": "समास वाढवा",
-    "Indent": "समास",
+    "Increase indent": "इंडेंट वाढवा",
+    "Indent": "इंडेंट",
     "Index": "अनुक्रमणिका",
     "Indigo": "निळा-जांभळा",
     "Info": "माहिती",
@@ -3415,7 +3415,7 @@
     "Page colour": "पृष्ठाचा रंग",
     "Page details": "पृष्ठाचे तपशील",
     "Page font": "पृष्ठाचा फॉन्ट",
-    "Page footer with your company details": "तुमच्या कंपनीच्या तपशिलांसह पृष्ठ तळटीप",
+    "Page footer with your company details": "तुमच्या कंपनीच्या तपशिलांसह पृष्ठ चरणलेख",
     "Page link": "पृष्ठ दुवा",
     "Page name": "पृष्ठाचे नाव",
     "Page number": "पृष्ठ क्रमांक",
@@ -4576,7 +4576,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "शब्दांच्या यादीपासून पायऱ्या, चक्रे, संघटना तक्ते आणि बरेच काही",
     "Steps, cycles, organisation charts and more, made from a list": "यादीपासून बनवलेल्या पायऱ्या, चक्रे, संघटना तक्ते आणि बरेच काही",
     "Stickers": "स्टिकर",
-    "Stock": "साठा",
+    "Stock": {
+      "shared": "साठा",
+      "products": {
+        "sheets": "शेअर"
+      }
+    },
     "Stock and supplies": "साठा आणि साहित्य",
     "Stock list": "साठा यादी",
     "Stone": "दगड",
@@ -4625,7 +4630,13 @@
     "Summary of the hard parts": "कठीण भागांचा सारांश",
     "Summary with key figures": "मुख्य आकड्यांसह सारांश",
     "Summing junction": "बेरीज संधी",
-    "Sun": "सूर्य",
+    "Sun": {
+      "shared": "सूर्य",
+      "products": {
+        "lists": "रवि",
+        "planner": "रवि"
+      }
+    },
     "Sunburst": "सनबर्स्ट",
     "Sunny": "सूर्यप्रकाशित",
     "Sunrise": "सूर्योदय",
@@ -5285,7 +5296,12 @@
     "Titles by subject": "विषयानुसार शीर्षके",
     "Titles on every page": "प्रत्येक पानावर शीर्षके",
     "Titles, borrowers and loans": "शीर्षके, वाचक आणि उसनवारी",
-    "To": "प्रति",
+    "To": {
+      "shared": "प्रति",
+      "products": {
+        "forms": "पर्यंत"
+      }
+    },
     "To Do": "करायची कामे",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "मग To Do तुमच्या संगणकासोबत सुरू होते आणि सूचना क्षेत्रात थांबते. हे प्रत्येक कार्यासाठी सारखेच असते.",
     "To the back": "सर्वात मागे",

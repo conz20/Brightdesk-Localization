@@ -2785,7 +2785,12 @@
     "Many documents": "Viacero dokumentov",
     "Map": "Mapa",
     "Margins": "Okraje",
-    "Mark": "Označiť",
+    "Mark": {
+      "shared": "Označiť",
+      "products": {
+        "forms": "Body"
+      }
+    },
     "Mark as Important": "Označiť ako dôležité",
     "Mark as completed": "Označiť ako dokončené",
     "Mark as done or not done": "Označiť ako hotové alebo nehotové",
@@ -4561,7 +4566,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Kroky, cykly, organizačné diagramy a ďalšie zo zoznamu slov",
     "Steps, cycles, organisation charts and more, made from a list": "Kroky, cykly, organizačné diagramy a ďalšie, vytvorené zo zoznamu",
     "Stickers": "Nálepky",
-    "Stock": "Zásoby",
+    "Stock": {
+      "shared": "Zásoby",
+      "products": {
+        "sheets": "Burzový"
+      }
+    },
     "Stock and supplies": "Zásoby a spotrebný materiál",
     "Stock list": "Zoznam zásob",
     "Stone": "Kameň",
@@ -4610,7 +4620,13 @@
     "Summary of the hard parts": "Súhrn ťažkých častí",
     "Summary with key figures": "Súhrn s kľúčovými číslami",
     "Summing junction": "Sčítací uzol",
-    "Sun": "Slnko",
+    "Sun": {
+      "shared": "Slnko",
+      "products": {
+        "lists": "ne",
+        "planner": "ne"
+      }
+    },
     "Sunburst": "Lúčový",
     "Sunny": "Slnečno",
     "Sunrise": "Východ slnka",
@@ -4647,7 +4663,12 @@
     "Table styles": "Štýly tabuliek",
     "Tables": "Tabuľky",
     "Tables, one on each line": "Tabuľky, každá na jednom riadku",
-    "Tabs": "Karty",
+    "Tabs": {
+      "shared": "Karty",
+      "products": {
+        "pages": "Tabulátory"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Karty, ktoré otvárajú vaše formuláre, zostavy a dotazy na jednom mieste",
     "Tags": "Značky",
     "Tags, reminder, files and links to this page": "Značky, pripomienka, súbory a odkazy na túto stránku",
@@ -5270,7 +5291,12 @@
     "Titles by subject": "Tituly podľa predmetu",
     "Titles on every page": "Nadpisy na každej strane",
     "Titles, borrowers and loans": "Tituly, čitatelia a výpožičky",
-    "To": "Komu",
+    "To": {
+      "shared": "Komu",
+      "products": {
+        "forms": "Do"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do sa potom spustí spolu s počítačom a čaká v oblasti oznámení. Platí to pre každú úlohu.",
     "To the back": "Do pozadia",

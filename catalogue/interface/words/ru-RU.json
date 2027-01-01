@@ -2145,7 +2145,12 @@
     "Frame slides": "Обрамить слайды",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "Бесплатные шрифты для языка «{name}» есть в списке шрифтов, например {name2}. Шрифт скачивается только тогда, когда вы его выбираете.",
     "Freeze": "Закрепить",
-    "From": "Из",
+    "From": {
+      "shared": "Из",
+      "products": {
+        "forms": "От"
+      }
+    },
     "From (you can leave this empty)": "От кого (можно не заполнять)",
     "From CSV or Excel": "Из CSV или Excel",
     "From a Word file…": "Из файла Word…",
@@ -2834,7 +2839,12 @@
     "Many documents": "Несколько документов",
     "Map": "Карта",
     "Margins": "Поля",
-    "Mark": "Пометить",
+    "Mark": {
+      "shared": "Пометить",
+      "products": {
+        "forms": "Баллы"
+      }
+    },
     "Mark as Important": "Отметить как важную",
     "Mark as completed": {
       "shared": "Отметить как выполненную",
@@ -3260,7 +3270,15 @@
     "Notebook permissions": "Разрешения записной книжки",
     "Notebook sections": "Разделы записной книжки",
     "Notebooks": "Записные книжки",
-    "Notes": "Сноски",
+    "Notes": {
+      "shared": "Сноски",
+      "products": {
+        "decks": "Заметки",
+        "lists": "Заметки",
+        "planner": "Заметки",
+        "workspace": "Заметки"
+      }
+    },
     "Notes below slides": "Заметки под слайдами",
     "Notes editor": "Редактор заметок",
     "Notes from every talk": "Заметки с каждой встречи",
@@ -3941,7 +3959,7 @@
     "References": "Ссылки",
     "References at the end": "Список литературы в конце",
     "References on their own page": "Список литературы на отдельной странице",
-    "Refresh": "Пересчитать",
+    "Refresh": "Обновить",
     "Regression": "Регрессия",
     "Regression of": "Регрессия для",
     "Rehearse and record": "Репетиция и запись",
@@ -4669,7 +4687,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Шаги, циклы, организационные диаграммы и другое из списка слов",
     "Steps, cycles, organisation charts and more, made from a list": "Шаги, циклы, организационные диаграммы и другое, созданные из списка",
     "Stickers": "Стикеры",
-    "Stock": "Биржевая",
+    "Stock": {
+      "shared": "Биржевая",
+      "products": {
+        "database": "Склад"
+      }
+    },
     "Stock and supplies": "Запасы и расходники",
     "Stock list": "Список запасов",
     "Stone": "Камень",
@@ -4718,7 +4741,13 @@
     "Summary of the hard parts": "Краткий разбор трудных мест",
     "Summary with key figures": "Краткое содержание с ключевыми показателями",
     "Summing junction": "Узел суммирования",
-    "Sun": "Солнце",
+    "Sun": {
+      "shared": "Солнце",
+      "products": {
+        "lists": "вс",
+        "planner": "вс"
+      }
+    },
     "Sunburst": "Солнечные лучи",
     "Sunny": "Солнечно",
     "Sunrise": "Рассвет",
@@ -4755,7 +4784,12 @@
     "Table styles": "Стили таблиц",
     "Tables": "Таблицы",
     "Tables, one on each line": "Таблицы, по одной в строке",
-    "Tabs": "Табуляция",
+    "Tabs": {
+      "shared": "Табуляция",
+      "products": {
+        "database": "Вкладки"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Вкладки, открывающие ваши формы, отчёты и запросы в одном месте",
     "Tags": "Теги",
     "Tags, reminder, files and links to this page": "Теги, напоминание, файлы и ссылки на эту страницу",
@@ -5390,7 +5424,12 @@
     "Titles by subject": "Книги по темам",
     "Titles on every page": "Заголовки на каждой странице",
     "Titles, borrowers and loans": "Книги, читатели и выдачи",
-    "To": "Кому",
+    "To": {
+      "shared": "Кому",
+      "products": {
+        "forms": "До"
+      }
+    },
     "To Do": "Задача",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "Тогда To Do запускается вместе с компьютером и ждёт в области уведомлений. Это касается всех задач.",
     "To the back": "На задний план",

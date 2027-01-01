@@ -2795,7 +2795,12 @@
     "Many documents": "စာရွက်စာတမ်းများစွာ",
     "Map": "မြေပုံ",
     "Margins": "အနားသတ်များ",
-    "Mark": "အမှတ်အသား",
+    "Mark": {
+      "shared": "အမှတ်အသား",
+      "products": {
+        "forms": "အမှတ်"
+      }
+    },
     "Mark as Important": "အရေးကြီးအဖြစ် မှတ်ရန်",
     "Mark as completed": {
       "shared": "ပြီးဆုံးအဖြစ် မှတ်ရန်",
@@ -4581,7 +4586,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "စကားလုံးစာရင်းမှ အဆင့်များ၊ သံသရာပုံများ၊ အဖွဲ့အစည်းဇယားများနှင့် အခြား",
     "Steps, cycles, organisation charts and more, made from a list": "စာရင်းမှ ပြုလုပ်ထားသော အဆင့်များ၊ သံသရာပုံများ၊ အဖွဲ့အစည်းဇယားများနှင့် အခြား",
     "Stickers": "စတစ်ကာများ",
-    "Stock": "ကုန်လက်ကျန်",
+    "Stock": {
+      "shared": "ကုန်လက်ကျန်",
+      "products": {
+        "sheets": "စတော့ရှယ်ယာ"
+      }
+    },
     "Stock and supplies": "ကုန်လက်ကျန်နှင့် ပစ္စည်းများ",
     "Stock list": "ကုန်လက်ကျန် စာရင်း",
     "Stone": "ကျောက်",
@@ -4630,7 +4640,13 @@
     "Summary of the hard parts": "ခက်ခဲသော အပိုင်းများ၏ အကျဉ်းချုပ်",
     "Summary with key figures": "အဓိကကိန်းဂဏန်းများပါသော အကျဉ်းချုပ်",
     "Summing junction": "ပေါင်းဆုံမှတ်",
-    "Sun": "နေ",
+    "Sun": {
+      "shared": "နေ",
+      "products": {
+        "lists": "တနင်္ဂနွေ",
+        "planner": "တနင်္ဂနွေ"
+      }
+    },
     "Sunburst": "နေရောင်ခြည်ဇယား",
     "Sunny": "နေသာသော",
     "Sunrise": "နေထွက်",
@@ -5290,7 +5306,12 @@
     "Titles by subject": "ဘာသာရပ်အလိုက် ခေါင်းစဉ်များ",
     "Titles on every page": "စာမျက်နှာတိုင်းတွင် ခေါင်းစဉ်များ",
     "Titles, borrowers and loans": "ခေါင်းစဉ်များ၊ ငှားယူသူများနှင့် ငှားရမ်းမှုများ",
-    "To": "သို့",
+    "To": {
+      "shared": "သို့",
+      "products": {
+        "forms": "အထိ"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "ထို့နောက် To Do သည် သင့်ကွန်ပျူတာနှင့်အတူ စတင်ပြီး အသိပေးချက်ဧရိယာတွင် စောင့်နေမည်။ ဤအရာသည် လုပ်ငန်းတိုင်းအတွက် အတူတူပင် ဖြစ်သည်။",
     "To the back": "နောက်ဆုံးသို့",

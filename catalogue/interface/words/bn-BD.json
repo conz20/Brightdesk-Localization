@@ -2785,7 +2785,12 @@
     "Many documents": "একাধিক ডকুমেন্ট",
     "Map": "মানচিত্র",
     "Margins": "মার্জিন",
-    "Mark": "চিহ্নিত করুন",
+    "Mark": {
+      "shared": "চিহ্নিত করুন",
+      "products": {
+        "forms": "নম্বর"
+      }
+    },
     "Mark as Important": "গুরুত্বপূর্ণ হিসেবে চিহ্নিত করুন",
     "Mark as completed": "সম্পন্ন হিসেবে চিহ্নিত করুন",
     "Mark as done or not done": "সম্পন্ন বা অসম্পন্ন হিসেবে চিহ্নিত করুন",
@@ -4610,7 +4615,13 @@
     "Summary of the hard parts": "কঠিন অংশগুলোর সারসংক্ষেপ",
     "Summary with key figures": "মূল পরিসংখ্যানসহ সারসংক্ষেপ",
     "Summing junction": "যোগফল সংযোগ",
-    "Sun": "সূর্য",
+    "Sun": {
+      "shared": "সূর্য",
+      "products": {
+        "lists": "রবি",
+        "planner": "রবি"
+      }
+    },
     "Sunburst": "সানবার্স্ট",
     "Sunny": "রৌদ্রোজ্জ্বল",
     "Sunrise": "সূর্যোদয়",
@@ -5270,7 +5281,12 @@
     "Titles by subject": "বিষয় অনুযায়ী বইয়ের নাম",
     "Titles on every page": "প্রতি পৃষ্ঠায় শিরোনাম",
     "Titles, borrowers and loans": "বইয়ের নাম, ধারগ্রহীতা ও ধার",
-    "To": "প্রাপক",
+    "To": {
+      "shared": "প্রাপক",
+      "products": {
+        "forms": "পর্যন্ত"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "তখন To Do আপনার কম্পিউটারের সাথে চালু হয় এবং বিজ্ঞপ্তি এলাকায় অপেক্ষা করে। এটি সব কাজের জন্য একই।",
     "To the back": "পেছনে পাঠান",

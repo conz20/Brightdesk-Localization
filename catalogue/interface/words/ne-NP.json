@@ -2122,7 +2122,12 @@
     "Frame slides": "स्लाइडहरूमा फ्रेम",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "{name} का लागि निःशुल्क फन्टहरू फन्ट सूचीमा छन्, उदाहरणका लागि {name2}। फन्ट तपाईंले छानेपछि मात्र डाउनलोड हुन्छ।",
     "Freeze": "स्थिर गर्नुहोस्",
-    "From": "बाट",
+    "From": {
+      "shared": "बाट",
+      "products": {
+        "forms": "देखि"
+      }
+    },
     "From (you can leave this empty)": "बाट (तपाईं यसलाई खाली छोड्न सक्नुहुन्छ)",
     "From CSV or Excel": "CSV वा Excel बाट",
     "From a Word file…": "Word फाइलबाट…",
@@ -2234,7 +2239,7 @@
     "Green, leaning": "हरियो, ढल्केको",
     "Green, medium": "हरियो, मध्यम",
     "Green, small": "हरियो, सानो",
-    "Grey": "खैरो",
+    "Grey": "खरानी",
     "Grid": "ग्रिड",
     "Gridlines": "ग्रिडलाइनहरू",
     "Groceries": "किराना सामान",
@@ -2629,7 +2634,7 @@
     "Light": "हल्का",
     "Light blue": "हल्का नीलो",
     "Light green": "हल्का हरियो",
-    "Light grey": "हल्का खैरो",
+    "Light grey": "हल्का खरानी",
     "Light in the middle": "बीचमा उज्यालो",
     "Light to dark shades": "हल्काबाट गाढा छायाहरू",
     "Light to dark, across": "हल्काबाट गाढा, तेर्सो",
@@ -2790,7 +2795,12 @@
     "Many documents": "धेरै कागजातहरू",
     "Map": "नक्सा",
     "Margins": "मार्जिनहरू",
-    "Mark": "चिह्न लगाउनुहोस्",
+    "Mark": {
+      "shared": "चिह्न लगाउनुहोस्",
+      "products": {
+        "forms": "अङ्क"
+      }
+    },
     "Mark as Important": "महत्त्वपूर्ण भनी चिह्न लगाउनुहोस्",
     "Mark as completed": {
       "shared": "पूरा भयो भनी चिह्न लगाउनुहोस्",
@@ -4577,7 +4587,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "शब्दहरूको सूचीबाट चरण, चक्र, सङ्गठन चार्ट र अन्य",
     "Steps, cycles, organisation charts and more, made from a list": "सूचीबाट बनेका चरण, चक्र, सङ्गठन चार्ट र अन्य",
     "Stickers": "स्टिकरहरू",
-    "Stock": "मौज्दात",
+    "Stock": {
+      "shared": "मौज्दात",
+      "products": {
+        "sheets": "सेयर"
+      }
+    },
     "Stock and supplies": "मौज्दात र आपूर्ति",
     "Stock list": "मौज्दात सूची",
     "Stone": "ढुङ्गा",
@@ -4626,7 +4641,13 @@
     "Summary of the hard parts": "कठिन भागहरूको सारांश",
     "Summary with key figures": "मुख्य तथ्याङ्कसहित सारांश",
     "Summing junction": "योग जङ्सन",
-    "Sun": "सूर्य",
+    "Sun": {
+      "shared": "सूर्य",
+      "products": {
+        "lists": "आइत",
+        "planner": "आइत"
+      }
+    },
     "Sunburst": "सनबर्स्ट",
     "Sunny": "घमाइलो",
     "Sunrise": "सूर्योदय",

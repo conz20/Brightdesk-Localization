@@ -2785,7 +2785,12 @@
     "Many documents": "Flere dokumenter",
     "Map": "Kart",
     "Margins": "Marger",
-    "Mark": "Merk",
+    "Mark": {
+      "shared": "Merk",
+      "products": {
+        "forms": "Poeng"
+      }
+    },
     "Mark as Important": "Merk som viktig",
     "Mark as completed": "Merk som fullført",
     "Mark as done or not done": "Merk som fullført eller ikke fullført",
@@ -4561,7 +4566,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Trinn, sykluser, organisasjonskart og mer fra en liste med ord",
     "Steps, cycles, organisation charts and more, made from a list": "Trinn, sykluser, organisasjonskart og mer, laget av en liste",
     "Stickers": "Klistremerker",
-    "Stock": "Lager",
+    "Stock": {
+      "shared": "Lager",
+      "products": {
+        "sheets": "Børs"
+      }
+    },
     "Stock and supplies": "Lager og forsyninger",
     "Stock list": "Lagerliste",
     "Stone": "Stein",
@@ -4610,7 +4620,13 @@
     "Summary of the hard parts": "Sammendrag av de vanskelige delene",
     "Summary with key figures": "Sammendrag med nøkkeltall",
     "Summing junction": "Summeringspunkt",
-    "Sun": "Sol",
+    "Sun": {
+      "shared": "Sol",
+      "products": {
+        "lists": "søn.",
+        "planner": "søn."
+      }
+    },
     "Sunburst": "Solstråle",
     "Sunny": "Solrik",
     "Sunrise": "Soloppgang",
@@ -4647,7 +4663,12 @@
     "Table styles": "Tabellstiler",
     "Tables": "Tabeller",
     "Tables, one on each line": "Tabeller, én på hver linje",
-    "Tabs": "Faner",
+    "Tabs": {
+      "shared": "Faner",
+      "products": {
+        "pages": "Tabulatorer"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Faner som åpner skjemaene, rapportene og spørringene dine på ett sted",
     "Tags": "Etiketter",
     "Tags, reminder, files and links to this page": "Etiketter, påminnelse, filer og koblinger til denne siden",

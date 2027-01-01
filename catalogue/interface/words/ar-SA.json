@@ -2836,7 +2836,12 @@
     "Many documents": "عدة مستندات",
     "Map": "خريطة",
     "Margins": "الهوامش",
-    "Mark": "تمييز",
+    "Mark": {
+      "shared": "تمييز",
+      "products": {
+        "forms": "الدرجة"
+      }
+    },
     "Mark as Important": "وضع علامة مهمة",
     "Mark as completed": {
       "shared": "وضع علامة كمكتملة",
@@ -3266,7 +3271,15 @@
     "Notebook permissions": "أذونات الدفتر",
     "Notebook sections": "أقسام الدفتر",
     "Notebooks": "الدفاتر",
-    "Notes": "الحواشي",
+    "Notes": {
+      "shared": "الحواشي",
+      "products": {
+        "decks": "ملاحظات",
+        "lists": "ملاحظات",
+        "planner": "ملاحظات",
+        "workspace": "ملاحظات"
+      }
+    },
     "Notes below slides": "الملاحظات أسفل الشرائح",
     "Notes editor": "محرر الملاحظات",
     "Notes from every talk": "ملاحظات من كل محادثة",
@@ -3967,7 +3980,7 @@
     "References": "مراجع",
     "References at the end": "المراجع في النهاية",
     "References on their own page": "المراجع في صفحة مستقلة",
-    "Refresh": "إعادة الحساب",
+    "Refresh": "تحديث",
     "Regression": "الانحدار",
     "Regression of": "انحدار",
     "Rehearse and record": "التمرين والتسجيل",
@@ -4705,7 +4718,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "خطوات ودورات ومخططات تنظيمية والمزيد من قائمة كلمات",
     "Steps, cycles, organisation charts and more, made from a list": "خطوات ودورات ومخططات تنظيمية والمزيد، مصنوعة من قائمة",
     "Stickers": "ملصقات",
-    "Stock": "أسهم",
+    "Stock": {
+      "shared": "أسهم",
+      "products": {
+        "database": "المخزون"
+      }
+    },
     "Stock and supplies": "المخزون واللوازم",
     "Stock list": "قائمة المخزون",
     "Stone": "حجر",
@@ -4760,11 +4778,10 @@
     "Summary with key figures": "ملخص بالأرقام الرئيسية",
     "Summing junction": "وصلة جمع",
     "Sun": {
-      "shared": "شمسي",
+      "shared": "شمس",
       "products": {
-        "pages": "شمس",
-        "sheets": "شمس",
-        "decks": "شمس"
+        "lists": "الأحد",
+        "planner": "الأحد"
       }
     },
     "Sunburst": "مخطط شمسي",
@@ -4808,7 +4825,12 @@
     "Table styles": "أنماط الجدول",
     "Tables": "الجداول",
     "Tables, one on each line": "الجداول، واحد في كل سطر",
-    "Tabs": "علامات الجدولة",
+    "Tabs": {
+      "shared": "علامات الجدولة",
+      "products": {
+        "database": "علامات التبويب"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "علامات تبويب تفتح النماذج والتقارير والاستعلامات في مكان واحد",
     "Tags": "العلامات",
     "Tags, reminder, files and links to this page": "العلامات والتذكير والملفات والارتباطات لهذه الصفحة",

@@ -4571,7 +4571,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Postupy, cykly, organizační schémata a další ze seznamu slov",
     "Steps, cycles, organisation charts and more, made from a list": "Postupy, cykly, organizační schémata a další, vytvořené ze seznamu",
     "Stickers": "Nálepky",
-    "Stock": "Burzovní",
+    "Stock": {
+      "shared": "Burzovní",
+      "products": {
+        "database": "Sklad"
+      }
+    },
     "Stock and supplies": "Sklad a zásoby",
     "Stock list": "Skladový seznam",
     "Stone": "Kámen",
@@ -4620,7 +4625,13 @@
     "Summary of the hard parts": "Shrnutí těžkých částí",
     "Summary with key figures": "Shrnutí s klíčovými čísly",
     "Summing junction": "Sčítací uzel",
-    "Sun": "Slunce",
+    "Sun": {
+      "shared": "Slunce",
+      "products": {
+        "lists": "ne",
+        "planner": "ne"
+      }
+    },
     "Sunburst": "Vícevrstvý prstencový",
     "Sunny": "Slunečno",
     "Sunrise": "Východ slunce",
@@ -4657,7 +4668,12 @@
     "Table styles": "Styly tabulky",
     "Tables": "Tabulky",
     "Tables, one on each line": "Tabulky, každá na samostatném řádku",
-    "Tabs": "Tabulátory",
+    "Tabs": {
+      "shared": "Tabulátory",
+      "products": {
+        "database": "Karty"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Karty, které na jednom místě otevírají vaše formuláře, sestavy a dotazy",
     "Tags": "Značky",
     "Tags, reminder, files and links to this page": "Značky, připomenutí, soubory a odkazy na tuto stránku",
@@ -5280,7 +5296,12 @@
     "Titles by subject": "Tituly podle předmětu",
     "Titles on every page": "Názvy na každé stránce",
     "Titles, borrowers and loans": "Tituly, čtenáři a výpůjčky",
-    "To": "Komu",
+    "To": {
+      "shared": "Komu",
+      "products": {
+        "forms": "Do"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do se pak spouští s počítačem a čeká v oznamovací oblasti. Platí to pro všechny úkoly.",
     "To the back": "Dozadu",

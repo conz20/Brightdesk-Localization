@@ -4625,7 +4625,13 @@
     "Summary of the hard parts": "મુશ્કેલ ભાગોનો સારાંશ",
     "Summary with key figures": "મુખ્ય આંકડા સાથે સારાંશ",
     "Summing junction": "સરવાળા જંક્શન",
-    "Sun": "સૂર્ય",
+    "Sun": {
+      "shared": "સૂર્ય",
+      "products": {
+        "lists": "રવિ",
+        "planner": "રવિ"
+      }
+    },
     "Sunburst": "સનબર્સ્ટ",
     "Sunny": "તડકાવાળું",
     "Sunrise": "સૂર્યોદય",
@@ -5285,7 +5291,12 @@
     "Titles by subject": "વિષય પ્રમાણે શીર્ષકો",
     "Titles on every page": "દરેક પૃષ્ઠ પર શીર્ષકો",
     "Titles, borrowers and loans": "શીર્ષકો, ઉધાર લેનારા અને ઉધારી",
-    "To": "પ્રતિ",
+    "To": {
+      "shared": "પ્રતિ",
+      "products": {
+        "forms": "સુધી"
+      }
+    },
     "To Do": "કરવાનાં કામ",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "પછી To Do તમારા કમ્પ્યુટર સાથે શરૂ થાય છે અને સૂચના વિસ્તારમાં રાહ જુએ છે. આ દરેક કાર્ય માટે સરખું છે.",
     "To the back": "સૌથી પાછળ",

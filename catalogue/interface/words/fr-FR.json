@@ -3181,7 +3181,12 @@
     "Many documents": "Plusieurs documents",
     "Map": "Carte",
     "Margins": "Marges",
-    "Mark": "Marquer",
+    "Mark": {
+      "shared": "Marquer",
+      "products": {
+        "forms": "Points"
+      }
+    },
     "Mark as Important": "Marquer comme importante",
     "Mark as completed": {
       "shared": "Marquer comme terminé",
@@ -4999,7 +5004,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Étapes, cycles, organigrammes et plus encore à partir d’une liste de mots",
     "Steps, cycles, organisation charts and more, made from a list": "Étapes, cycles, organigrammes et plus encore, créés à partir d’une liste",
     "Stickers": "Autocollants",
-    "Stock": "Boursier",
+    "Stock": {
+      "shared": "Boursier",
+      "products": {
+        "database": "Stock"
+      }
+    },
     "Stock and supplies": "Stock et fournitures",
     "Stock list": "Liste de stock",
     "Stone": "Pierre",
@@ -5048,7 +5058,13 @@
     "Summary of the hard parts": "Résumé des parties difficiles",
     "Summary with key figures": "Résumé avec chiffres clés",
     "Summing junction": "Jonction de somme",
-    "Sun": "Soleil",
+    "Sun": {
+      "shared": "Soleil",
+      "products": {
+        "lists": "dim.",
+        "planner": "dim."
+      }
+    },
     "Sunburst": "Rayons de soleil",
     "Sunny": "Ensoleillé",
     "Sunrise": {
@@ -5090,7 +5106,12 @@
     "Table styles": "Styles de tableau",
     "Tables": "Tableaux",
     "Tables, one on each line": "Tableaux, un par ligne",
-    "Tabs": "Tabulations",
+    "Tabs": {
+      "shared": "Tabulations",
+      "products": {
+        "database": "Onglets"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Des onglets qui ouvrent vos formulaires, états et requêtes au même endroit",
     "Tags": "Balises",
     "Tags, reminder, files and links to this page": "Balises, rappel, fichiers et liens vers cette page",

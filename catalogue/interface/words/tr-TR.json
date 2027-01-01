@@ -2125,7 +2125,12 @@
     "Frame slides": "Slaytlara çerçeve ekle",
     "Free fonts for {name} are in the font list, for example {name2}. A font is downloaded only when you choose it.": "{name} için ücretsiz yazı tipleri yazı tipi listesinde bulunur, örneğin {name2}. Yazı tipi yalnızca siz seçtiğinizde indirilir.",
     "Freeze": "Dondur",
-    "From": "Kaynak",
+    "From": {
+      "shared": "Kaynak",
+      "products": {
+        "forms": "Başlangıç"
+      }
+    },
     "From (you can leave this empty)": "Gönderen (boş bırakabilirsiniz)",
     "From CSV or Excel": "CSV veya Excel'den",
     "From a Word file…": "Word dosyasından…",
@@ -2803,7 +2808,12 @@
     "Many documents": "Birden çok belge",
     "Map": "Harita",
     "Margins": "Kenar boşlukları",
-    "Mark": "İşaretle",
+    "Mark": {
+      "shared": "İşaretle",
+      "products": {
+        "forms": "Puan"
+      }
+    },
     "Mark as Important": "Önemli olarak işaretle",
     "Mark as completed": "Tamamlandı olarak işaretle",
     "Mark as done or not done": "Yapıldı veya yapılmadı olarak işaretle",
@@ -4612,7 +4622,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Bir sözcük listesinden adımlar, döngüler, organizasyon şemaları ve daha fazlası",
     "Steps, cycles, organisation charts and more, made from a list": "Bir listeden yapılan adımlar, döngüler, organizasyon şemaları ve daha fazlası",
     "Stickers": "Çıkartmalar",
-    "Stock": "Hisse",
+    "Stock": {
+      "shared": "Hisse",
+      "products": {
+        "database": "Stok"
+      }
+    },
     "Stock and supplies": "Stok ve malzemeler",
     "Stock list": "Stok listesi",
     "Stone": "Taş",
@@ -4661,7 +4676,13 @@
     "Summary of the hard parts": "Zor kısımların özeti",
     "Summary with key figures": "Temel rakamlarla özet",
     "Summing junction": "Toplama bağlantısı",
-    "Sun": "Güneş",
+    "Sun": {
+      "shared": "Güneş",
+      "products": {
+        "lists": "Paz",
+        "planner": "Paz"
+      }
+    },
     "Sunburst": "Güneş ışığı",
     "Sunny": "Güneşli",
     "Sunrise": "Gün doğumu",
@@ -5333,7 +5354,12 @@
     "Titles by subject": "Konuya göre kitaplar",
     "Titles on every page": "Her sayfada başlıklar",
     "Titles, borrowers and loans": "Kitaplar, ödünç alanlar ve ödünçler",
-    "To": "Kime",
+    "To": {
+      "shared": "Kime",
+      "products": {
+        "forms": "Bitiş"
+      }
+    },
     "To Do": "Yapılacak",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "To Do bu durumda bilgisayarınızla birlikte başlar ve bildirim alanında bekler. Bu her görev için aynıdır.",
     "To the back": "En arkaya",

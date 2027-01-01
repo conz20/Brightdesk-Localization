@@ -2815,7 +2815,12 @@
     "Many documents": "कई दस्तावेज़",
     "Map": "नक्शा",
     "Margins": "हाशिये",
-    "Mark": "चिह्नित करें",
+    "Mark": {
+      "shared": "चिह्नित करें",
+      "products": {
+        "forms": "अंक"
+      }
+    },
     "Mark as Important": "महत्वपूर्ण चिह्नित करें",
     "Mark as completed": {
       "shared": "पूर्ण के रूप में चिह्नित करें",
@@ -4716,7 +4721,13 @@
     "Summary of the hard parts": "कठिन हिस्सों का सारांश",
     "Summary with key figures": "मुख्य आँकड़ों के साथ सारांश",
     "Summing junction": "योग संधि",
-    "Sun": "सूरज",
+    "Sun": {
+      "shared": "सूरज",
+      "products": {
+        "lists": "रवि",
+        "planner": "रवि"
+      }
+    },
     "Sunburst": "सनबर्स्ट",
     "Sunny": "धूप",
     "Sunrise": "सूर्योदय",
@@ -5388,7 +5399,12 @@
     "Titles by subject": "विषय के हिसाब से शीर्षक",
     "Titles on every page": "हर पृष्ठ पर शीर्षक",
     "Titles, borrowers and loans": "शीर्षक, उधार लेने वाले और उधार",
-    "To": "प्रति",
+    "To": {
+      "shared": "प्रति",
+      "products": {
+        "forms": "तक"
+      }
+    },
     "To Do": "करने योग्य",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "तब To Do आपके कंप्यूटर के साथ शुरू होता है और सूचना क्षेत्र में प्रतीक्षा करता है। यह हर कार्य के लिए एक जैसा है।",
     "To the back": "सबसे पीछे",

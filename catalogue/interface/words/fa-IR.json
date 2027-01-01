@@ -2795,7 +2795,12 @@
     "Many documents": "چند سند",
     "Map": "نقشه",
     "Margins": "حاشیه‌ها",
-    "Mark": "علامت‌گذاری",
+    "Mark": {
+      "shared": "علامت‌گذاری",
+      "products": {
+        "forms": "نمره"
+      }
+    },
     "Mark as Important": "علامت‌گذاری به‌عنوان مهم",
     "Mark as completed": "علامت‌گذاری به‌عنوان تکمیل‌شده",
     "Mark as done or not done": "علامت‌گذاری به‌عنوان انجام‌شده یا انجام‌نشده",
@@ -4625,7 +4630,13 @@
     "Summary of the hard parts": "خلاصه بخش‌های دشوار",
     "Summary with key figures": "خلاصه همراه با ارقام کلیدی",
     "Summing junction": "اتصال جمع",
-    "Sun": "خورشید",
+    "Sun": {
+      "shared": "خورشید",
+      "products": {
+        "lists": "یکشنبه",
+        "planner": "یکشنبه"
+      }
+    },
     "Sunburst": "پرتوی خورشیدی",
     "Sunny": "آفتابی",
     "Sunrise": "طلوع",

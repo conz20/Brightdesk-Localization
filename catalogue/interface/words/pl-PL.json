@@ -2795,7 +2795,12 @@
     "Many documents": "Wiele dokumentów",
     "Map": "Mapa",
     "Margins": "Marginesy",
-    "Mark": "Oznacz",
+    "Mark": {
+      "shared": "Oznacz",
+      "products": {
+        "forms": "Punkty"
+      }
+    },
     "Mark as Important": "Oznacz jako ważne",
     "Mark as completed": "Oznacz jako ukończone",
     "Mark as done or not done": "Oznacz jako zrobione lub niezrobione",
@@ -3366,7 +3371,12 @@
     "Orange": "Pomarańczowy",
     "Orange category": "Kategoria pomarańczowa",
     "Orange with a dark edge": "Pomarańczowy z ciemną krawędzią",
-    "Order": "Zamówienie",
+    "Order": {
+      "shared": "Zamówienie",
+      "products": {
+        "decks": "Kolejność"
+      }
+    },
     "Order form": "Formularz zamówienia",
     "Order of the tasks": "Kolejność zadań",
     "Orders not paid and sales by product": "Nieopłacone zamówienia i sprzedaż według produktów",
@@ -4571,7 +4581,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Procesy, cykle, schematy organizacyjne i inne z listy słów",
     "Steps, cycles, organisation charts and more, made from a list": "Procesy, cykle, schematy organizacyjne i inne, tworzone z listy",
     "Stickers": "Naklejki",
-    "Stock": "Magazyn",
+    "Stock": {
+      "shared": "Magazyn",
+      "products": {
+        "sheets": "Giełdowy"
+      }
+    },
     "Stock and supplies": "Magazyn i zaopatrzenie",
     "Stock list": "Lista magazynowa",
     "Stone": "Kamień",
@@ -4620,7 +4635,13 @@
     "Summary of the hard parts": "Streszczenie trudnych części",
     "Summary with key figures": "Podsumowanie z kluczowymi liczbami",
     "Summing junction": "Węzeł sumujący",
-    "Sun": "Słońce",
+    "Sun": {
+      "shared": "Słońce",
+      "products": {
+        "lists": "niedz.",
+        "planner": "niedz."
+      }
+    },
     "Sunburst": "Pierścieniowy hierarchiczny",
     "Sunny": "Słonecznie",
     "Sunrise": "Wschód słońca",
@@ -4657,7 +4678,12 @@
     "Table styles": "Style tabeli",
     "Tables": "Tabele",
     "Tables, one on each line": "Tabele, po jednej w wierszu",
-    "Tabs": "Karty",
+    "Tabs": {
+      "shared": "Karty",
+      "products": {
+        "pages": "Tabulatory"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Karty otwierające formularze, raporty i kwerendy w jednym miejscu",
     "Tags": "Tagi",
     "Tags, reminder, files and links to this page": "Tagi, przypomnienie, pliki i linki do tej strony",

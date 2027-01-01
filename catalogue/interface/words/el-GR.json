@@ -4571,7 +4571,12 @@
     "Steps, cycles, organisation charts and more from a list of words": "Βήματα, κύκλοι, οργανογράμματα και άλλα από μια λίστα λέξεων",
     "Steps, cycles, organisation charts and more, made from a list": "Βήματα, κύκλοι, οργανογράμματα και άλλα, από μια λίστα",
     "Stickers": "Αυτοκόλλητα",
-    "Stock": "Απόθεμα",
+    "Stock": {
+      "shared": "Απόθεμα",
+      "products": {
+        "sheets": "Μετοχές"
+      }
+    },
     "Stock and supplies": "Απόθεμα και προμήθειες",
     "Stock list": "Λίστα αποθέματος",
     "Stone": "Πέτρα",
@@ -4620,7 +4625,13 @@
     "Summary of the hard parts": "Σύνοψη των δύσκολων σημείων",
     "Summary with key figures": "Σύνοψη με βασικά μεγέθη",
     "Summing junction": "Σημείο άθροισης",
-    "Sun": "Ήλιος",
+    "Sun": {
+      "shared": "Ήλιος",
+      "products": {
+        "lists": "Κυρ",
+        "planner": "Κυρ"
+      }
+    },
     "Sunburst": "Ακτινωτό γράφημα",
     "Sunny": "Ηλιόλουστο",
     "Sunrise": "Ανατολή",
@@ -4657,7 +4668,12 @@
     "Table styles": "Στυλ πίνακα",
     "Tables": "Πίνακες",
     "Tables, one on each line": "Πίνακες, ένας σε κάθε γραμμή",
-    "Tabs": "Καρτέλες",
+    "Tabs": {
+      "shared": "Καρτέλες",
+      "products": {
+        "pages": "Στηλοθέτες"
+      }
+    },
     "Tabs that open your forms, reports and queries in one place": "Καρτέλες που ανοίγουν τις φόρμες, τις αναφορές και τα ερωτήματά σας σε ένα μέρος",
     "Tags": "Ετικέτες",
     "Tags, reminder, files and links to this page": "Ετικέτες, υπενθύμιση, αρχεία και συνδέσεις προς αυτήν τη σελίδα",
@@ -5280,7 +5296,12 @@
     "Titles by subject": "Τίτλοι ανά θέμα",
     "Titles on every page": "Τίτλοι σε κάθε σελίδα",
     "Titles, borrowers and loans": "Τίτλοι, δανειζόμενοι και δανεισμοί",
-    "To": "Προς",
+    "To": {
+      "shared": "Προς",
+      "products": {
+        "forms": "Έως"
+      }
+    },
     "To Do": "To Do",
     "To Do then starts with your computer and waits in the notification area. This is the same for every task.": "Τότε το To Do ξεκινά μαζί με τον υπολογιστή σας και περιμένει στην περιοχή ειδοποιήσεων. Αυτό ισχύει για όλες τις εργασίες.",
     "To the back": "Στο φόντο, πίσω από όλα",
