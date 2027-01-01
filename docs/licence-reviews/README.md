@@ -1,5 +1,7 @@
 # What the licence files of the 92 dictionaries say
 
+The word lists that come with the products are recorded in [their own page](bundled-word-lists.md).
+
 **No dictionary is cleared for distribution.** This page helps a reviewer decide where to start. It is not legal advice.
 
 The licence files, and the opening comments of the rules files (`.aff`), were read on 23 December 2026 at the pinned commit `8cfea406b505e4d7df52d5a19bce525df98c54ab` of [wooorm/dictionaries](https://github.com/wooorm/dictionaries). The full record, with the exact file for each dictionary, is in `catalogue/dictionary-licence-evidence.json`.
