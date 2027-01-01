@@ -15,65 +15,65 @@ The automatic checks prove that nothing is missing, empty or damaged compared wi
 
 | Language | Code | Menu entries | Window words | Same as English | Review |
 | --- | --- | ---: | ---: | ---: | --- |
-| Amharic | am-ET | 161 | 5809 | 7 | Needs review |
-| Arabic | ar-SA | 161 | 5809 | 3 | Needs review |
-| Bengali | bn-BD | 161 | 5809 | 4 | Needs review |
-| Czech | cs-CZ | 161 | 5809 | 24 | Needs review |
-| Danish | da-DK | 161 | 5809 | 82 | Needs review |
-| German (Germany) | de-DE | 495 | 5809 | 70 | Needs review |
-| Greek | el-GR | 161 | 5809 | 9 | Needs review |
-| English (Australia) | en-AU | 514 | Source | – | Source language |
-| English (Canada) | en-CA | 512 | 4998 | 4989 | Needs review |
-| English (United Kingdom) | en-GB | 512 | 4998 | 4998 | Needs review |
-| English (Ireland) | en-IE | 512 | 4998 | 4998 | Needs review |
-| English (India) | en-IN | 512 | 4998 | 4998 | Needs review |
-| English (New Zealand) | en-NZ | 512 | 4998 | 4998 | Needs review |
-| English (United States) | en-US | 512 | 4998 | 4886 | Needs review |
-| English (South Africa) | en-ZA | 512 | 4998 | 4998 | Needs review |
-| Spanish (Spain) | es-ES | 495 | 5809 | 26 | Needs review |
-| Persian | fa-IR | 161 | 5809 | 3 | Needs review |
-| Finnish | fi-FI | 161 | 5809 | 17 | Needs review |
-| Filipino | fil-PH | 161 | 5809 | 219 | Needs review |
-| French (France) | fr-FR | 495 | 5809 | 106 | Needs review |
-| Gujarati | gu-IN | 161 | 5809 | 4 | Needs review |
-| Hausa | ha-NG | 161 | 5809 | 17 | Needs review |
-| Hebrew | he-IL | 161 | 5809 | 8 | Needs review |
-| Hindi | hi-IN | 161 | 5809 | 3 | Needs review |
-| Hungarian | hu-HU | 161 | 5809 | 17 | Needs review |
-| Indonesian | id-ID | 161 | 5809 | 65 | Needs review |
-| Igbo | ig-NG | 161 | 5809 | 28 | Needs review |
-| Italian | it-IT | 161 | 5809 | 38 | Needs review |
-| Japanese | ja-JP | 161 | 5809 | 2 | Needs review |
-| Khmer | km-KH | 161 | 5809 | 10 | Needs review |
-| Kannada | kn-IN | 161 | 5809 | 3 | Needs review |
-| Korean | ko-KR | 161 | 5809 | 2 | Needs review |
-| Malayalam | ml-IN | 161 | 5809 | 4 | Needs review |
-| Marathi | mr-IN | 161 | 5809 | 5 | Needs review |
-| Malay | ms-MY | 161 | 5809 | 45 | Needs review |
-| Burmese | my-MM | 161 | 5809 | 12 | Needs review |
-| Norwegian | nb-NO | 161 | 5809 | 47 | Needs review |
-| Nepali | ne-NP | 161 | 5809 | 4 | Needs review |
-| Dutch | nl-NL | 161 | 5809 | 84 | Needs review |
-| Punjabi | pa-IN | 161 | 5809 | 4 | Needs review |
-| Polish | pl-PL | 161 | 5809 | 28 | Needs review |
-| Portuguese (Brazil) | pt-BR | 161 | 5809 | 49 | Needs review |
-| Romanian | ro-RO | 161 | 5809 | 67 | Needs review |
-| Russian | ru-RU | 161 | 5809 | 2 | Needs review |
-| Sinhala | si-LK | 161 | 5809 | 6 | Needs review |
-| Slovak | sk-SK | 161 | 5809 | 26 | Needs review |
-| Swedish | sv-SE | 161 | 5809 | 63 | Needs review |
-| Swahili | sw-KE | 161 | 5809 | 9 | Needs review |
-| Tamil | ta-IN | 161 | 5809 | 4 | Needs review |
-| Telugu | te-IN | 161 | 5809 | 4 | Needs review |
-| Thai | th-TH | 161 | 5809 | 7 | Needs review |
-| Turkish | tr-TR | 161 | 5809 | 14 | Needs review |
-| Ukrainian | uk-UA | 161 | 5809 | 6 | Needs review |
-| Urdu | ur-PK | 161 | 5809 | 4 | Needs review |
-| Vietnamese | vi-VN | 161 | 5809 | 11 | Needs review |
-| Yoruba | yo-NG | 161 | 5809 | 12 | Needs review |
-| Chinese (Simplified) | zh-CN | 161 | 5809 | 1 | Needs review |
-| Chinese (Traditional) | zh-TW | 161 | 5809 | 1 | Needs review |
-| Zulu | zu-ZA | 161 | 5809 | 6 | Needs review |
+| Amharic | am-ET | 170 | 5818 | 7 | Needs review |
+| Arabic | ar-SA | 170 | 5818 | 3 | Needs review |
+| Bengali | bn-BD | 170 | 5818 | 4 | Needs review |
+| Czech | cs-CZ | 170 | 5818 | 24 | Needs review |
+| Danish | da-DK | 170 | 5818 | 82 | Needs review |
+| German (Germany) | de-DE | 504 | 5818 | 70 | Needs review |
+| Greek | el-GR | 170 | 5818 | 9 | Needs review |
+| English (Australia) | en-AU | 523 | Source | – | Source language |
+| English (Canada) | en-CA | 523 | 5818 | 5804 | Needs review |
+| English (United Kingdom) | en-GB | 523 | 5818 | 5818 | Needs review |
+| English (Ireland) | en-IE | 523 | 5818 | 5818 | Needs review |
+| English (India) | en-IN | 523 | 5818 | 5818 | Needs review |
+| English (New Zealand) | en-NZ | 523 | 5818 | 5818 | Needs review |
+| English (United States) | en-US | 523 | 5818 | 5690 | Needs review |
+| English (South Africa) | en-ZA | 523 | 5818 | 5818 | Needs review |
+| Spanish (Spain) | es-ES | 504 | 5818 | 26 | Needs review |
+| Persian | fa-IR | 170 | 5818 | 3 | Needs review |
+| Finnish | fi-FI | 170 | 5818 | 17 | Needs review |
+| Filipino | fil-PH | 170 | 5818 | 219 | Needs review |
+| French (France) | fr-FR | 504 | 5818 | 106 | Needs review |
+| Gujarati | gu-IN | 170 | 5818 | 4 | Needs review |
+| Hausa | ha-NG | 170 | 5818 | 17 | Needs review |
+| Hebrew | he-IL | 170 | 5818 | 8 | Needs review |
+| Hindi | hi-IN | 170 | 5818 | 3 | Needs review |
+| Hungarian | hu-HU | 170 | 5818 | 17 | Needs review |
+| Indonesian | id-ID | 170 | 5818 | 65 | Needs review |
+| Igbo | ig-NG | 170 | 5818 | 28 | Needs review |
+| Italian | it-IT | 170 | 5818 | 38 | Needs review |
+| Japanese | ja-JP | 170 | 5818 | 2 | Needs review |
+| Khmer | km-KH | 170 | 5818 | 10 | Needs review |
+| Kannada | kn-IN | 170 | 5818 | 3 | Needs review |
+| Korean | ko-KR | 170 | 5818 | 2 | Needs review |
+| Malayalam | ml-IN | 170 | 5818 | 4 | Needs review |
+| Marathi | mr-IN | 170 | 5818 | 5 | Needs review |
+| Malay | ms-MY | 170 | 5818 | 45 | Needs review |
+| Burmese | my-MM | 170 | 5818 | 12 | Needs review |
+| Norwegian | nb-NO | 170 | 5818 | 47 | Needs review |
+| Nepali | ne-NP | 170 | 5818 | 4 | Needs review |
+| Dutch | nl-NL | 170 | 5818 | 84 | Needs review |
+| Punjabi | pa-IN | 170 | 5818 | 4 | Needs review |
+| Polish | pl-PL | 170 | 5818 | 28 | Needs review |
+| Portuguese (Brazil) | pt-BR | 170 | 5818 | 49 | Needs review |
+| Romanian | ro-RO | 170 | 5818 | 67 | Needs review |
+| Russian | ru-RU | 170 | 5818 | 2 | Needs review |
+| Sinhala | si-LK | 170 | 5818 | 6 | Needs review |
+| Slovak | sk-SK | 170 | 5818 | 26 | Needs review |
+| Swedish | sv-SE | 170 | 5818 | 63 | Needs review |
+| Swahili | sw-KE | 170 | 5818 | 9 | Needs review |
+| Tamil | ta-IN | 170 | 5818 | 4 | Needs review |
+| Telugu | te-IN | 170 | 5818 | 4 | Needs review |
+| Thai | th-TH | 170 | 5818 | 7 | Needs review |
+| Turkish | tr-TR | 170 | 5818 | 14 | Needs review |
+| Ukrainian | uk-UA | 170 | 5818 | 6 | Needs review |
+| Urdu | ur-PK | 170 | 5818 | 4 | Needs review |
+| Vietnamese | vi-VN | 170 | 5818 | 11 | Needs review |
+| Yoruba | yo-NG | 170 | 5818 | 12 | Needs review |
+| Chinese (Simplified) | zh-CN | 170 | 5818 | 1 | Needs review |
+| Chinese (Traditional) | zh-TW | 170 | 5818 | 1 | Needs review |
+| Zulu | zu-ZA | 170 | 5818 | 6 | Needs review |
 
 ## English wording that differs between apps
 
@@ -139,6 +139,7 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Database | ar-SA, id-ID |
 | Decision | ja-JP, ko-KR, zh-CN, zh-TW |
 | Decrease indent | ko-KR |
+| Delete task | am-ET, fa-IR, ja-JP, ms-MY, my-MM, vi-VN |
 | Diamond | hi-IN |
 | Dictation language | gu-IN, ig-NG, km-KH, kn-IN, ml-IN, my-MM, ne-NP, pa-IN, si-LK |
 | Display and spelling languages | es-ES, ja-JP, ko-KR, ru-RU, tr-TR, zh-CN, zh-TW |
@@ -196,7 +197,7 @@ A difference can be right: "Record" is a database row in Database and a recordin
 | Ready | ko-KR |
 | Record | am-ET, ar-SA, bn-BD, cs-CZ, da-DK, de-DE, es-ES, fa-IR, fi-FI, fil-PH, fr-FR, gu-IN, ha-NG, he-IL, hi-IN, hu-HU, id-ID, ig-NG, it-IT, ja-JP, km-KH, kn-IN, ko-KR, ml-IN, mr-IN, ms-MY, my-MM, nb-NO, ne-NP, nl-NL, pa-IN, pl-PL, pt-BR, si-LK, sk-SK, sv-SE, ta-IN, te-IN, th-TH, tr-TR, uk-UA, ur-PK, vi-VN, yo-NG, zh-CN, zh-TW, zu-ZA |
 | Rectangle | ja-JP |
-| Rename | am-ET, ar-SA, ig-NG, ml-IN, ne-NP, pa-IN, ro-RO, ta-IN, yo-NG |
+| Rename | am-ET, ar-SA, ig-NG, kn-IN, ml-IN, ne-NP, pa-IN, ro-RO, ta-IN, yo-NG |
 | Restore | fr-FR, ja-JP, zh-CN |
 | Ribbon commands | de-DE, hi-IN, vi-VN |
 | Save a PDF, then drag it into the message | de-DE, es-ES, fr-FR, id-ID, it-IT, ja-JP, ko-KR, ru-RU, tr-TR, vi-VN, zh-CN, zh-TW |
@@ -230,14 +231,14 @@ A difference can be right: "Record" is a database row in Database and a recordin
 
 | App | Commit |
 | --- | --- |
-| suite | `8756ca06a06bf628131e3776ab92a4a3fb41e768` |
-| pages | `27df34802943d8542779dca53451fd433db1e159` |
-| sheets | `69c0752704bcc95f6ef7e43789cfd186905ba293` |
-| decks | `b0433d61771062475a556918c7c55b195927b8ea` |
-| notes | `4b68348942ec2deb8597459697c7cfe41356c5cf` |
-| database | `c0a94d7701985024248ca3087d3253ae051688d5` |
-| forms | `360875622f2fc6eaf56e436580f67b5533f93159` |
-| lists | `f22341a3119184a7bb12e89ef900be6d19532549` |
-| planner | `bc2173d5668d0f37f5c959c2d482429225fb3aa5` |
-| to-do | `751eab19cbd73181aa3e4bd8abd5c78dc2b35744` |
-| workspace | `043ab7427e35e9bedadae5d0c5154df86bd24113` |
+| suite | `61104b1cf62e26af9e7552a1d288e35010537c2b` |
+| pages | `1ed04b365b8b7e40e008943c82639e08a660ae30` |
+| sheets | `975d3a4485c3658a6f2e921eba6ce088fb8696ae` |
+| decks | `77c50b3d30aacb3582a190563fea7b17401cf942` |
+| notes | `447f3c144ea749f7498725d4bbced4ef7f380a08` |
+| database | `851e77e8295ab9af827fa7bc8d49068fab1dd625` |
+| forms | `512c8304d9fd692edc17c6cf4c6aea423c842246` |
+| lists | `a78b70969cb44df9e9705c1ffa419f1dca6c98b3` |
+| planner | `aa9067acbae4a6808331a499dfa778664e0506de` |
+| to-do | `818e8b260d688765aa592b17967c442a9e4e2718` |
+| workspace | `4ef1a6edc10ff0429f5182fb9fc09e29a7b83c1f` |
