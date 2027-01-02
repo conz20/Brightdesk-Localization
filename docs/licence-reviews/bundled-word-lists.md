@@ -76,13 +76,50 @@ itself, in `src/own-spelling/`. No lawyer has checked these licences.
 | Arabic (`ar`) | GPL-2.0-or-later OR LGPL-2.1-or-later OR MPL-1.1 | hunspell-ar 3.2-1.2 | 0.4% |
 | Hungarian (`hu`) | GPL-3.0-or-later OR LGPL-3.0-or-later OR MPL-2.0 | hunspell-hu 1:24.2.1-1 | 0.4% |
 | Filipino (`fil`) | GPL-2.0-or-later | myspell-tl 0.4-0-22 | 4.4% |
+| Finnish (`fi`) | GPL-2.0-only | @cspell/dict-fi-fi 1.1.6 | 2.3% |
+| Malay (`ms`) | GFDL-1.1-or-later AND GPL-1.0-or-later | MyEja, 30 October 2012 | 2.0% |
+| Urdu (`ur`) | LGPL-2.0-or-later | hunspell-ur 0.64 | 1.5% |
 
-Measured the same way on 1 January 2027 and not good enough, as a share of Brightdesk's own wording: Sinhala 9%, Swahili
-10%, Hindi 13%, Kannada 17%, Marathi 22%, Nepali 24%, Gujarati 25%, Zulu 31%, Bengali 34%, Punjabi 40%, Telugu 41%,
-Malayalam 44%, Amharic 60% and Tamil 65%. Thai marks only 1%, but often marks the wrong part of a word, because Thai has
-no spaces between words, and then offers the wrong correction.
+## Made by Brightdesk
 
-## Not good enough yet
+On 1 January 2027 the lists that exist for these twenty languages were measured and were not good enough: they marked up to
+65% of right words, or there was no list. So on 3 January 2027 Brightdesk made its own, from free word lists, free texts and
+the translations of free programs. They are in `src/own-spelling/` of every product, and its `README.txt` names every source.
 
-Vietnamese, Hindi and Tamil. On 1 January 2027 their lists marked many right words as wrong, such as "là" and "và" in
-Vietnamese.
+Each list as a whole is GPL-3.0-only, because some sources ask for it. The other licences of the sources can be used under it:
+Apache-2.0, BSD-3-Clause, MIT, MPL-2.0, Unicode-3.0, CC0-1.0, CC BY 4.0, CC BY-SA 4.0 (one way, to GPL version 3),
+LGPL-2.1 or later and GPL-2.0-or-later. Left out for their licence: JW300, the Book of Mormon, texts for non-commercial use
+only (Masakhane, NaijaSenti, UD_Tamil-TTB), the ODbL dictionaries Alar and Olam, texts without a licence, and the older
+Bengali list, which is GPL-2.0-only. No lawyer has checked this, and speakers of these languages have not read the lists yet.
+
+The table gives the share of right words marked as wrong, in text that was not used to make the list, and how many words
+with one mistake were noticed.
+
+| Language | Program wording | Everyday text | Mistakes noticed |
+| --- | --- | --- | --- |
+| Amharic (`am`) | 5.3% | 13.2% | 92% |
+| Bengali (`bn`) | 1.4% | 4.2% | 97% |
+| Burmese (`my`) | 0.3% | 3.6% | 56% |
+| Gujarati (`gu`) | 2.6% | not measured | 93% |
+| Hausa (`ha`) | 1.9% | 4.0% | 96% |
+| Hindi (`hi`) | 0.6% | 2.8% | 94% |
+| Igbo (`ig`) | 1.9% | 9.1% | 97% |
+| Kannada (`kn`) | about 2.5% | about 16% | 80% |
+| Khmer (`km`) | 0.1% | 1.1% | 55% |
+| Malayalam (`ml`) | about 2.5% | about 12.5% | 77% |
+| Marathi (`mr`) | 3.1% | 9.4% | 93% |
+| Nepali (`ne`) | 3.5% | 13.7% | 96% |
+| Punjabi (`pa`) | 0.6% | 4.6% | 89% |
+| Sinhala (`si`) | 1.6% | 8.6% | 95% |
+| Swahili (`sw`) | 2.3% | 3.9% | 94% |
+| Tamil (`ta`) | about 2.7% | about 12.6% | 76% |
+| Telugu (`te`) | about 3.2% | about 22% | 77% |
+| Thai (`th`) | 0.1% | 1.0% | 66% |
+| Yoruba (`yo`) | 1.2% | 4.0% | 99% |
+| Zulu (`zu`) | 9.4% | 12.4% | 83% |
+
+Khmer, Burmese and Thai have no spaces between words, so a mistake often leaves parts that are words themselves.
+
+## Chinese and Japanese
+
+They have no words a list can check. In such a text the products check only the English words.
